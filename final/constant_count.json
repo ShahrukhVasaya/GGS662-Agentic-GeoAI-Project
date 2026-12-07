@@ -1,0 +1,726 @@
+{
+ "run2_idea_04": {
+  "n_numeric_literals": 44,
+  "literals": [
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "SETTINGS",
+    "line": 11,
+    "value": 0.02
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "SETTINGS",
+    "line": 11,
+    "value": 0.02
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "SETTINGS",
+    "line": 11,
+    "value": 0.05
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "SETTINGS",
+    "line": 11,
+    "value": 0.05
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "SETTINGS",
+    "line": 11,
+    "value": 5
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "SETTINGS",
+    "line": 11,
+    "value": 5
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "SETTINGS",
+    "line": 11,
+    "value": 10
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "SETTINGS",
+    "line": 11,
+    "value": 10
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "Idea04",
+    "line": 18,
+    "value": 1.0
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "Idea04",
+    "line": 18,
+    "value": 100.0
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "Idea04",
+    "line": 21,
+    "value": 0
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "Idea04",
+    "line": 25,
+    "value": 1e-12
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "Idea04",
+    "line": 25,
+    "value": 4
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "Idea04",
+    "line": 35,
+    "value": 0
+   },
+   {
+    "file": "runs/run2/methods/idea_04.py",
+    "def": "Idea04",
+    "line": 35,
+    "value": 1
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "crown_counts",
+    "line": 15,
+    "value": 1.3
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "crown_counts",
+    "line": 16,
+    "value": 0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "crown_counts",
+    "line": 18,
+    "value": 0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "LOSS_GRID",
+    "line": 52,
+    "value": -90.0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "LOSS_GRID",
+    "line": 52,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "LOSS_GRID",
+    "line": 52,
+    "value": 1.0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "GROWTH_GRID",
+    "line": 53,
+    "value": 1e-09
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "GROWTH_GRID",
+    "line": 53,
+    "value": 0.5
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "GROWTH_GRID",
+    "line": 53,
+    "value": 0.5
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "GROWTH_GRID",
+    "line": 53,
+    "value": 50.0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "tune_thresholds",
+    "line": 59,
+    "value": 1
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "tune_thresholds",
+    "line": 65,
+    "value": 3.0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "MODE_GRID",
+    "line": 101,
+    "value": -1.6
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "MODE_GRID",
+    "line": 101,
+    "value": 0.002
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "MODE_GRID",
+    "line": 101,
+    "value": 0.8
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "kde_mode",
+    "line": 104,
+    "value": 3000
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "kde_mode",
+    "line": 106,
+    "value": 0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "kde_mode",
+    "line": 109,
+    "value": 0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "kde_mode",
+    "line": 110,
+    "value": -0.5
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "kde_mode",
+    "line": 110,
+    "value": 1
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "kde_mode",
+    "line": 110,
+    "value": 2
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "pooled_neighbor_ratios",
+    "line": 114,
+    "value": 1.3
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "pooled_neighbor_ratios",
+    "line": 114,
+    "value": 10
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "pooled_neighbor_ratios",
+    "line": 119,
+    "value": 1
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "pooled_neighbor_ratios",
+    "line": 120,
+    "value": 0
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "pooled_neighbor_ratios",
+    "line": 122,
+    "value": 1
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "pooled_mode_logratio",
+    "line": 131,
+    "value": 0.05
+   },
+   {
+    "file": "runs/run2/methods/common.py",
+    "def": "pooled_mode_logratio",
+    "line": 131,
+    "value": 10
+   },
+   {
+    "file": "harness/method.py",
+    "def": "MIN_POINT_HAG",
+    "line": 19,
+    "value": 1.3
+   }
+  ]
+ },
+ "run3_idea_08": {
+  "n_numeric_literals": 75,
+  "literals": [
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "DGRID",
+    "line": 19,
+    "value": -1.6
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "DGRID",
+    "line": 19,
+    "value": 0.005
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "DGRID",
+    "line": 19,
+    "value": 0.6001
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "STEP",
+    "line": 20,
+    "value": 0.005
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "EPS",
+    "line": 21,
+    "value": 0.02
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "W_LOC/W_CROWN",
+    "line": 22,
+    "value": 0.23
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "W_LOC/W_CROWN",
+    "line": 22,
+    "value": 0.75
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "R_NB/K_NB/BW_LOC",
+    "line": 23,
+    "value": 0.06
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "R_NB/K_NB/BW_LOC",
+    "line": 23,
+    "value": 0.75
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "R_NB/K_NB/BW_LOC",
+    "line": 23,
+    "value": 48
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_points",
+    "line": 29,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 37,
+    "value": -1
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 37,
+    "value": 0.5
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 37,
+    "value": 1
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 39,
+    "value": 1.34
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 39,
+    "value": 25
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 39,
+    "value": 75
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 40,
+    "value": -0.2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 40,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 40,
+    "value": 0.02
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 40,
+    "value": 0.9
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 41,
+    "value": -4
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 41,
+    "value": -0.5
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 41,
+    "value": 2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 41,
+    "value": 4
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "crown_density",
+    "line": 43,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 51,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 51,
+    "value": 0.2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 51,
+    "value": 0.2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 51,
+    "value": 0.5
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 56,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 56,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 57,
+    "value": 1.0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 61,
+    "value": -1
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 61,
+    "value": -1
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 63,
+    "value": 1
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 64,
+    "value": 1
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 65,
+    "value": 3
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 70,
+    "value": -0.5
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 70,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 70,
+    "value": 2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 70,
+    "value": 2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 71,
+    "value": 2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 72,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 73,
+    "value": 2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 74,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 75,
+    "value": 1.0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 78,
+    "value": 1e-09
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 78,
+    "value": 1
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 80,
+    "value": 0.5
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_ml",
+    "line": 81,
+    "value": 2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_table",
+    "line": 91,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_table",
+    "line": 95,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_table",
+    "line": 95,
+    "value": 2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_table",
+    "line": 96,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_table",
+    "line": 96,
+    "value": 2
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_table",
+    "line": 97,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_table",
+    "line": 97,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_table",
+    "line": 101,
+    "value": 100
+   },
+   {
+    "file": "runs/run3/methods/idea_08.py",
+    "def": "local_table",
+    "line": 101,
+    "value": 100
+   },
+   {
+    "file": "runs/run3/methods/idea_04.py",
+    "def": "Idea",
+    "line": 65,
+    "value": 1
+   },
+   {
+    "file": "runs/run3/methods/idea_04.py",
+    "def": "Idea",
+    "line": 65,
+    "value": 3
+   },
+   {
+    "file": "runs/run3/methods/idea_04.py",
+    "def": "Idea",
+    "line": 76,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_04.py",
+    "def": "Idea",
+    "line": 76,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "G0",
+    "line": 17,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "G0",
+    "line": 17,
+    "value": 0.5
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "G0",
+    "line": 17,
+    "value": 15.01
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "K",
+    "line": 18,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "K",
+    "line": 18,
+    "value": 0.1
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "K",
+    "line": 18,
+    "value": 3.01
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "tune_side",
+    "line": 57,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "tune_side",
+    "line": 57,
+    "value": 0.0
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "tune_side",
+    "line": 62,
+    "value": 0
+   },
+   {
+    "file": "runs/run3/methods/idea_03.py",
+    "def": "tune_side",
+    "line": 62,
+    "value": 1e-12
+   },
+   {
+    "file": "harness/method.py",
+    "def": "MIN_POINT_HAG",
+    "line": 19,
+    "value": 1.3
+   }
+  ]
+ }
+}

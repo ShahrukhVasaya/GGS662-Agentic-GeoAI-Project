@@ -1,0 +1,5 @@
+method,fit_seconds,predict_seconds,total_seconds,started,runs,note,source
+B2+,1.0883,0.8237,1.912,2026-12-03 20:02:30 -0500,1,one run each; DEV DENSITY; data loading not timed; this PC,logs/block6/timing.json
+B5+,1.2376,0.2729,1.5105,2026-12-03 20:02:34 -0500,1,one run each; DEV DENSITY; data loading not timed; this PC,logs/block6/timing.json
+PRIMARY,57.2462,0.0237,57.2699,2026-12-03 20:02:38 -0500,1,one run each; DEV DENSITY; data loading not timed; this PC,logs/block6/timing.json
+SECONDARY,77.9334,0.0004,77.9338,2026-12-03 20:03:38 -0500,1,one run each; DEV DENSITY; data loading not timed; this PC,logs/block6/timing.json

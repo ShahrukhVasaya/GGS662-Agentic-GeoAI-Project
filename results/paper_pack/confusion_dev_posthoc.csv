@@ -1,0 +1,28 @@
+method,case,true_class,predicted_class,n,status,source
+B2+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",NONE,NONE,1170,pre-registered baseline,results/posthoc_predictions.csv
+B2+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",NONE,LOSS,5,pre-registered baseline,results/posthoc_predictions.csv
+B2+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",NONE,GROWTH,190,pre-registered baseline,results/posthoc_predictions.csv
+B2+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",LOSS,NONE,4,pre-registered baseline,results/posthoc_predictions.csv
+B2+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",LOSS,LOSS,287,pre-registered baseline,results/posthoc_predictions.csv
+B2+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",LOSS,GROWTH,2,pre-registered baseline,results/posthoc_predictions.csv
+B2+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",GROWTH,NONE,50,pre-registered baseline,results/posthoc_predictions.csv
+B2+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",GROWTH,LOSS,0,pre-registered baseline,results/posthoc_predictions.csv
+B2+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",GROWTH,GROWTH,243,pre-registered baseline,results/posthoc_predictions.csv
+B2F+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",NONE,NONE,1107,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B2F+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",NONE,LOSS,5,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B2F+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",NONE,GROWTH,253,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B2F+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",LOSS,NONE,3,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B2F+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",LOSS,LOSS,287,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B2F+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",LOSS,GROWTH,3,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B2F+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",GROWTH,NONE,39,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B2F+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",GROWTH,LOSS,0,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B2F+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",GROWTH,GROWTH,254,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B5+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",NONE,NONE,1202,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B5+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",NONE,LOSS,9,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B5+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",NONE,GROWTH,154,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B5+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",LOSS,NONE,4,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B5+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",LOSS,LOSS,288,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B5+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",LOSS,GROWTH,1,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B5+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",GROWTH,NONE,49,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B5+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",GROWTH,LOSS,1,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv
+B5+,"DEV DENSITY, 4-fold CV, pooled out-of-fold",GROWTH,GROWTH,243,"post hoc, exploratory, DEV only",results/posthoc_predictions.csv

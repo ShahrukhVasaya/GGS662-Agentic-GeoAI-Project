@@ -1,0 +1,20 @@
+step,phase,tag,label,source_file,evidence
+1,Build the test,DATA,"Full-density airborne point cloud (2024), tree-crown outlines and a ground model",BENCHMARK_REPORT.md,"Only two Welverdiend 2024 windows have full-density points, crown polygons and a DTM"
+1,Build the test,DATA,"Full-density airborne point cloud (2024), tree-crown outlines and a ground model",results/BASELINE_REPORT.md,full-density P95
+2,Build the test,CODE,"Benchmark: a sparse first survey and a dense second survey; change planted in the second: NONE, LOSS or GROWTH",config_v2.ini,density_epoch1 = 8.43
+2,Build the test,CODE,"Benchmark: a sparse first survey and a dense second survey; change planted in the second: NONE, LOSS or GROWTH",config_v2.ini,density_epoch2 = 84.3
+2,Build the test,CODE,"Benchmark: a sparse first survey and a dense second survey; change planted in the second: NONE, LOSS or GROWTH",results/BASELINE_REPORT.md,since epoch1 is unedited
+2,Build the test,CODE,"Benchmark: a sparse first survey and a dense second survey; change planted in the second: NONE, LOSS or GROWTH",results/BASELINE_REPORT.md,fingerprint of the planted edit in epoch2
+3,Build the test,CODE,"Two windows: the development window for all work; the locked window sealed until the go-ahead. Baselines, incl. the tuned baseline, scored by fixed code (4-fold cross-validation on the development window)",results/BLOCK4A_REPORT.md,DEV only (window W328100_7280750)
+3,Build the test,CODE,"Two windows: the development window for all work; the locked window sealed until the go-ahead. Baselines, incl. the tuned baseline, scored by fixed code (4-fold cross-validation on the development window)",final/run_locked_once_v2.py,only after a human has created final/HUMAN_GO.txt
+3,Build the test,CODE,"Two windows: the development window for all work; the locked window sealed until the go-ahead. Baselines, incl. the tuned baseline, scored by fixed code (4-fold cross-validation on the development window)",results/BLOCK4A_REPORT.md,| B2+ | 0.8899
+3,Build the test,CODE,"Two windows: the development window for all work; the locked window sealed until the go-ahead. Baselines, incl. the tuned baseline, scored by fixed code (4-fold cross-validation on the development window)",results/BLOCK4A_REPORT.md,4-fold CV by dev_fold
+4,Agents discover,AGENT,"Researcher agents propose and test ideas: 3 runs, 8 ideas each",results/BLOCK4A_REPORT.md,"24 rows, 8 per run"
+5,Agents discover,AGENT,Sceptic agents check the best idea of each run,final/SELECTION.md,sceptic verdict
+6,Decide and test,HUMAN,"Selection rule, written by the human, picks agent method 1 and agent method 2",results/BLOCK4A_REPORT.md,"The rule text was the human's, verbatim."
+7,Decide and test,CODE,Both methods frozen with SHA-256 hashes; robustness check on the development window (plan written first),final/FREEZE.md,## Files and SHA-256
+7,Decide and test,CODE,Both methods frozen with SHA-256 hashes; robustness check on the development window (plan written first),final/ROBUSTNESS_PLAN.md,Written:
+8,Decide and test,HUMAN,Human go-ahead,final/run_locked_once_v2.py,only after a human has created final/HUMAN_GO.txt
+9,Decide and test,CODE,"Locked test on the locked window, run once; differences with a paired spatial block bootstrap",final/run_locked_once_v2.py,Score the LOCKED window ONCE
+9,Decide and test,CODE,"Locked test on the locked window, run once; differences with a paired spatial block bootstrap",results/figs_final/STATS.md,paired spatial block bootstrap
+1,Build the test,DATA,flight-year bracket '(2024)',BENCHMARK_REPORT.md,"line 8: 'Only two Welverdiend 2024 windows have full-density points, crown polygons and a DTM' (the report names the point cloud by year; it does not give a flight date)"

@@ -1,0 +1,1705 @@
+method,variant,test,subset,metric,group,class,hits,n,value
+B2+,DENSITY,cv,all,primary_fold,fold1,mean3,,525.0,0.8988744550488983
+B2+,DENSITY,cv,all,primary_fold,fold2,mean3,,519.0,0.9060996752374674
+B2+,DENSITY,cv,all,primary_fold,fold3,mean3,,362.0,0.8839146360885491
+B2+,DENSITY,cv,all,primary_fold,fold4,mean3,,545.0,0.8705420476171465
+B2+,DENSITY,cv,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8898577034980154
+B2+,DENSITY,cv,all,recall,all,NONE,1170.0,1365.0,0.8571428571428571
+B2+,DENSITY,cv,all,recall,all,LOSS,287.0,293.0,0.9795221843003413
+B2+,DENSITY,cv,all,recall,all,GROWTH,243.0,293.0,0.8293515358361775
+B2+,DENSITY,cv,all,pooled_primary,all,mean3,,,0.8886721924264586
+B2+,DENSITY,cv,all,none_called_changed,all,NONE,195.0,1365.0,0.14285714285714285
+B2+,DENSITY,cv,all,recall_by_change_bin,LOSS <=-50,LOSS,99.0,99.0,1.0
+B2+,DENSITY,cv,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,93.0,96.0,0.96875
+B2+,DENSITY,cv,all,recall_by_change_bin,LOSS >-30,LOSS,95.0,98.0,0.9693877551020408
+B2+,DENSITY,cv,all,recall_by_change_bin,NONE 0,NONE,1170.0,1365.0,0.8571428571428571
+B2+,DENSITY,cv,all,recall_by_change_bin,GROWTH <7.5,GROWTH,53.0,98.0,0.5408163265306123
+B2+,DENSITY,cv,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,94.0,98.0,0.9591836734693877
+B2+,DENSITY,cv,all,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,97.0,0.9896907216494846
+B2+,DENSITY,cv,all,recall_by_area_class,<10,NONE,479.0,635.0,0.7543307086614173
+B2+,DENSITY,cv,all,recall_by_area_class,<10,LOSS,146.0,152.0,0.9605263157894737
+B2+,DENSITY,cv,all,recall_by_area_class,<10,GROWTH,118.0,139.0,0.8489208633093526
+B2+,DENSITY,cv,all,recall_by_area_class,<10,mean3,,926.0,0.8545926292534145
+B2+,DENSITY,cv,all,none_called_changed_by_area_class,<10,NONE,156.0,635.0,0.24566929133858267
+B2+,DENSITY,cv,all,recall_by_area_class,10-20,NONE,434.0,467.0,0.9293361884368309
+B2+,DENSITY,cv,all,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2+,DENSITY,cv,all,recall_by_area_class,10-20,GROWTH,70.0,87.0,0.8045977011494253
+B2+,DENSITY,cv,all,recall_by_area_class,10-20,mean3,,627.0,0.9113112965287521
+B2+,DENSITY,cv,all,none_called_changed_by_area_class,10-20,NONE,33.0,467.0,0.07066381156316917
+B2+,DENSITY,cv,all,recall_by_area_class,20-50,NONE,242.0,248.0,0.9758064516129032
+B2+,DENSITY,cv,all,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2+,DENSITY,cv,all,recall_by_area_class,20-50,GROWTH,51.0,62.0,0.8225806451612904
+B2+,DENSITY,cv,all,recall_by_area_class,20-50,mean3,,376.0,0.9327956989247311
+B2+,DENSITY,cv,all,none_called_changed_by_area_class,20-50,NONE,6.0,248.0,0.024193548387096774
+B2+,DENSITY,cv,all,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B2+,DENSITY,cv,all,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2+,DENSITY,cv,all,recall_by_area_class,>=50,GROWTH,4.0,5.0,0.8
+B2+,DENSITY,cv,all,recall_by_area_class,>=50,mean3,,22.0,0.9333333333333332
+B2+,DENSITY,cv,all,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B2+,DENSITY,cv,all,recall_by_returns_bin,<10,NONE,78.0,160.0,0.4875
+B2+,DENSITY,cv,all,recall_by_returns_bin,<10,LOSS,43.0,49.0,0.8775510204081632
+B2+,DENSITY,cv,all,recall_by_returns_bin,<10,GROWTH,25.0,30.0,0.8333333333333334
+B2+,DENSITY,cv,all,recall_by_returns_bin,<10,mean3,,239.0,0.7327947845804988
+B2+,DENSITY,cv,all,none_called_changed_by_returns_bin,<10,NONE,82.0,160.0,0.5125
+B2+,DENSITY,cv,all,recall_by_returns_bin,10-19,NONE,119.0,150.0,0.7933333333333333
+B2+,DENSITY,cv,all,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B2+,DENSITY,cv,all,recall_by_returns_bin,10-19,GROWTH,28.0,33.0,0.8484848484848485
+B2+,DENSITY,cv,all,recall_by_returns_bin,10-19,mean3,,212.0,0.8806060606060607
+B2+,DENSITY,cv,all,none_called_changed_by_returns_bin,10-19,NONE,31.0,150.0,0.20666666666666667
+B2+,DENSITY,cv,all,recall_by_returns_bin,20-49,NONE,309.0,361.0,0.8559556786703602
+B2+,DENSITY,cv,all,recall_by_returns_bin,20-49,LOSS,80.0,80.0,1.0
+B2+,DENSITY,cv,all,recall_by_returns_bin,20-49,GROWTH,67.0,80.0,0.8375
+B2+,DENSITY,cv,all,recall_by_returns_bin,20-49,mean3,,521.0,0.8978185595567867
+B2+,DENSITY,cv,all,none_called_changed_by_returns_bin,20-49,NONE,52.0,361.0,0.1440443213296399
+B2+,DENSITY,cv,all,recall_by_returns_bin,50-99,NONE,351.0,379.0,0.9261213720316622
+B2+,DENSITY,cv,all,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B2+,DENSITY,cv,all,recall_by_returns_bin,50-99,GROWTH,62.0,70.0,0.8857142857142857
+B2+,DENSITY,cv,all,recall_by_returns_bin,50-99,mean3,,515.0,0.9372785525819826
+B2+,DENSITY,cv,all,none_called_changed_by_returns_bin,50-99,NONE,28.0,379.0,0.07387862796833773
+B2+,DENSITY,cv,all,recall_by_returns_bin,>=100,NONE,313.0,315.0,0.9936507936507937
+B2+,DENSITY,cv,all,recall_by_returns_bin,>=100,LOSS,69.0,69.0,1.0
+B2+,DENSITY,cv,all,recall_by_returns_bin,>=100,GROWTH,61.0,80.0,0.7625
+B2+,DENSITY,cv,all,recall_by_returns_bin,>=100,mean3,,464.0,0.9187169312169313
+B2+,DENSITY,cv,all,none_called_changed_by_returns_bin,>=100,NONE,2.0,315.0,0.006349206349206349
+B2+,DENSITY,cv,all,confusion,true NONE,pred NONE,,1170.0,
+B2+,DENSITY,cv,all,confusion,true NONE,pred LOSS,,5.0,
+B2+,DENSITY,cv,all,confusion,true NONE,pred GROWTH,,190.0,
+B2+,DENSITY,cv,all,confusion,true LOSS,pred NONE,,4.0,
+B2+,DENSITY,cv,all,confusion,true LOSS,pred LOSS,,287.0,
+B2+,DENSITY,cv,all,confusion,true LOSS,pred GROWTH,,2.0,
+B2+,DENSITY,cv,all,confusion,true GROWTH,pred NONE,,50.0,
+B2+,DENSITY,cv,all,confusion,true GROWTH,pred LOSS,,0.0,
+B2+,DENSITY,cv,all,confusion,true GROWTH,pred GROWTH,,243.0,
+B2+,DENSITY,cv,covered,primary_fold,fold1,mean3,,523.0,0.89868141632236
+B2+,DENSITY,cv,covered,primary_fold,fold2,mean3,,516.0,0.9057465322650126
+B2+,DENSITY,cv,covered,primary_fold,fold3,mean3,,359.0,0.8899901562692261
+B2+,DENSITY,cv,covered,primary_fold,fold4,mean3,,543.0,0.8740671566259207
+B2+,DENSITY,cv,covered,primary_cv_mean,mean_of_4_folds,mean3,,1941.0,0.8921213153706299
+B2+,DENSITY,cv,covered,recall,all,NONE,1162.0,1357.0,0.8563006632277081
+B2+,DENSITY,cv,covered,recall,all,LOSS,287.0,292.0,0.9828767123287672
+B2+,DENSITY,cv,covered,recall,all,GROWTH,243.0,292.0,0.8321917808219178
+B2+,DENSITY,cv,covered,pooled_primary,all,mean3,,,0.8904563854594644
+B2+,DENSITY,cv,covered,none_called_changed,all,NONE,195.0,1357.0,0.14369933677229182
+B2+,DENSITY,cv,covered,recall_by_change_bin,LOSS <=-50,LOSS,99.0,99.0,1.0
+B2+,DENSITY,cv,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,93.0,95.0,0.9789473684210527
+B2+,DENSITY,cv,covered,recall_by_change_bin,LOSS >-30,LOSS,95.0,98.0,0.9693877551020408
+B2+,DENSITY,cv,covered,recall_by_change_bin,NONE 0,NONE,1162.0,1357.0,0.8563006632277081
+B2+,DENSITY,cv,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,53.0,98.0,0.5408163265306123
+B2+,DENSITY,cv,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,94.0,98.0,0.9591836734693877
+B2+,DENSITY,cv,covered,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,96.0,1.0
+B2+,DENSITY,cv,covered,recall_by_area_class,<10,NONE,471.0,627.0,0.7511961722488039
+B2+,DENSITY,cv,covered,recall_by_area_class,<10,LOSS,146.0,151.0,0.9668874172185431
+B2+,DENSITY,cv,covered,recall_by_area_class,<10,GROWTH,118.0,138.0,0.855072463768116
+B2+,DENSITY,cv,covered,recall_by_area_class,<10,mean3,,916.0,0.8577186844118211
+B2+,DENSITY,cv,covered,none_called_changed_by_area_class,<10,NONE,156.0,627.0,0.24880382775119617
+B2+,DENSITY,cv,covered,recall_by_area_class,10-20,NONE,434.0,467.0,0.9293361884368309
+B2+,DENSITY,cv,covered,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2+,DENSITY,cv,covered,recall_by_area_class,10-20,GROWTH,70.0,87.0,0.8045977011494253
+B2+,DENSITY,cv,covered,recall_by_area_class,10-20,mean3,,627.0,0.9113112965287521
+B2+,DENSITY,cv,covered,none_called_changed_by_area_class,10-20,NONE,33.0,467.0,0.07066381156316917
+B2+,DENSITY,cv,covered,recall_by_area_class,20-50,NONE,242.0,248.0,0.9758064516129032
+B2+,DENSITY,cv,covered,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2+,DENSITY,cv,covered,recall_by_area_class,20-50,GROWTH,51.0,62.0,0.8225806451612904
+B2+,DENSITY,cv,covered,recall_by_area_class,20-50,mean3,,376.0,0.9327956989247311
+B2+,DENSITY,cv,covered,none_called_changed_by_area_class,20-50,NONE,6.0,248.0,0.024193548387096774
+B2+,DENSITY,cv,covered,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B2+,DENSITY,cv,covered,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2+,DENSITY,cv,covered,recall_by_area_class,>=50,GROWTH,4.0,5.0,0.8
+B2+,DENSITY,cv,covered,recall_by_area_class,>=50,mean3,,22.0,0.9333333333333332
+B2+,DENSITY,cv,covered,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B2+,DENSITY,cv,covered,recall_by_returns_bin,<10,NONE,70.0,152.0,0.4605263157894737
+B2+,DENSITY,cv,covered,recall_by_returns_bin,<10,LOSS,43.0,48.0,0.8958333333333334
+B2+,DENSITY,cv,covered,recall_by_returns_bin,<10,GROWTH,25.0,29.0,0.8620689655172413
+B2+,DENSITY,cv,covered,recall_by_returns_bin,<10,mean3,,229.0,0.7394762048800162
+B2+,DENSITY,cv,covered,none_called_changed_by_returns_bin,<10,NONE,82.0,152.0,0.5394736842105263
+B2+,DENSITY,cv,covered,recall_by_returns_bin,10-19,NONE,119.0,150.0,0.7933333333333333
+B2+,DENSITY,cv,covered,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B2+,DENSITY,cv,covered,recall_by_returns_bin,10-19,GROWTH,28.0,33.0,0.8484848484848485
+B2+,DENSITY,cv,covered,recall_by_returns_bin,10-19,mean3,,212.0,0.8806060606060607
+B2+,DENSITY,cv,covered,none_called_changed_by_returns_bin,10-19,NONE,31.0,150.0,0.20666666666666667
+B2+,DENSITY,cv,covered,recall_by_returns_bin,20-49,NONE,309.0,361.0,0.8559556786703602
+B2+,DENSITY,cv,covered,recall_by_returns_bin,20-49,LOSS,80.0,80.0,1.0
+B2+,DENSITY,cv,covered,recall_by_returns_bin,20-49,GROWTH,67.0,80.0,0.8375
+B2+,DENSITY,cv,covered,recall_by_returns_bin,20-49,mean3,,521.0,0.8978185595567867
+B2+,DENSITY,cv,covered,none_called_changed_by_returns_bin,20-49,NONE,52.0,361.0,0.1440443213296399
+B2+,DENSITY,cv,covered,recall_by_returns_bin,50-99,NONE,351.0,379.0,0.9261213720316622
+B2+,DENSITY,cv,covered,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B2+,DENSITY,cv,covered,recall_by_returns_bin,50-99,GROWTH,62.0,70.0,0.8857142857142857
+B2+,DENSITY,cv,covered,recall_by_returns_bin,50-99,mean3,,515.0,0.9372785525819826
+B2+,DENSITY,cv,covered,none_called_changed_by_returns_bin,50-99,NONE,28.0,379.0,0.07387862796833773
+B2+,DENSITY,cv,covered,recall_by_returns_bin,>=100,NONE,313.0,315.0,0.9936507936507937
+B2+,DENSITY,cv,covered,recall_by_returns_bin,>=100,LOSS,69.0,69.0,1.0
+B2+,DENSITY,cv,covered,recall_by_returns_bin,>=100,GROWTH,61.0,80.0,0.7625
+B2+,DENSITY,cv,covered,recall_by_returns_bin,>=100,mean3,,464.0,0.9187169312169313
+B2+,DENSITY,cv,covered,none_called_changed_by_returns_bin,>=100,NONE,2.0,315.0,0.006349206349206349
+B2+,DENSITY,cv,covered,confusion,true NONE,pred NONE,,1162.0,
+B2+,DENSITY,cv,covered,confusion,true NONE,pred LOSS,,5.0,
+B2+,DENSITY,cv,covered,confusion,true NONE,pred GROWTH,,190.0,
+B2+,DENSITY,cv,covered,confusion,true LOSS,pred NONE,,3.0,
+B2+,DENSITY,cv,covered,confusion,true LOSS,pred LOSS,,287.0,
+B2+,DENSITY,cv,covered,confusion,true LOSS,pred GROWTH,,2.0,
+B2+,DENSITY,cv,covered,confusion,true GROWTH,pred NONE,,49.0,
+B2+,DENSITY,cv,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B2+,DENSITY,cv,covered,confusion,true GROWTH,pred GROWTH,,243.0,
+B2+,DENSITY,transfer,all,primary_fold,fold1,mean3,,525.0,0.8988744550488983
+B2+,DENSITY,transfer,all,primary_fold,fold2,mean3,,519.0,0.9014700456078377
+B2+,DENSITY,transfer,all,primary_fold,fold3,mean3,,362.0,0.8839146360885491
+B2+,DENSITY,transfer,all,primary_fold,fold4,mean3,,545.0,0.8705420476171465
+B2+,DENSITY,transfer,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.888700296090608
+B2+,DENSITY,transfer,all,recall,all,NONE,1170.0,1365.0,0.8571428571428571
+B2+,DENSITY,transfer,all,recall,all,LOSS,286.0,293.0,0.9761092150170648
+B2+,DENSITY,transfer,all,recall,all,GROWTH,243.0,293.0,0.8293515358361775
+B2+,DENSITY,transfer,all,pooled_primary,all,mean3,,,0.8875345359986998
+B2+,DENSITY,transfer,all,none_called_changed,all,NONE,195.0,1365.0,0.14285714285714285
+B2+,DENSITY,transfer,all,recall_by_change_bin,LOSS <=-50,LOSS,103.0,103.0,1.0
+B2+,DENSITY,transfer,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,88.0,90.0,0.9777777777777777
+B2+,DENSITY,transfer,all,recall_by_change_bin,LOSS >-30,LOSS,95.0,100.0,0.95
+B2+,DENSITY,transfer,all,recall_by_change_bin,NONE 0,NONE,1170.0,1365.0,0.8571428571428571
+B2+,DENSITY,transfer,all,recall_by_change_bin,GROWTH <7.5,GROWTH,53.0,98.0,0.5408163265306123
+B2+,DENSITY,transfer,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,94.0,98.0,0.9591836734693877
+B2+,DENSITY,transfer,all,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,97.0,0.9896907216494846
+B2+,DENSITY,transfer,all,recall_by_area_class,<10,NONE,479.0,635.0,0.7543307086614173
+B2+,DENSITY,transfer,all,recall_by_area_class,<10,LOSS,145.0,152.0,0.9539473684210527
+B2+,DENSITY,transfer,all,recall_by_area_class,<10,GROWTH,118.0,139.0,0.8489208633093526
+B2+,DENSITY,transfer,all,recall_by_area_class,<10,mean3,,926.0,0.8523996467972742
+B2+,DENSITY,transfer,all,none_called_changed_by_area_class,<10,NONE,156.0,635.0,0.24566929133858267
+B2+,DENSITY,transfer,all,recall_by_area_class,10-20,NONE,434.0,467.0,0.9293361884368309
+B2+,DENSITY,transfer,all,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2+,DENSITY,transfer,all,recall_by_area_class,10-20,GROWTH,70.0,87.0,0.8045977011494253
+B2+,DENSITY,transfer,all,recall_by_area_class,10-20,mean3,,627.0,0.9113112965287521
+B2+,DENSITY,transfer,all,none_called_changed_by_area_class,10-20,NONE,33.0,467.0,0.07066381156316917
+B2+,DENSITY,transfer,all,recall_by_area_class,20-50,NONE,242.0,248.0,0.9758064516129032
+B2+,DENSITY,transfer,all,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2+,DENSITY,transfer,all,recall_by_area_class,20-50,GROWTH,51.0,62.0,0.8225806451612904
+B2+,DENSITY,transfer,all,recall_by_area_class,20-50,mean3,,376.0,0.9327956989247311
+B2+,DENSITY,transfer,all,none_called_changed_by_area_class,20-50,NONE,6.0,248.0,0.024193548387096774
+B2+,DENSITY,transfer,all,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B2+,DENSITY,transfer,all,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2+,DENSITY,transfer,all,recall_by_area_class,>=50,GROWTH,4.0,5.0,0.8
+B2+,DENSITY,transfer,all,recall_by_area_class,>=50,mean3,,22.0,0.9333333333333332
+B2+,DENSITY,transfer,all,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B2+,DENSITY,transfer,all,recall_by_returns_bin,<10,NONE,78.0,160.0,0.4875
+B2+,DENSITY,transfer,all,recall_by_returns_bin,<10,LOSS,42.0,49.0,0.8571428571428571
+B2+,DENSITY,transfer,all,recall_by_returns_bin,<10,GROWTH,25.0,30.0,0.8333333333333334
+B2+,DENSITY,transfer,all,recall_by_returns_bin,<10,mean3,,239.0,0.7259920634920635
+B2+,DENSITY,transfer,all,none_called_changed_by_returns_bin,<10,NONE,82.0,160.0,0.5125
+B2+,DENSITY,transfer,all,recall_by_returns_bin,10-19,NONE,119.0,150.0,0.7933333333333333
+B2+,DENSITY,transfer,all,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B2+,DENSITY,transfer,all,recall_by_returns_bin,10-19,GROWTH,28.0,33.0,0.8484848484848485
+B2+,DENSITY,transfer,all,recall_by_returns_bin,10-19,mean3,,212.0,0.8806060606060607
+B2+,DENSITY,transfer,all,none_called_changed_by_returns_bin,10-19,NONE,31.0,150.0,0.20666666666666667
+B2+,DENSITY,transfer,all,recall_by_returns_bin,20-49,NONE,309.0,361.0,0.8559556786703602
+B2+,DENSITY,transfer,all,recall_by_returns_bin,20-49,LOSS,80.0,80.0,1.0
+B2+,DENSITY,transfer,all,recall_by_returns_bin,20-49,GROWTH,67.0,80.0,0.8375
+B2+,DENSITY,transfer,all,recall_by_returns_bin,20-49,mean3,,521.0,0.8978185595567867
+B2+,DENSITY,transfer,all,none_called_changed_by_returns_bin,20-49,NONE,52.0,361.0,0.1440443213296399
+B2+,DENSITY,transfer,all,recall_by_returns_bin,50-99,NONE,351.0,379.0,0.9261213720316622
+B2+,DENSITY,transfer,all,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B2+,DENSITY,transfer,all,recall_by_returns_bin,50-99,GROWTH,62.0,70.0,0.8857142857142857
+B2+,DENSITY,transfer,all,recall_by_returns_bin,50-99,mean3,,515.0,0.9372785525819826
+B2+,DENSITY,transfer,all,none_called_changed_by_returns_bin,50-99,NONE,28.0,379.0,0.07387862796833773
+B2+,DENSITY,transfer,all,recall_by_returns_bin,>=100,NONE,313.0,315.0,0.9936507936507937
+B2+,DENSITY,transfer,all,recall_by_returns_bin,>=100,LOSS,69.0,69.0,1.0
+B2+,DENSITY,transfer,all,recall_by_returns_bin,>=100,GROWTH,61.0,80.0,0.7625
+B2+,DENSITY,transfer,all,recall_by_returns_bin,>=100,mean3,,464.0,0.9187169312169313
+B2+,DENSITY,transfer,all,none_called_changed_by_returns_bin,>=100,NONE,2.0,315.0,0.006349206349206349
+B2+,DENSITY,transfer,all,confusion,true NONE,pred NONE,,1170.0,
+B2+,DENSITY,transfer,all,confusion,true NONE,pred LOSS,,5.0,
+B2+,DENSITY,transfer,all,confusion,true NONE,pred GROWTH,,190.0,
+B2+,DENSITY,transfer,all,confusion,true LOSS,pred NONE,,4.0,
+B2+,DENSITY,transfer,all,confusion,true LOSS,pred LOSS,,286.0,
+B2+,DENSITY,transfer,all,confusion,true LOSS,pred GROWTH,,3.0,
+B2+,DENSITY,transfer,all,confusion,true GROWTH,pred NONE,,50.0,
+B2+,DENSITY,transfer,all,confusion,true GROWTH,pred LOSS,,0.0,
+B2+,DENSITY,transfer,all,confusion,true GROWTH,pred GROWTH,,243.0,
+B2+,DENSITY,transfer,covered,primary_fold,fold1,mean3,,523.0,0.89868141632236
+B2+,DENSITY,transfer,covered,primary_fold,fold2,mean3,,516.0,0.9011169026353829
+B2+,DENSITY,transfer,covered,primary_fold,fold3,mean3,,359.0,0.8899901562692261
+B2+,DENSITY,transfer,covered,primary_fold,fold4,mean3,,543.0,0.8740671566259207
+B2+,DENSITY,transfer,covered,primary_cv_mean,mean_of_4_folds,mean3,,1941.0,0.8909639079632224
+B2+,DENSITY,transfer,covered,recall,all,NONE,1162.0,1357.0,0.8563006632277081
+B2+,DENSITY,transfer,covered,recall,all,LOSS,286.0,292.0,0.9794520547945206
+B2+,DENSITY,transfer,covered,recall,all,GROWTH,243.0,292.0,0.8321917808219178
+B2+,DENSITY,transfer,covered,pooled_primary,all,mean3,,,0.8893148329480488
+B2+,DENSITY,transfer,covered,none_called_changed,all,NONE,195.0,1357.0,0.14369933677229182
+B2+,DENSITY,transfer,covered,recall_by_change_bin,LOSS <=-50,LOSS,103.0,103.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,88.0,90.0,0.9777777777777777
+B2+,DENSITY,transfer,covered,recall_by_change_bin,LOSS >-30,LOSS,95.0,99.0,0.9595959595959596
+B2+,DENSITY,transfer,covered,recall_by_change_bin,NONE 0,NONE,1162.0,1357.0,0.8563006632277081
+B2+,DENSITY,transfer,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,53.0,98.0,0.5408163265306123
+B2+,DENSITY,transfer,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,94.0,98.0,0.9591836734693877
+B2+,DENSITY,transfer,covered,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,96.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_area_class,<10,NONE,471.0,627.0,0.7511961722488039
+B2+,DENSITY,transfer,covered,recall_by_area_class,<10,LOSS,145.0,151.0,0.9602649006622517
+B2+,DENSITY,transfer,covered,recall_by_area_class,<10,GROWTH,118.0,138.0,0.855072463768116
+B2+,DENSITY,transfer,covered,recall_by_area_class,<10,mean3,,916.0,0.8555111788930572
+B2+,DENSITY,transfer,covered,none_called_changed_by_area_class,<10,NONE,156.0,627.0,0.24880382775119617
+B2+,DENSITY,transfer,covered,recall_by_area_class,10-20,NONE,434.0,467.0,0.9293361884368309
+B2+,DENSITY,transfer,covered,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_area_class,10-20,GROWTH,70.0,87.0,0.8045977011494253
+B2+,DENSITY,transfer,covered,recall_by_area_class,10-20,mean3,,627.0,0.9113112965287521
+B2+,DENSITY,transfer,covered,none_called_changed_by_area_class,10-20,NONE,33.0,467.0,0.07066381156316917
+B2+,DENSITY,transfer,covered,recall_by_area_class,20-50,NONE,242.0,248.0,0.9758064516129032
+B2+,DENSITY,transfer,covered,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_area_class,20-50,GROWTH,51.0,62.0,0.8225806451612904
+B2+,DENSITY,transfer,covered,recall_by_area_class,20-50,mean3,,376.0,0.9327956989247311
+B2+,DENSITY,transfer,covered,none_called_changed_by_area_class,20-50,NONE,6.0,248.0,0.024193548387096774
+B2+,DENSITY,transfer,covered,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_area_class,>=50,GROWTH,4.0,5.0,0.8
+B2+,DENSITY,transfer,covered,recall_by_area_class,>=50,mean3,,22.0,0.9333333333333332
+B2+,DENSITY,transfer,covered,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,<10,NONE,70.0,152.0,0.4605263157894737
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,<10,LOSS,42.0,48.0,0.875
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,<10,GROWTH,25.0,29.0,0.8620689655172413
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,<10,mean3,,229.0,0.7325317604355717
+B2+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,<10,NONE,82.0,152.0,0.5394736842105263
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,NONE,119.0,150.0,0.7933333333333333
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,GROWTH,28.0,33.0,0.8484848484848485
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,mean3,,212.0,0.8806060606060607
+B2+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,10-19,NONE,31.0,150.0,0.20666666666666667
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,NONE,309.0,361.0,0.8559556786703602
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,LOSS,80.0,80.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,GROWTH,67.0,80.0,0.8375
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,mean3,,521.0,0.8978185595567867
+B2+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,20-49,NONE,52.0,361.0,0.1440443213296399
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,NONE,351.0,379.0,0.9261213720316622
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,GROWTH,62.0,70.0,0.8857142857142857
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,mean3,,515.0,0.9372785525819826
+B2+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,50-99,NONE,28.0,379.0,0.07387862796833773
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,NONE,313.0,315.0,0.9936507936507937
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,LOSS,69.0,69.0,1.0
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,GROWTH,61.0,80.0,0.7625
+B2+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,mean3,,464.0,0.9187169312169313
+B2+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,>=100,NONE,2.0,315.0,0.006349206349206349
+B2+,DENSITY,transfer,covered,confusion,true NONE,pred NONE,,1162.0,
+B2+,DENSITY,transfer,covered,confusion,true NONE,pred LOSS,,5.0,
+B2+,DENSITY,transfer,covered,confusion,true NONE,pred GROWTH,,190.0,
+B2+,DENSITY,transfer,covered,confusion,true LOSS,pred NONE,,3.0,
+B2+,DENSITY,transfer,covered,confusion,true LOSS,pred LOSS,,286.0,
+B2+,DENSITY,transfer,covered,confusion,true LOSS,pred GROWTH,,3.0,
+B2+,DENSITY,transfer,covered,confusion,true GROWTH,pred NONE,,49.0,
+B2+,DENSITY,transfer,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B2+,DENSITY,transfer,covered,confusion,true GROWTH,pred GROWTH,,243.0,
+B2+,DENSITY_LINE,cv,all,primary_fold,fold1,mean3,,525.0,0.8295958524802639
+B2+,DENSITY_LINE,cv,all,primary_fold,fold2,mean3,,519.0,0.8127100985682775
+B2+,DENSITY_LINE,cv,all,primary_fold,fold3,mean3,,362.0,0.8865026278069758
+B2+,DENSITY_LINE,cv,all,primary_fold,fold4,mean3,,545.0,0.8648327810383146
+B2+,DENSITY_LINE,cv,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8484103399734579
+B2+,DENSITY_LINE,cv,all,recall,all,NONE,1059.0,1365.0,0.7758241758241758
+B2+,DENSITY_LINE,cv,all,recall,all,LOSS,280.0,293.0,0.9556313993174061
+B2+,DENSITY_LINE,cv,all,recall,all,GROWTH,235.0,293.0,0.8020477815699659
+B2+,DENSITY_LINE,cv,all,pooled_primary,all,mean3,,,0.8445011189038493
+B2+,DENSITY_LINE,cv,all,none_called_changed,all,NONE,306.0,1365.0,0.22417582417582418
+B2+,DENSITY_LINE,cv,all,recall_by_change_bin,LOSS <=-50,LOSS,97.0,99.0,0.9797979797979798
+B2+,DENSITY_LINE,cv,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,94.0,96.0,0.9791666666666666
+B2+,DENSITY_LINE,cv,all,recall_by_change_bin,LOSS >-30,LOSS,89.0,98.0,0.9081632653061225
+B2+,DENSITY_LINE,cv,all,recall_by_change_bin,NONE 0,NONE,1059.0,1365.0,0.7758241758241758
+B2+,DENSITY_LINE,cv,all,recall_by_change_bin,GROWTH <7.5,GROWTH,50.0,98.0,0.5102040816326531
+B2+,DENSITY_LINE,cv,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,89.0,98.0,0.9081632653061225
+B2+,DENSITY_LINE,cv,all,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,97.0,0.9896907216494846
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,<10,NONE,417.0,635.0,0.6566929133858268
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,<10,LOSS,139.0,152.0,0.9144736842105263
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,<10,GROWTH,121.0,139.0,0.8705035971223022
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,<10,mean3,,926.0,0.8138900649062184
+B2+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,<10,NONE,218.0,635.0,0.34330708661417325
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,NONE,402.0,467.0,0.860813704496788
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,GROWTH,62.0,87.0,0.7126436781609196
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,mean3,,627.0,0.8578191275525692
+B2+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,10-20,NONE,65.0,467.0,0.139186295503212
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,NONE,226.0,248.0,0.9112903225806451
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,GROWTH,49.0,62.0,0.7903225806451613
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,mean3,,376.0,0.900537634408602
+B2+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,20-50,NONE,22.0,248.0,0.08870967741935484
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,GROWTH,3.0,5.0,0.6
+B2+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,mean3,,22.0,0.8444444444444444
+B2+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,NONE,112.0,227.0,0.4933920704845815
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,LOSS,47.0,60.0,0.7833333333333333
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,GROWTH,30.0,37.0,0.8108108108108109
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,mean3,,324.0,0.6958454048762418
+B2+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,<10,NONE,115.0,227.0,0.5066079295154186
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,NONE,121.0,193.0,0.6269430051813472
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,LOSS,46.0,46.0,1.0
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,GROWTH,41.0,47.0,0.8723404255319149
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,mean3,,286.0,0.8330944769044207
+B2+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,10-19,NONE,72.0,193.0,0.37305699481865284
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,NONE,287.0,363.0,0.790633608815427
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,LOSS,78.0,78.0,1.0
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,GROWTH,64.0,81.0,0.7901234567901234
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,mean3,,522.0,0.8602523552018502
+B2+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,20-49,NONE,76.0,363.0,0.209366391184573
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,NONE,295.0,322.0,0.9161490683229814
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,LOSS,48.0,48.0,1.0
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,GROWTH,55.0,65.0,0.8461538461538461
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,mean3,,435.0,0.9207676381589426
+B2+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,50-99,NONE,27.0,322.0,0.08385093167701864
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,NONE,244.0,260.0,0.9384615384615385
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,LOSS,61.0,61.0,1.0
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,GROWTH,45.0,63.0,0.7142857142857143
+B2+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,mean3,,384.0,0.8842490842490842
+B2+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,>=100,NONE,16.0,260.0,0.06153846153846154
+B2+,DENSITY_LINE,cv,all,confusion,true NONE,pred NONE,,1059.0,
+B2+,DENSITY_LINE,cv,all,confusion,true NONE,pred LOSS,,17.0,
+B2+,DENSITY_LINE,cv,all,confusion,true NONE,pred GROWTH,,289.0,
+B2+,DENSITY_LINE,cv,all,confusion,true LOSS,pred NONE,,10.0,
+B2+,DENSITY_LINE,cv,all,confusion,true LOSS,pred LOSS,,280.0,
+B2+,DENSITY_LINE,cv,all,confusion,true LOSS,pred GROWTH,,3.0,
+B2+,DENSITY_LINE,cv,all,confusion,true GROWTH,pred NONE,,58.0,
+B2+,DENSITY_LINE,cv,all,confusion,true GROWTH,pred LOSS,,0.0,
+B2+,DENSITY_LINE,cv,all,confusion,true GROWTH,pred GROWTH,,235.0,
+B2+,DENSITY_LINE,cv,covered,primary_fold,fold1,mean3,,521.0,0.8287995473361326
+B2+,DENSITY_LINE,cv,covered,primary_fold,fold2,mean3,,503.0,0.8356405400730172
+B2+,DENSITY_LINE,cv,covered,primary_fold,fold3,mean3,,359.0,0.8916035991870168
+B2+,DENSITY_LINE,cv,covered,primary_fold,fold4,mean3,,542.0,0.8681082285586953
+B2+,DENSITY_LINE,cv,covered,primary_cv_mean,mean_of_4_folds,mean3,,1925.0,0.8560379787887155
+B2+,DENSITY_LINE,cv,covered,recall,all,NONE,1041.0,1347.0,0.7728285077951003
+B2+,DENSITY_LINE,cv,covered,recall,all,LOSS,280.0,287.0,0.975609756097561
+B2+,DENSITY_LINE,cv,covered,recall,all,GROWTH,235.0,291.0,0.8075601374570447
+B2+,DENSITY_LINE,cv,covered,pooled_primary,all,mean3,,,0.8519994671165687
+B2+,DENSITY_LINE,cv,covered,none_called_changed,all,NONE,306.0,1347.0,0.22717149220489977
+B2+,DENSITY_LINE,cv,covered,recall_by_change_bin,LOSS <=-50,LOSS,97.0,98.0,0.9897959183673469
+B2+,DENSITY_LINE,cv,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,94.0,94.0,1.0
+B2+,DENSITY_LINE,cv,covered,recall_by_change_bin,LOSS >-30,LOSS,89.0,95.0,0.9368421052631579
+B2+,DENSITY_LINE,cv,covered,recall_by_change_bin,NONE 0,NONE,1041.0,1347.0,0.7728285077951003
+B2+,DENSITY_LINE,cv,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,50.0,98.0,0.5102040816326531
+B2+,DENSITY_LINE,cv,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,89.0,97.0,0.9175257731958762
+B2+,DENSITY_LINE,cv,covered,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,96.0,1.0
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,NONE,399.0,617.0,0.646677471636953
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,LOSS,139.0,146.0,0.952054794520548
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,GROWTH,121.0,137.0,0.8832116788321168
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,mean3,,900.0,0.8273146483298727
+B2+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,<10,NONE,218.0,617.0,0.353322528363047
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,NONE,402.0,467.0,0.860813704496788
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,GROWTH,62.0,87.0,0.7126436781609196
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,mean3,,627.0,0.8578191275525692
+B2+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,10-20,NONE,65.0,467.0,0.139186295503212
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,NONE,226.0,248.0,0.9112903225806451
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,GROWTH,49.0,62.0,0.7903225806451613
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,mean3,,376.0,0.900537634408602
+B2+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,20-50,NONE,22.0,248.0,0.08870967741935484
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,GROWTH,3.0,5.0,0.6
+B2+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,mean3,,22.0,0.8444444444444444
+B2+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,NONE,94.0,209.0,0.44976076555023925
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,LOSS,47.0,54.0,0.8703703703703703
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,GROWTH,30.0,35.0,0.8571428571428571
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,mean3,,298.0,0.7257579976878222
+B2+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,<10,NONE,115.0,209.0,0.5502392344497608
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,NONE,121.0,193.0,0.6269430051813472
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,LOSS,46.0,46.0,1.0
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,GROWTH,41.0,47.0,0.8723404255319149
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,mean3,,286.0,0.8330944769044207
+B2+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,10-19,NONE,72.0,193.0,0.37305699481865284
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,NONE,287.0,363.0,0.790633608815427
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,LOSS,78.0,78.0,1.0
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,GROWTH,64.0,81.0,0.7901234567901234
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,mean3,,522.0,0.8602523552018502
+B2+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,20-49,NONE,76.0,363.0,0.209366391184573
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,NONE,295.0,322.0,0.9161490683229814
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,LOSS,48.0,48.0,1.0
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,GROWTH,55.0,65.0,0.8461538461538461
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,mean3,,435.0,0.9207676381589426
+B2+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,50-99,NONE,27.0,322.0,0.08385093167701864
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,NONE,244.0,260.0,0.9384615384615385
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,LOSS,61.0,61.0,1.0
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,GROWTH,45.0,63.0,0.7142857142857143
+B2+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,mean3,,384.0,0.8842490842490842
+B2+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,>=100,NONE,16.0,260.0,0.06153846153846154
+B2+,DENSITY_LINE,cv,covered,confusion,true NONE,pred NONE,,1041.0,
+B2+,DENSITY_LINE,cv,covered,confusion,true NONE,pred LOSS,,17.0,
+B2+,DENSITY_LINE,cv,covered,confusion,true NONE,pred GROWTH,,289.0,
+B2+,DENSITY_LINE,cv,covered,confusion,true LOSS,pred NONE,,4.0,
+B2+,DENSITY_LINE,cv,covered,confusion,true LOSS,pred LOSS,,280.0,
+B2+,DENSITY_LINE,cv,covered,confusion,true LOSS,pred GROWTH,,3.0,
+B2+,DENSITY_LINE,cv,covered,confusion,true GROWTH,pred NONE,,56.0,
+B2+,DENSITY_LINE,cv,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B2+,DENSITY_LINE,cv,covered,confusion,true GROWTH,pred GROWTH,,235.0,
+B2+,DENSITY_LINE,transfer,all,primary_fold,fold1,mean3,,525.0,0.8295958524802639
+B2+,DENSITY_LINE,transfer,all,primary_fold,fold2,mean3,,519.0,0.8127100985682775
+B2+,DENSITY_LINE,transfer,all,primary_fold,fold3,mean3,,362.0,0.8924550087593567
+B2+,DENSITY_LINE,transfer,all,primary_fold,fold4,mean3,,545.0,0.8648327810383146
+B2+,DENSITY_LINE,transfer,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8498984352115532
+B2+,DENSITY_LINE,transfer,all,recall,all,NONE,1059.0,1365.0,0.7758241758241758
+B2+,DENSITY_LINE,transfer,all,recall,all,LOSS,281.0,293.0,0.9590443686006825
+B2+,DENSITY_LINE,transfer,all,recall,all,GROWTH,235.0,293.0,0.8020477815699659
+B2+,DENSITY_LINE,transfer,all,pooled_primary,all,mean3,,,0.845638775331608
+B2+,DENSITY_LINE,transfer,all,none_called_changed,all,NONE,306.0,1365.0,0.22417582417582418
+B2+,DENSITY_LINE,transfer,all,recall_by_change_bin,LOSS <=-50,LOSS,101.0,103.0,0.9805825242718447
+B2+,DENSITY_LINE,transfer,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,89.0,90.0,0.9888888888888889
+B2+,DENSITY_LINE,transfer,all,recall_by_change_bin,LOSS >-30,LOSS,91.0,100.0,0.91
+B2+,DENSITY_LINE,transfer,all,recall_by_change_bin,NONE 0,NONE,1059.0,1365.0,0.7758241758241758
+B2+,DENSITY_LINE,transfer,all,recall_by_change_bin,GROWTH <7.5,GROWTH,50.0,98.0,0.5102040816326531
+B2+,DENSITY_LINE,transfer,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,89.0,98.0,0.9081632653061225
+B2+,DENSITY_LINE,transfer,all,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,97.0,0.9896907216494846
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,NONE,417.0,635.0,0.6566929133858268
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,LOSS,140.0,152.0,0.9210526315789473
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,GROWTH,121.0,139.0,0.8705035971223022
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,mean3,,926.0,0.8160830473623588
+B2+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,<10,NONE,218.0,635.0,0.34330708661417325
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,NONE,402.0,467.0,0.860813704496788
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,GROWTH,62.0,87.0,0.7126436781609196
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,mean3,,627.0,0.8578191275525692
+B2+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,10-20,NONE,65.0,467.0,0.139186295503212
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,NONE,226.0,248.0,0.9112903225806451
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,GROWTH,49.0,62.0,0.7903225806451613
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,mean3,,376.0,0.900537634408602
+B2+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,20-50,NONE,22.0,248.0,0.08870967741935484
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,GROWTH,3.0,5.0,0.6
+B2+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,mean3,,22.0,0.8444444444444444
+B2+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,NONE,112.0,227.0,0.4933920704845815
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,LOSS,48.0,60.0,0.8
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,GROWTH,30.0,37.0,0.8108108108108109
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,mean3,,324.0,0.7014009604317976
+B2+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,<10,NONE,115.0,227.0,0.5066079295154186
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,NONE,121.0,193.0,0.6269430051813472
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,LOSS,46.0,46.0,1.0
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,GROWTH,41.0,47.0,0.8723404255319149
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,mean3,,286.0,0.8330944769044207
+B2+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,10-19,NONE,72.0,193.0,0.37305699481865284
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,NONE,287.0,363.0,0.790633608815427
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,LOSS,78.0,78.0,1.0
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,GROWTH,64.0,81.0,0.7901234567901234
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,mean3,,522.0,0.8602523552018502
+B2+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,20-49,NONE,76.0,363.0,0.209366391184573
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,NONE,295.0,322.0,0.9161490683229814
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,LOSS,48.0,48.0,1.0
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,GROWTH,55.0,65.0,0.8461538461538461
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,mean3,,435.0,0.9207676381589426
+B2+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,50-99,NONE,27.0,322.0,0.08385093167701864
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,NONE,244.0,260.0,0.9384615384615385
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,LOSS,61.0,61.0,1.0
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,GROWTH,45.0,63.0,0.7142857142857143
+B2+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,mean3,,384.0,0.8842490842490842
+B2+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,>=100,NONE,16.0,260.0,0.06153846153846154
+B2+,DENSITY_LINE,transfer,all,confusion,true NONE,pred NONE,,1059.0,
+B2+,DENSITY_LINE,transfer,all,confusion,true NONE,pred LOSS,,17.0,
+B2+,DENSITY_LINE,transfer,all,confusion,true NONE,pred GROWTH,,289.0,
+B2+,DENSITY_LINE,transfer,all,confusion,true LOSS,pred NONE,,10.0,
+B2+,DENSITY_LINE,transfer,all,confusion,true LOSS,pred LOSS,,281.0,
+B2+,DENSITY_LINE,transfer,all,confusion,true LOSS,pred GROWTH,,2.0,
+B2+,DENSITY_LINE,transfer,all,confusion,true GROWTH,pred NONE,,58.0,
+B2+,DENSITY_LINE,transfer,all,confusion,true GROWTH,pred LOSS,,0.0,
+B2+,DENSITY_LINE,transfer,all,confusion,true GROWTH,pred GROWTH,,235.0,
+B2+,DENSITY_LINE,transfer,covered,primary_fold,fold1,mean3,,521.0,0.8287995473361326
+B2+,DENSITY_LINE,transfer,covered,primary_fold,fold2,mean3,,503.0,0.8356405400730172
+B2+,DENSITY_LINE,transfer,covered,primary_fold,fold3,mean3,,359.0,0.8976642052476228
+B2+,DENSITY_LINE,transfer,covered,primary_fold,fold4,mean3,,542.0,0.8681082285586953
+B2+,DENSITY_LINE,transfer,covered,primary_cv_mean,mean_of_4_folds,mean3,,1925.0,0.857553130303867
+B2+,DENSITY_LINE,transfer,covered,recall,all,NONE,1041.0,1347.0,0.7728285077951003
+B2+,DENSITY_LINE,transfer,covered,recall,all,LOSS,281.0,287.0,0.9790940766550522
+B2+,DENSITY_LINE,transfer,covered,recall,all,GROWTH,235.0,291.0,0.8075601374570447
+B2+,DENSITY_LINE,transfer,covered,pooled_primary,all,mean3,,,0.853160907302399
+B2+,DENSITY_LINE,transfer,covered,none_called_changed,all,NONE,306.0,1347.0,0.22717149220489977
+B2+,DENSITY_LINE,transfer,covered,recall_by_change_bin,LOSS <=-50,LOSS,101.0,101.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,89.0,89.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_change_bin,LOSS >-30,LOSS,91.0,97.0,0.9381443298969072
+B2+,DENSITY_LINE,transfer,covered,recall_by_change_bin,NONE 0,NONE,1041.0,1347.0,0.7728285077951003
+B2+,DENSITY_LINE,transfer,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,50.0,98.0,0.5102040816326531
+B2+,DENSITY_LINE,transfer,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,89.0,97.0,0.9175257731958762
+B2+,DENSITY_LINE,transfer,covered,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,96.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,NONE,399.0,617.0,0.646677471636953
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,LOSS,140.0,146.0,0.958904109589041
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,GROWTH,121.0,137.0,0.8832116788321168
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,mean3,,900.0,0.8295977533527036
+B2+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,<10,NONE,218.0,617.0,0.353322528363047
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,NONE,402.0,467.0,0.860813704496788
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,GROWTH,62.0,87.0,0.7126436781609196
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,mean3,,627.0,0.8578191275525692
+B2+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,10-20,NONE,65.0,467.0,0.139186295503212
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,NONE,226.0,248.0,0.9112903225806451
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,GROWTH,49.0,62.0,0.7903225806451613
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,mean3,,376.0,0.900537634408602
+B2+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,20-50,NONE,22.0,248.0,0.08870967741935484
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,GROWTH,3.0,5.0,0.6
+B2+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,mean3,,22.0,0.8444444444444444
+B2+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,NONE,94.0,209.0,0.44976076555023925
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,LOSS,48.0,54.0,0.8888888888888888
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,GROWTH,30.0,35.0,0.8571428571428571
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,mean3,,298.0,0.7319308371939951
+B2+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,<10,NONE,115.0,209.0,0.5502392344497608
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,NONE,121.0,193.0,0.6269430051813472
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,LOSS,46.0,46.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,GROWTH,41.0,47.0,0.8723404255319149
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,mean3,,286.0,0.8330944769044207
+B2+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,10-19,NONE,72.0,193.0,0.37305699481865284
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,NONE,287.0,363.0,0.790633608815427
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,LOSS,78.0,78.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,GROWTH,64.0,81.0,0.7901234567901234
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,mean3,,522.0,0.8602523552018502
+B2+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,20-49,NONE,76.0,363.0,0.209366391184573
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,NONE,295.0,322.0,0.9161490683229814
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,LOSS,48.0,48.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,GROWTH,55.0,65.0,0.8461538461538461
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,mean3,,435.0,0.9207676381589426
+B2+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,50-99,NONE,27.0,322.0,0.08385093167701864
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,NONE,244.0,260.0,0.9384615384615385
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,LOSS,61.0,61.0,1.0
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,GROWTH,45.0,63.0,0.7142857142857143
+B2+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,mean3,,384.0,0.8842490842490842
+B2+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,>=100,NONE,16.0,260.0,0.06153846153846154
+B2+,DENSITY_LINE,transfer,covered,confusion,true NONE,pred NONE,,1041.0,
+B2+,DENSITY_LINE,transfer,covered,confusion,true NONE,pred LOSS,,17.0,
+B2+,DENSITY_LINE,transfer,covered,confusion,true NONE,pred GROWTH,,289.0,
+B2+,DENSITY_LINE,transfer,covered,confusion,true LOSS,pred NONE,,4.0,
+B2+,DENSITY_LINE,transfer,covered,confusion,true LOSS,pred LOSS,,281.0,
+B2+,DENSITY_LINE,transfer,covered,confusion,true LOSS,pred GROWTH,,2.0,
+B2+,DENSITY_LINE,transfer,covered,confusion,true GROWTH,pred NONE,,56.0,
+B2+,DENSITY_LINE,transfer,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B2+,DENSITY_LINE,transfer,covered,confusion,true GROWTH,pred GROWTH,,235.0,
+B2F+,DENSITY,cv,all,primary_fold,fold1,mean3,,525.0,0.8852433133026983
+B2F+,DENSITY,cv,all,primary_fold,fold2,mean3,,519.0,0.9083217346714526
+B2F+,DENSITY,cv,all,primary_fold,fold3,mean3,,362.0,0.8864229972925625
+B2F+,DENSITY,cv,all,primary_fold,fold4,mean3,,545.0,0.8732968685537855
+B2F+,DENSITY,cv,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8883212284551247
+B2F+,DENSITY,cv,all,recall,all,NONE,1107.0,1365.0,0.810989010989011
+B2F+,DENSITY,cv,all,recall,all,LOSS,287.0,293.0,0.9795221843003413
+B2F+,DENSITY,cv,all,recall,all,GROWTH,254.0,293.0,0.8668941979522184
+B2F+,DENSITY,cv,all,pooled_primary,all,mean3,,,0.8858017977471903
+B2F+,DENSITY,cv,all,none_called_changed,all,NONE,258.0,1365.0,0.189010989010989
+B2F+,DENSITY,cv,all,recall_by_change_bin,LOSS <=-50,LOSS,99.0,99.0,1.0
+B2F+,DENSITY,cv,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,93.0,96.0,0.96875
+B2F+,DENSITY,cv,all,recall_by_change_bin,LOSS >-30,LOSS,95.0,98.0,0.9693877551020408
+B2F+,DENSITY,cv,all,recall_by_change_bin,NONE 0,NONE,1107.0,1365.0,0.810989010989011
+B2F+,DENSITY,cv,all,recall_by_change_bin,GROWTH <7.5,GROWTH,63.0,98.0,0.6428571428571429
+B2F+,DENSITY,cv,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,95.0,98.0,0.9693877551020408
+B2F+,DENSITY,cv,all,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,97.0,0.9896907216494846
+B2F+,DENSITY,cv,all,recall_by_area_class,<10,NONE,441.0,635.0,0.694488188976378
+B2F+,DENSITY,cv,all,recall_by_area_class,<10,LOSS,146.0,152.0,0.9605263157894737
+B2F+,DENSITY,cv,all,recall_by_area_class,<10,GROWTH,120.0,139.0,0.8633093525179856
+B2F+,DENSITY,cv,all,recall_by_area_class,<10,mean3,,926.0,0.8394412857612791
+B2F+,DENSITY,cv,all,none_called_changed_by_area_class,<10,NONE,194.0,635.0,0.30551181102362207
+B2F+,DENSITY,cv,all,recall_by_area_class,10-20,NONE,417.0,467.0,0.892933618843683
+B2F+,DENSITY,cv,all,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2F+,DENSITY,cv,all,recall_by_area_class,10-20,GROWTH,76.0,87.0,0.8735632183908046
+B2F+,DENSITY,cv,all,recall_by_area_class,10-20,mean3,,627.0,0.922165612411496
+B2F+,DENSITY,cv,all,none_called_changed_by_area_class,10-20,NONE,50.0,467.0,0.10706638115631692
+B2F+,DENSITY,cv,all,recall_by_area_class,20-50,NONE,234.0,248.0,0.9435483870967742
+B2F+,DENSITY,cv,all,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2F+,DENSITY,cv,all,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B2F+,DENSITY,cv,all,recall_by_area_class,20-50,mean3,,376.0,0.9327956989247311
+B2F+,DENSITY,cv,all,none_called_changed_by_area_class,20-50,NONE,14.0,248.0,0.056451612903225805
+B2F+,DENSITY,cv,all,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B2F+,DENSITY,cv,all,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2F+,DENSITY,cv,all,recall_by_area_class,>=50,GROWTH,5.0,5.0,1.0
+B2F+,DENSITY,cv,all,recall_by_area_class,>=50,mean3,,22.0,1.0
+B2F+,DENSITY,cv,all,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B2F+,DENSITY,cv,all,recall_by_returns_bin,<10,NONE,67.0,160.0,0.41875
+B2F+,DENSITY,cv,all,recall_by_returns_bin,<10,LOSS,43.0,49.0,0.8775510204081632
+B2F+,DENSITY,cv,all,recall_by_returns_bin,<10,GROWTH,25.0,30.0,0.8333333333333334
+B2F+,DENSITY,cv,all,recall_by_returns_bin,<10,mean3,,239.0,0.7098781179138323
+B2F+,DENSITY,cv,all,none_called_changed_by_returns_bin,<10,NONE,93.0,160.0,0.58125
+B2F+,DENSITY,cv,all,recall_by_returns_bin,10-19,NONE,106.0,150.0,0.7066666666666667
+B2F+,DENSITY,cv,all,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B2F+,DENSITY,cv,all,recall_by_returns_bin,10-19,GROWTH,29.0,33.0,0.8787878787878788
+B2F+,DENSITY,cv,all,recall_by_returns_bin,10-19,mean3,,212.0,0.8618181818181818
+B2F+,DENSITY,cv,all,none_called_changed_by_returns_bin,10-19,NONE,44.0,150.0,0.29333333333333333
+B2F+,DENSITY,cv,all,recall_by_returns_bin,20-49,NONE,288.0,361.0,0.7977839335180056
+B2F+,DENSITY,cv,all,recall_by_returns_bin,20-49,LOSS,80.0,80.0,1.0
+B2F+,DENSITY,cv,all,recall_by_returns_bin,20-49,GROWTH,68.0,80.0,0.85
+B2F+,DENSITY,cv,all,recall_by_returns_bin,20-49,mean3,,521.0,0.8825946445060019
+B2F+,DENSITY,cv,all,none_called_changed_by_returns_bin,20-49,NONE,73.0,361.0,0.20221606648199447
+B2F+,DENSITY,cv,all,recall_by_returns_bin,50-99,NONE,339.0,379.0,0.8944591029023746
+B2F+,DENSITY,cv,all,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B2F+,DENSITY,cv,all,recall_by_returns_bin,50-99,GROWTH,67.0,70.0,0.9571428571428572
+B2F+,DENSITY,cv,all,recall_by_returns_bin,50-99,mean3,,515.0,0.9505339866817439
+B2F+,DENSITY,cv,all,none_called_changed_by_returns_bin,50-99,NONE,40.0,379.0,0.10554089709762533
+B2F+,DENSITY,cv,all,recall_by_returns_bin,>=100,NONE,307.0,315.0,0.9746031746031746
+B2F+,DENSITY,cv,all,recall_by_returns_bin,>=100,LOSS,69.0,69.0,1.0
+B2F+,DENSITY,cv,all,recall_by_returns_bin,>=100,GROWTH,65.0,80.0,0.8125
+B2F+,DENSITY,cv,all,recall_by_returns_bin,>=100,mean3,,464.0,0.9290343915343916
+B2F+,DENSITY,cv,all,none_called_changed_by_returns_bin,>=100,NONE,8.0,315.0,0.025396825396825397
+B2F+,DENSITY,cv,all,confusion,true NONE,pred NONE,,1107.0,
+B2F+,DENSITY,cv,all,confusion,true NONE,pred LOSS,,5.0,
+B2F+,DENSITY,cv,all,confusion,true NONE,pred GROWTH,,253.0,
+B2F+,DENSITY,cv,all,confusion,true LOSS,pred NONE,,3.0,
+B2F+,DENSITY,cv,all,confusion,true LOSS,pred LOSS,,287.0,
+B2F+,DENSITY,cv,all,confusion,true LOSS,pred GROWTH,,3.0,
+B2F+,DENSITY,cv,all,confusion,true GROWTH,pred NONE,,39.0,
+B2F+,DENSITY,cv,all,confusion,true GROWTH,pred LOSS,,0.0,
+B2F+,DENSITY,cv,all,confusion,true GROWTH,pred GROWTH,,254.0,
+B2F+,DENSITY,cv,covered,primary_fold,fold1,mean3,,523.0,0.8848869341152428
+B2F+,DENSITY,cv,covered,primary_fold,fold2,mean3,,516.0,0.9078388657091164
+B2F+,DENSITY,cv,covered,primary_fold,fold3,mean3,,359.0,0.892832533530208
+B2F+,DENSITY,cv,covered,primary_fold,fold4,mean3,,543.0,0.8768295875651472
+B2F+,DENSITY,cv,covered,primary_cv_mean,mean_of_4_folds,mean3,,1941.0,0.8905969802299285
+B2F+,DENSITY,cv,covered,recall,all,NONE,1099.0,1357.0,0.8098747236551216
+B2F+,DENSITY,cv,covered,recall,all,LOSS,287.0,292.0,0.9828767123287672
+B2F+,DENSITY,cv,covered,recall,all,GROWTH,254.0,292.0,0.8698630136986302
+B2F+,DENSITY,cv,covered,pooled_primary,all,mean3,,,0.8875381498941729
+B2F+,DENSITY,cv,covered,none_called_changed,all,NONE,258.0,1357.0,0.1901252763448784
+B2F+,DENSITY,cv,covered,recall_by_change_bin,LOSS <=-50,LOSS,99.0,99.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,93.0,95.0,0.9789473684210527
+B2F+,DENSITY,cv,covered,recall_by_change_bin,LOSS >-30,LOSS,95.0,98.0,0.9693877551020408
+B2F+,DENSITY,cv,covered,recall_by_change_bin,NONE 0,NONE,1099.0,1357.0,0.8098747236551216
+B2F+,DENSITY,cv,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,63.0,98.0,0.6428571428571429
+B2F+,DENSITY,cv,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,95.0,98.0,0.9693877551020408
+B2F+,DENSITY,cv,covered,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,96.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_area_class,<10,NONE,433.0,627.0,0.6905901116427432
+B2F+,DENSITY,cv,covered,recall_by_area_class,<10,LOSS,146.0,151.0,0.9668874172185431
+B2F+,DENSITY,cv,covered,recall_by_area_class,<10,GROWTH,120.0,138.0,0.8695652173913043
+B2F+,DENSITY,cv,covered,recall_by_area_class,<10,mean3,,916.0,0.8423475820841969
+B2F+,DENSITY,cv,covered,none_called_changed_by_area_class,<10,NONE,194.0,627.0,0.3094098883572568
+B2F+,DENSITY,cv,covered,recall_by_area_class,10-20,NONE,417.0,467.0,0.892933618843683
+B2F+,DENSITY,cv,covered,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_area_class,10-20,GROWTH,76.0,87.0,0.8735632183908046
+B2F+,DENSITY,cv,covered,recall_by_area_class,10-20,mean3,,627.0,0.922165612411496
+B2F+,DENSITY,cv,covered,none_called_changed_by_area_class,10-20,NONE,50.0,467.0,0.10706638115631692
+B2F+,DENSITY,cv,covered,recall_by_area_class,20-50,NONE,234.0,248.0,0.9435483870967742
+B2F+,DENSITY,cv,covered,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B2F+,DENSITY,cv,covered,recall_by_area_class,20-50,mean3,,376.0,0.9327956989247311
+B2F+,DENSITY,cv,covered,none_called_changed_by_area_class,20-50,NONE,14.0,248.0,0.056451612903225805
+B2F+,DENSITY,cv,covered,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_area_class,>=50,GROWTH,5.0,5.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_area_class,>=50,mean3,,22.0,1.0
+B2F+,DENSITY,cv,covered,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,<10,NONE,59.0,152.0,0.3881578947368421
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,<10,LOSS,43.0,48.0,0.8958333333333334
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,<10,GROWTH,25.0,29.0,0.8620689655172413
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,<10,mean3,,229.0,0.7153533978624722
+B2F+,DENSITY,cv,covered,none_called_changed_by_returns_bin,<10,NONE,93.0,152.0,0.6118421052631579
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,10-19,NONE,106.0,150.0,0.7066666666666667
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,10-19,GROWTH,29.0,33.0,0.8787878787878788
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,10-19,mean3,,212.0,0.8618181818181818
+B2F+,DENSITY,cv,covered,none_called_changed_by_returns_bin,10-19,NONE,44.0,150.0,0.29333333333333333
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,20-49,NONE,288.0,361.0,0.7977839335180056
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,20-49,LOSS,80.0,80.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,20-49,GROWTH,68.0,80.0,0.85
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,20-49,mean3,,521.0,0.8825946445060019
+B2F+,DENSITY,cv,covered,none_called_changed_by_returns_bin,20-49,NONE,73.0,361.0,0.20221606648199447
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,50-99,NONE,339.0,379.0,0.8944591029023746
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,50-99,GROWTH,67.0,70.0,0.9571428571428572
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,50-99,mean3,,515.0,0.9505339866817439
+B2F+,DENSITY,cv,covered,none_called_changed_by_returns_bin,50-99,NONE,40.0,379.0,0.10554089709762533
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,>=100,NONE,307.0,315.0,0.9746031746031746
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,>=100,LOSS,69.0,69.0,1.0
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,>=100,GROWTH,65.0,80.0,0.8125
+B2F+,DENSITY,cv,covered,recall_by_returns_bin,>=100,mean3,,464.0,0.9290343915343916
+B2F+,DENSITY,cv,covered,none_called_changed_by_returns_bin,>=100,NONE,8.0,315.0,0.025396825396825397
+B2F+,DENSITY,cv,covered,confusion,true NONE,pred NONE,,1099.0,
+B2F+,DENSITY,cv,covered,confusion,true NONE,pred LOSS,,5.0,
+B2F+,DENSITY,cv,covered,confusion,true NONE,pred GROWTH,,253.0,
+B2F+,DENSITY,cv,covered,confusion,true LOSS,pred NONE,,2.0,
+B2F+,DENSITY,cv,covered,confusion,true LOSS,pred LOSS,,287.0,
+B2F+,DENSITY,cv,covered,confusion,true LOSS,pred GROWTH,,3.0,
+B2F+,DENSITY,cv,covered,confusion,true GROWTH,pred NONE,,38.0,
+B2F+,DENSITY,cv,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B2F+,DENSITY,cv,covered,confusion,true GROWTH,pred GROWTH,,254.0,
+B2F+,DENSITY,transfer,all,primary_fold,fold1,mean3,,525.0,0.8807988688582538
+B2F+,DENSITY,transfer,all,primary_fold,fold2,mean3,,519.0,0.8990624754121934
+B2F+,DENSITY,transfer,all,primary_fold,fold3,mean3,,362.0,0.8923753782449436
+B2F+,DENSITY,transfer,all,primary_fold,fold4,mean3,,545.0,0.8695931648500818
+B2F+,DENSITY,transfer,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8854574718413681
+B2F+,DENSITY,transfer,all,recall,all,NONE,1107.0,1365.0,0.810989010989011
+B2F+,DENSITY,transfer,all,recall,all,LOSS,284.0,293.0,0.9692832764505119
+B2F+,DENSITY,transfer,all,recall,all,GROWTH,254.0,293.0,0.8668941979522184
+B2F+,DENSITY,transfer,all,pooled_primary,all,mean3,,,0.8823888284639138
+B2F+,DENSITY,transfer,all,none_called_changed,all,NONE,258.0,1365.0,0.189010989010989
+B2F+,DENSITY,transfer,all,recall_by_change_bin,LOSS <=-50,LOSS,100.0,103.0,0.970873786407767
+B2F+,DENSITY,transfer,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,89.0,90.0,0.9888888888888889
+B2F+,DENSITY,transfer,all,recall_by_change_bin,LOSS >-30,LOSS,95.0,100.0,0.95
+B2F+,DENSITY,transfer,all,recall_by_change_bin,NONE 0,NONE,1107.0,1365.0,0.810989010989011
+B2F+,DENSITY,transfer,all,recall_by_change_bin,GROWTH <7.5,GROWTH,63.0,98.0,0.6428571428571429
+B2F+,DENSITY,transfer,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,95.0,98.0,0.9693877551020408
+B2F+,DENSITY,transfer,all,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,97.0,0.9896907216494846
+B2F+,DENSITY,transfer,all,recall_by_area_class,<10,NONE,441.0,635.0,0.694488188976378
+B2F+,DENSITY,transfer,all,recall_by_area_class,<10,LOSS,144.0,152.0,0.9473684210526315
+B2F+,DENSITY,transfer,all,recall_by_area_class,<10,GROWTH,120.0,139.0,0.8633093525179856
+B2F+,DENSITY,transfer,all,recall_by_area_class,<10,mean3,,926.0,0.8350553208489983
+B2F+,DENSITY,transfer,all,none_called_changed_by_area_class,<10,NONE,194.0,635.0,0.30551181102362207
+B2F+,DENSITY,transfer,all,recall_by_area_class,10-20,NONE,417.0,467.0,0.892933618843683
+B2F+,DENSITY,transfer,all,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2F+,DENSITY,transfer,all,recall_by_area_class,10-20,GROWTH,76.0,87.0,0.8735632183908046
+B2F+,DENSITY,transfer,all,recall_by_area_class,10-20,mean3,,627.0,0.922165612411496
+B2F+,DENSITY,transfer,all,none_called_changed_by_area_class,10-20,NONE,50.0,467.0,0.10706638115631692
+B2F+,DENSITY,transfer,all,recall_by_area_class,20-50,NONE,234.0,248.0,0.9435483870967742
+B2F+,DENSITY,transfer,all,recall_by_area_class,20-50,LOSS,65.0,66.0,0.9848484848484849
+B2F+,DENSITY,transfer,all,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B2F+,DENSITY,transfer,all,recall_by_area_class,20-50,mean3,,376.0,0.9277451938742262
+B2F+,DENSITY,transfer,all,none_called_changed_by_area_class,20-50,NONE,14.0,248.0,0.056451612903225805
+B2F+,DENSITY,transfer,all,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B2F+,DENSITY,transfer,all,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2F+,DENSITY,transfer,all,recall_by_area_class,>=50,GROWTH,5.0,5.0,1.0
+B2F+,DENSITY,transfer,all,recall_by_area_class,>=50,mean3,,22.0,1.0
+B2F+,DENSITY,transfer,all,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,<10,NONE,67.0,160.0,0.41875
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,<10,LOSS,42.0,49.0,0.8571428571428571
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,<10,GROWTH,25.0,30.0,0.8333333333333334
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,<10,mean3,,239.0,0.7030753968253968
+B2F+,DENSITY,transfer,all,none_called_changed_by_returns_bin,<10,NONE,93.0,160.0,0.58125
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,10-19,NONE,106.0,150.0,0.7066666666666667
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,10-19,GROWTH,29.0,33.0,0.8787878787878788
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,10-19,mean3,,212.0,0.8618181818181818
+B2F+,DENSITY,transfer,all,none_called_changed_by_returns_bin,10-19,NONE,44.0,150.0,0.29333333333333333
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,20-49,NONE,288.0,361.0,0.7977839335180056
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,20-49,LOSS,79.0,80.0,0.9875
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,20-49,GROWTH,68.0,80.0,0.85
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,20-49,mean3,,521.0,0.8784279778393352
+B2F+,DENSITY,transfer,all,none_called_changed_by_returns_bin,20-49,NONE,73.0,361.0,0.20221606648199447
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,50-99,NONE,339.0,379.0,0.8944591029023746
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,50-99,GROWTH,67.0,70.0,0.9571428571428572
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,50-99,mean3,,515.0,0.9505339866817439
+B2F+,DENSITY,transfer,all,none_called_changed_by_returns_bin,50-99,NONE,40.0,379.0,0.10554089709762533
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,>=100,NONE,307.0,315.0,0.9746031746031746
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,>=100,LOSS,68.0,69.0,0.9855072463768116
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,>=100,GROWTH,65.0,80.0,0.8125
+B2F+,DENSITY,transfer,all,recall_by_returns_bin,>=100,mean3,,464.0,0.9242034736599954
+B2F+,DENSITY,transfer,all,none_called_changed_by_returns_bin,>=100,NONE,8.0,315.0,0.025396825396825397
+B2F+,DENSITY,transfer,all,confusion,true NONE,pred NONE,,1107.0,
+B2F+,DENSITY,transfer,all,confusion,true NONE,pred LOSS,,5.0,
+B2F+,DENSITY,transfer,all,confusion,true NONE,pred GROWTH,,253.0,
+B2F+,DENSITY,transfer,all,confusion,true LOSS,pred NONE,,6.0,
+B2F+,DENSITY,transfer,all,confusion,true LOSS,pred LOSS,,284.0,
+B2F+,DENSITY,transfer,all,confusion,true LOSS,pred GROWTH,,3.0,
+B2F+,DENSITY,transfer,all,confusion,true GROWTH,pred NONE,,39.0,
+B2F+,DENSITY,transfer,all,confusion,true GROWTH,pred LOSS,,0.0,
+B2F+,DENSITY,transfer,all,confusion,true GROWTH,pred GROWTH,,254.0,
+B2F+,DENSITY,transfer,covered,primary_fold,fold1,mean3,,523.0,0.8804424896707984
+B2F+,DENSITY,transfer,covered,primary_fold,fold2,mean3,,516.0,0.8985796064498571
+B2F+,DENSITY,transfer,covered,primary_fold,fold3,mean3,,359.0,0.8987849144825889
+B2F+,DENSITY,transfer,covered,primary_fold,fold4,mean3,,543.0,0.8730842692130872
+B2F+,DENSITY,transfer,covered,primary_cv_mean,mean_of_4_folds,mean3,,1941.0,0.887722819954083
+B2F+,DENSITY,transfer,covered,recall,all,NONE,1099.0,1357.0,0.8098747236551216
+B2F+,DENSITY,transfer,covered,recall,all,LOSS,284.0,292.0,0.9726027397260274
+B2F+,DENSITY,transfer,covered,recall,all,GROWTH,254.0,292.0,0.8698630136986302
+B2F+,DENSITY,transfer,covered,pooled_primary,all,mean3,,,0.8841134923599264
+B2F+,DENSITY,transfer,covered,none_called_changed,all,NONE,258.0,1357.0,0.1901252763448784
+B2F+,DENSITY,transfer,covered,recall_by_change_bin,LOSS <=-50,LOSS,100.0,103.0,0.970873786407767
+B2F+,DENSITY,transfer,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,89.0,90.0,0.9888888888888889
+B2F+,DENSITY,transfer,covered,recall_by_change_bin,LOSS >-30,LOSS,95.0,99.0,0.9595959595959596
+B2F+,DENSITY,transfer,covered,recall_by_change_bin,NONE 0,NONE,1099.0,1357.0,0.8098747236551216
+B2F+,DENSITY,transfer,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,63.0,98.0,0.6428571428571429
+B2F+,DENSITY,transfer,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,95.0,98.0,0.9693877551020408
+B2F+,DENSITY,transfer,covered,recall_by_change_bin,GROWTH >=15,GROWTH,96.0,96.0,1.0
+B2F+,DENSITY,transfer,covered,recall_by_area_class,<10,NONE,433.0,627.0,0.6905901116427432
+B2F+,DENSITY,transfer,covered,recall_by_area_class,<10,LOSS,144.0,151.0,0.9536423841059603
+B2F+,DENSITY,transfer,covered,recall_by_area_class,<10,GROWTH,120.0,138.0,0.8695652173913043
+B2F+,DENSITY,transfer,covered,recall_by_area_class,<10,mean3,,916.0,0.8379325710466693
+B2F+,DENSITY,transfer,covered,none_called_changed_by_area_class,<10,NONE,194.0,627.0,0.3094098883572568
+B2F+,DENSITY,transfer,covered,recall_by_area_class,10-20,NONE,417.0,467.0,0.892933618843683
+B2F+,DENSITY,transfer,covered,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2F+,DENSITY,transfer,covered,recall_by_area_class,10-20,GROWTH,76.0,87.0,0.8735632183908046
+B2F+,DENSITY,transfer,covered,recall_by_area_class,10-20,mean3,,627.0,0.922165612411496
+B2F+,DENSITY,transfer,covered,none_called_changed_by_area_class,10-20,NONE,50.0,467.0,0.10706638115631692
+B2F+,DENSITY,transfer,covered,recall_by_area_class,20-50,NONE,234.0,248.0,0.9435483870967742
+B2F+,DENSITY,transfer,covered,recall_by_area_class,20-50,LOSS,65.0,66.0,0.9848484848484849
+B2F+,DENSITY,transfer,covered,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B2F+,DENSITY,transfer,covered,recall_by_area_class,20-50,mean3,,376.0,0.9277451938742262
+B2F+,DENSITY,transfer,covered,none_called_changed_by_area_class,20-50,NONE,14.0,248.0,0.056451612903225805
+B2F+,DENSITY,transfer,covered,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B2F+,DENSITY,transfer,covered,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2F+,DENSITY,transfer,covered,recall_by_area_class,>=50,GROWTH,5.0,5.0,1.0
+B2F+,DENSITY,transfer,covered,recall_by_area_class,>=50,mean3,,22.0,1.0
+B2F+,DENSITY,transfer,covered,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,<10,NONE,59.0,152.0,0.3881578947368421
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,<10,LOSS,42.0,48.0,0.875
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,<10,GROWTH,25.0,29.0,0.8620689655172413
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,<10,mean3,,229.0,0.7084089534180279
+B2F+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,<10,NONE,93.0,152.0,0.6118421052631579
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,NONE,106.0,150.0,0.7066666666666667
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,GROWTH,29.0,33.0,0.8787878787878788
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,mean3,,212.0,0.8618181818181818
+B2F+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,10-19,NONE,44.0,150.0,0.29333333333333333
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,NONE,288.0,361.0,0.7977839335180056
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,LOSS,79.0,80.0,0.9875
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,GROWTH,68.0,80.0,0.85
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,mean3,,521.0,0.8784279778393352
+B2F+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,20-49,NONE,73.0,361.0,0.20221606648199447
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,NONE,339.0,379.0,0.8944591029023746
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,GROWTH,67.0,70.0,0.9571428571428572
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,mean3,,515.0,0.9505339866817439
+B2F+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,50-99,NONE,40.0,379.0,0.10554089709762533
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,NONE,307.0,315.0,0.9746031746031746
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,LOSS,68.0,69.0,0.9855072463768116
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,GROWTH,65.0,80.0,0.8125
+B2F+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,mean3,,464.0,0.9242034736599954
+B2F+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,>=100,NONE,8.0,315.0,0.025396825396825397
+B2F+,DENSITY,transfer,covered,confusion,true NONE,pred NONE,,1099.0,
+B2F+,DENSITY,transfer,covered,confusion,true NONE,pred LOSS,,5.0,
+B2F+,DENSITY,transfer,covered,confusion,true NONE,pred GROWTH,,253.0,
+B2F+,DENSITY,transfer,covered,confusion,true LOSS,pred NONE,,5.0,
+B2F+,DENSITY,transfer,covered,confusion,true LOSS,pred LOSS,,284.0,
+B2F+,DENSITY,transfer,covered,confusion,true LOSS,pred GROWTH,,3.0,
+B2F+,DENSITY,transfer,covered,confusion,true GROWTH,pred NONE,,38.0,
+B2F+,DENSITY,transfer,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B2F+,DENSITY,transfer,covered,confusion,true GROWTH,pred GROWTH,,254.0,
+B2F+,DENSITY_LINE,cv,all,primary_fold,fold1,mean3,,525.0,0.8255932602804288
+B2F+,DENSITY_LINE,cv,all,primary_fold,fold2,mean3,,519.0,0.8088153899999185
+B2F+,DENSITY_LINE,cv,all,primary_fold,fold3,mean3,,362.0,0.879714126453257
+B2F+,DENSITY_LINE,cv,all,primary_fold,fold4,mean3,,545.0,0.8487224018844572
+B2F+,DENSITY_LINE,cv,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8407112946545154
+B2F+,DENSITY_LINE,cv,all,recall,all,NONE,1093.0,1365.0,0.8007326007326008
+B2F+,DENSITY_LINE,cv,all,recall,all,LOSS,277.0,293.0,0.9453924914675768
+B2F+,DENSITY_LINE,cv,all,recall,all,GROWTH,223.0,293.0,0.7610921501706485
+B2F+,DENSITY_LINE,cv,all,pooled_primary,all,mean3,,,0.8357390807902753
+B2F+,DENSITY_LINE,cv,all,none_called_changed,all,NONE,272.0,1365.0,0.19926739926739928
+B2F+,DENSITY_LINE,cv,all,recall_by_change_bin,LOSS <=-50,LOSS,97.0,99.0,0.9797979797979798
+B2F+,DENSITY_LINE,cv,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,94.0,96.0,0.9791666666666666
+B2F+,DENSITY_LINE,cv,all,recall_by_change_bin,LOSS >-30,LOSS,86.0,98.0,0.8775510204081632
+B2F+,DENSITY_LINE,cv,all,recall_by_change_bin,NONE 0,NONE,1093.0,1365.0,0.8007326007326008
+B2F+,DENSITY_LINE,cv,all,recall_by_change_bin,GROWTH <7.5,GROWTH,43.0,98.0,0.4387755102040816
+B2F+,DENSITY_LINE,cv,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,85.0,98.0,0.8673469387755102
+B2F+,DENSITY_LINE,cv,all,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,97.0,0.979381443298969
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,<10,NONE,438.0,635.0,0.6897637795275591
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,<10,LOSS,137.0,152.0,0.9013157894736842
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,<10,GROWTH,112.0,139.0,0.8057553956834532
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,<10,mean3,,926.0,0.7989449882282321
+B2F+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,<10,NONE,197.0,635.0,0.3102362204724409
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,NONE,414.0,467.0,0.8865096359743041
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,GROWTH,59.0,87.0,0.6781609195402298
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,mean3,,627.0,0.8548901851715113
+B2F+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,10-20,NONE,53.0,467.0,0.11349036402569593
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,NONE,227.0,248.0,0.9153225806451613
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,GROWTH,49.0,62.0,0.7903225806451613
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,mean3,,376.0,0.9018817204301075
+B2F+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,20-50,NONE,21.0,248.0,0.0846774193548387
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,LOSS,1.0,2.0,0.5
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,GROWTH,3.0,5.0,0.6
+B2F+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,mean3,,22.0,0.6777777777777777
+B2F+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,NONE,118.0,227.0,0.5198237885462555
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,LOSS,46.0,60.0,0.7666666666666667
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,GROWTH,28.0,37.0,0.7567567567567568
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,mean3,,324.0,0.6810824039898931
+B2F+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,<10,NONE,109.0,227.0,0.4801762114537445
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,NONE,127.0,193.0,0.6580310880829016
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,LOSS,46.0,46.0,1.0
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,GROWTH,38.0,47.0,0.8085106382978723
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,mean3,,286.0,0.822180575460258
+B2F+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,10-19,NONE,66.0,193.0,0.34196891191709844
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,NONE,299.0,363.0,0.8236914600550964
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,LOSS,77.0,78.0,0.9871794871794872
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,GROWTH,62.0,81.0,0.7654320987654321
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,mean3,,522.0,0.8587676820000052
+B2F+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,20-49,NONE,64.0,363.0,0.1763085399449036
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,NONE,302.0,322.0,0.937888198757764
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,LOSS,47.0,48.0,0.9791666666666666
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,GROWTH,52.0,65.0,0.8
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,mean3,,435.0,0.905684955141477
+B2F+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,50-99,NONE,20.0,322.0,0.062111801242236024
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,NONE,247.0,260.0,0.95
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,LOSS,61.0,61.0,1.0
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,GROWTH,43.0,63.0,0.6825396825396826
+B2F+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,mean3,,384.0,0.8775132275132275
+B2F+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,>=100,NONE,13.0,260.0,0.05
+B2F+,DENSITY_LINE,cv,all,confusion,true NONE,pred NONE,,1093.0,
+B2F+,DENSITY_LINE,cv,all,confusion,true NONE,pred LOSS,,9.0,
+B2F+,DENSITY_LINE,cv,all,confusion,true NONE,pred GROWTH,,263.0,
+B2F+,DENSITY_LINE,cv,all,confusion,true LOSS,pred NONE,,13.0,
+B2F+,DENSITY_LINE,cv,all,confusion,true LOSS,pred LOSS,,277.0,
+B2F+,DENSITY_LINE,cv,all,confusion,true LOSS,pred GROWTH,,3.0,
+B2F+,DENSITY_LINE,cv,all,confusion,true GROWTH,pred NONE,,70.0,
+B2F+,DENSITY_LINE,cv,all,confusion,true GROWTH,pred LOSS,,0.0,
+B2F+,DENSITY_LINE,cv,all,confusion,true GROWTH,pred GROWTH,,223.0,
+B2F+,DENSITY_LINE,cv,covered,primary_fold,fold1,mean3,,521.0,0.824757139879091
+B2F+,DENSITY_LINE,cv,covered,primary_fold,fold2,mean3,,503.0,0.8316292931040238
+B2F+,DENSITY_LINE,cv,covered,primary_fold,fold3,mean3,,359.0,0.88475656463523
+B2F+,DENSITY_LINE,cv,covered,primary_fold,fold4,mean3,,542.0,0.8520681573060772
+B2F+,DENSITY_LINE,cv,covered,primary_cv_mean,mean_of_4_folds,mean3,,1925.0,0.8483027887311055
+B2F+,DENSITY_LINE,cv,covered,recall,all,NONE,1075.0,1347.0,0.7980697847067557
+B2F+,DENSITY_LINE,cv,covered,recall,all,LOSS,277.0,287.0,0.9651567944250871
+B2F+,DENSITY_LINE,cv,covered,recall,all,GROWTH,223.0,291.0,0.7663230240549829
+B2F+,DENSITY_LINE,cv,covered,pooled_primary,all,mean3,,,0.8431832010622752
+B2F+,DENSITY_LINE,cv,covered,none_called_changed,all,NONE,272.0,1347.0,0.20193021529324426
+B2F+,DENSITY_LINE,cv,covered,recall_by_change_bin,LOSS <=-50,LOSS,97.0,98.0,0.9897959183673469
+B2F+,DENSITY_LINE,cv,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,94.0,94.0,1.0
+B2F+,DENSITY_LINE,cv,covered,recall_by_change_bin,LOSS >-30,LOSS,86.0,95.0,0.9052631578947369
+B2F+,DENSITY_LINE,cv,covered,recall_by_change_bin,NONE 0,NONE,1075.0,1347.0,0.7980697847067557
+B2F+,DENSITY_LINE,cv,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,43.0,98.0,0.4387755102040816
+B2F+,DENSITY_LINE,cv,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,85.0,97.0,0.8762886597938144
+B2F+,DENSITY_LINE,cv,covered,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,96.0,0.9895833333333334
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,NONE,420.0,617.0,0.6807131280388979
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,LOSS,137.0,146.0,0.9383561643835616
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,GROWTH,112.0,137.0,0.8175182481751825
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,mean3,,900.0,0.8121958468658806
+B2F+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,<10,NONE,197.0,617.0,0.3192868719611021
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,NONE,414.0,467.0,0.8865096359743041
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,GROWTH,59.0,87.0,0.6781609195402298
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,mean3,,627.0,0.8548901851715113
+B2F+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,10-20,NONE,53.0,467.0,0.11349036402569593
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,NONE,227.0,248.0,0.9153225806451613
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,GROWTH,49.0,62.0,0.7903225806451613
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,mean3,,376.0,0.9018817204301075
+B2F+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,20-50,NONE,21.0,248.0,0.0846774193548387
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,LOSS,1.0,2.0,0.5
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,GROWTH,3.0,5.0,0.6
+B2F+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,mean3,,22.0,0.6777777777777777
+B2F+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,NONE,100.0,209.0,0.4784688995215311
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,LOSS,46.0,54.0,0.8518518518518519
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,GROWTH,28.0,35.0,0.8
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,mean3,,298.0,0.7101069171244611
+B2F+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,<10,NONE,109.0,209.0,0.5215311004784688
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,NONE,127.0,193.0,0.6580310880829016
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,LOSS,46.0,46.0,1.0
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,GROWTH,38.0,47.0,0.8085106382978723
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,mean3,,286.0,0.822180575460258
+B2F+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,10-19,NONE,66.0,193.0,0.34196891191709844
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,NONE,299.0,363.0,0.8236914600550964
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,LOSS,77.0,78.0,0.9871794871794872
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,GROWTH,62.0,81.0,0.7654320987654321
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,mean3,,522.0,0.8587676820000052
+B2F+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,20-49,NONE,64.0,363.0,0.1763085399449036
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,NONE,302.0,322.0,0.937888198757764
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,LOSS,47.0,48.0,0.9791666666666666
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,GROWTH,52.0,65.0,0.8
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,mean3,,435.0,0.905684955141477
+B2F+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,50-99,NONE,20.0,322.0,0.062111801242236024
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,NONE,247.0,260.0,0.95
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,LOSS,61.0,61.0,1.0
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,GROWTH,43.0,63.0,0.6825396825396826
+B2F+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,mean3,,384.0,0.8775132275132275
+B2F+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,>=100,NONE,13.0,260.0,0.05
+B2F+,DENSITY_LINE,cv,covered,confusion,true NONE,pred NONE,,1075.0,
+B2F+,DENSITY_LINE,cv,covered,confusion,true NONE,pred LOSS,,9.0,
+B2F+,DENSITY_LINE,cv,covered,confusion,true NONE,pred GROWTH,,263.0,
+B2F+,DENSITY_LINE,cv,covered,confusion,true LOSS,pred NONE,,7.0,
+B2F+,DENSITY_LINE,cv,covered,confusion,true LOSS,pred LOSS,,277.0,
+B2F+,DENSITY_LINE,cv,covered,confusion,true LOSS,pred GROWTH,,3.0,
+B2F+,DENSITY_LINE,cv,covered,confusion,true GROWTH,pred NONE,,68.0,
+B2F+,DENSITY_LINE,cv,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B2F+,DENSITY_LINE,cv,covered,confusion,true GROWTH,pred GROWTH,,223.0,
+B2F+,DENSITY_LINE,transfer,all,primary_fold,fold1,mean3,,525.0,0.8255932602804288
+B2F+,DENSITY_LINE,transfer,all,primary_fold,fold2,mean3,,519.0,0.8041857603702889
+B2F+,DENSITY_LINE,transfer,all,primary_fold,fold3,mean3,,362.0,0.8856665074056379
+B2F+,DENSITY_LINE,transfer,all,primary_fold,fold4,mean3,,545.0,0.8413149944770498
+B2F+,DENSITY_LINE,transfer,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8391901306333513
+B2F+,DENSITY_LINE,transfer,all,recall,all,NONE,1093.0,1365.0,0.8007326007326008
+B2F+,DENSITY_LINE,transfer,all,recall,all,LOSS,275.0,293.0,0.9385665529010239
+B2F+,DENSITY_LINE,transfer,all,recall,all,GROWTH,223.0,293.0,0.7610921501706485
+B2F+,DENSITY_LINE,transfer,all,pooled_primary,all,mean3,,,0.8334637679347576
+B2F+,DENSITY_LINE,transfer,all,none_called_changed,all,NONE,272.0,1365.0,0.19926739926739928
+B2F+,DENSITY_LINE,transfer,all,recall_by_change_bin,LOSS <=-50,LOSS,96.0,103.0,0.9320388349514563
+B2F+,DENSITY_LINE,transfer,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,89.0,90.0,0.9888888888888889
+B2F+,DENSITY_LINE,transfer,all,recall_by_change_bin,LOSS >-30,LOSS,90.0,100.0,0.9
+B2F+,DENSITY_LINE,transfer,all,recall_by_change_bin,NONE 0,NONE,1093.0,1365.0,0.8007326007326008
+B2F+,DENSITY_LINE,transfer,all,recall_by_change_bin,GROWTH <7.5,GROWTH,43.0,98.0,0.4387755102040816
+B2F+,DENSITY_LINE,transfer,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,85.0,98.0,0.8673469387755102
+B2F+,DENSITY_LINE,transfer,all,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,97.0,0.979381443298969
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,NONE,438.0,635.0,0.6897637795275591
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,LOSS,137.0,152.0,0.9013157894736842
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,GROWTH,112.0,139.0,0.8057553956834532
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,mean3,,926.0,0.7989449882282321
+B2F+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,<10,NONE,197.0,635.0,0.3102362204724409
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,NONE,414.0,467.0,0.8865096359743041
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,LOSS,72.0,73.0,0.9863013698630136
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,GROWTH,59.0,87.0,0.6781609195402298
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,mean3,,627.0,0.8503239751258492
+B2F+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,10-20,NONE,53.0,467.0,0.11349036402569593
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,NONE,227.0,248.0,0.9153225806451613
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,LOSS,64.0,66.0,0.9696969696969697
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,GROWTH,49.0,62.0,0.7903225806451613
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,mean3,,376.0,0.8917807103290974
+B2F+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,20-50,NONE,21.0,248.0,0.0846774193548387
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,GROWTH,3.0,5.0,0.6
+B2F+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,mean3,,22.0,0.8444444444444444
+B2F+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,NONE,118.0,227.0,0.5198237885462555
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,LOSS,46.0,60.0,0.7666666666666667
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,GROWTH,28.0,37.0,0.7567567567567568
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,mean3,,324.0,0.6810824039898931
+B2F+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,<10,NONE,109.0,227.0,0.4801762114537445
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,NONE,127.0,193.0,0.6580310880829016
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,LOSS,46.0,46.0,1.0
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,GROWTH,38.0,47.0,0.8085106382978723
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,mean3,,286.0,0.822180575460258
+B2F+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,10-19,NONE,66.0,193.0,0.34196891191709844
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,NONE,299.0,363.0,0.8236914600550964
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,LOSS,77.0,78.0,0.9871794871794872
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,GROWTH,62.0,81.0,0.7654320987654321
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,mean3,,522.0,0.8587676820000052
+B2F+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,20-49,NONE,64.0,363.0,0.1763085399449036
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,NONE,302.0,322.0,0.937888198757764
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,LOSS,46.0,48.0,0.9583333333333334
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,GROWTH,52.0,65.0,0.8
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,mean3,,435.0,0.8987405106970324
+B2F+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,50-99,NONE,20.0,322.0,0.062111801242236024
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,NONE,247.0,260.0,0.95
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,LOSS,60.0,61.0,0.9836065573770492
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,GROWTH,43.0,63.0,0.6825396825396826
+B2F+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,mean3,,384.0,0.8720487466389105
+B2F+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,>=100,NONE,13.0,260.0,0.05
+B2F+,DENSITY_LINE,transfer,all,confusion,true NONE,pred NONE,,1093.0,
+B2F+,DENSITY_LINE,transfer,all,confusion,true NONE,pred LOSS,,9.0,
+B2F+,DENSITY_LINE,transfer,all,confusion,true NONE,pred GROWTH,,263.0,
+B2F+,DENSITY_LINE,transfer,all,confusion,true LOSS,pred NONE,,16.0,
+B2F+,DENSITY_LINE,transfer,all,confusion,true LOSS,pred LOSS,,275.0,
+B2F+,DENSITY_LINE,transfer,all,confusion,true LOSS,pred GROWTH,,2.0,
+B2F+,DENSITY_LINE,transfer,all,confusion,true GROWTH,pred NONE,,70.0,
+B2F+,DENSITY_LINE,transfer,all,confusion,true GROWTH,pred LOSS,,0.0,
+B2F+,DENSITY_LINE,transfer,all,confusion,true GROWTH,pred GROWTH,,223.0,
+B2F+,DENSITY_LINE,transfer,covered,primary_fold,fold1,mean3,,521.0,0.824757139879091
+B2F+,DENSITY_LINE,transfer,covered,primary_fold,fold2,mean3,,503.0,0.8267273323197101
+B2F+,DENSITY_LINE,transfer,covered,primary_fold,fold3,mean3,,359.0,0.890817170695836
+B2F+,DENSITY_LINE,transfer,covered,primary_fold,fold4,mean3,,542.0,0.8445775206019573
+B2F+,DENSITY_LINE,transfer,covered,primary_cv_mean,mean_of_4_folds,mean3,,1925.0,0.8467197908741486
+B2F+,DENSITY_LINE,transfer,covered,recall,all,NONE,1075.0,1347.0,0.7980697847067557
+B2F+,DENSITY_LINE,transfer,covered,recall,all,LOSS,275.0,287.0,0.9581881533101045
+B2F+,DENSITY_LINE,transfer,covered,recall,all,GROWTH,223.0,291.0,0.7663230240549829
+B2F+,DENSITY_LINE,transfer,covered,pooled_primary,all,mean3,,,0.8408603206906143
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed,all,NONE,272.0,1347.0,0.20193021529324426
+B2F+,DENSITY_LINE,transfer,covered,recall_by_change_bin,LOSS <=-50,LOSS,96.0,101.0,0.9504950495049505
+B2F+,DENSITY_LINE,transfer,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,89.0,89.0,1.0
+B2F+,DENSITY_LINE,transfer,covered,recall_by_change_bin,LOSS >-30,LOSS,90.0,97.0,0.9278350515463918
+B2F+,DENSITY_LINE,transfer,covered,recall_by_change_bin,NONE 0,NONE,1075.0,1347.0,0.7980697847067557
+B2F+,DENSITY_LINE,transfer,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,43.0,98.0,0.4387755102040816
+B2F+,DENSITY_LINE,transfer,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,85.0,97.0,0.8762886597938144
+B2F+,DENSITY_LINE,transfer,covered,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,96.0,0.9895833333333334
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,NONE,420.0,617.0,0.6807131280388979
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,LOSS,137.0,146.0,0.9383561643835616
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,GROWTH,112.0,137.0,0.8175182481751825
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,mean3,,900.0,0.8121958468658806
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,<10,NONE,197.0,617.0,0.3192868719611021
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,NONE,414.0,467.0,0.8865096359743041
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,LOSS,72.0,73.0,0.9863013698630136
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,GROWTH,59.0,87.0,0.6781609195402298
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,mean3,,627.0,0.8503239751258492
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,10-20,NONE,53.0,467.0,0.11349036402569593
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,NONE,227.0,248.0,0.9153225806451613
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,LOSS,64.0,66.0,0.9696969696969697
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,GROWTH,49.0,62.0,0.7903225806451613
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,mean3,,376.0,0.8917807103290974
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,20-50,NONE,21.0,248.0,0.0846774193548387
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,GROWTH,3.0,5.0,0.6
+B2F+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,mean3,,22.0,0.8444444444444444
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,NONE,100.0,209.0,0.4784688995215311
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,LOSS,46.0,54.0,0.8518518518518519
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,GROWTH,28.0,35.0,0.8
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,mean3,,298.0,0.7101069171244611
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,<10,NONE,109.0,209.0,0.5215311004784688
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,NONE,127.0,193.0,0.6580310880829016
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,LOSS,46.0,46.0,1.0
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,GROWTH,38.0,47.0,0.8085106382978723
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,mean3,,286.0,0.822180575460258
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,10-19,NONE,66.0,193.0,0.34196891191709844
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,NONE,299.0,363.0,0.8236914600550964
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,LOSS,77.0,78.0,0.9871794871794872
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,GROWTH,62.0,81.0,0.7654320987654321
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,mean3,,522.0,0.8587676820000052
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,20-49,NONE,64.0,363.0,0.1763085399449036
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,NONE,302.0,322.0,0.937888198757764
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,LOSS,46.0,48.0,0.9583333333333334
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,GROWTH,52.0,65.0,0.8
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,mean3,,435.0,0.8987405106970324
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,50-99,NONE,20.0,322.0,0.062111801242236024
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,NONE,247.0,260.0,0.95
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,LOSS,60.0,61.0,0.9836065573770492
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,GROWTH,43.0,63.0,0.6825396825396826
+B2F+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,mean3,,384.0,0.8720487466389105
+B2F+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,>=100,NONE,13.0,260.0,0.05
+B2F+,DENSITY_LINE,transfer,covered,confusion,true NONE,pred NONE,,1075.0,
+B2F+,DENSITY_LINE,transfer,covered,confusion,true NONE,pred LOSS,,9.0,
+B2F+,DENSITY_LINE,transfer,covered,confusion,true NONE,pred GROWTH,,263.0,
+B2F+,DENSITY_LINE,transfer,covered,confusion,true LOSS,pred NONE,,10.0,
+B2F+,DENSITY_LINE,transfer,covered,confusion,true LOSS,pred LOSS,,275.0,
+B2F+,DENSITY_LINE,transfer,covered,confusion,true LOSS,pred GROWTH,,2.0,
+B2F+,DENSITY_LINE,transfer,covered,confusion,true GROWTH,pred NONE,,68.0,
+B2F+,DENSITY_LINE,transfer,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B2F+,DENSITY_LINE,transfer,covered,confusion,true GROWTH,pred GROWTH,,223.0,
+B5+,DENSITY,cv,all,primary_fold,fold1,mean3,,525.0,0.8939036172970426
+B5+,DENSITY,cv,all,primary_fold,fold2,mean3,,519.0,0.9124484164774254
+B5+,DENSITY,cv,all,primary_fold,fold3,mean3,,362.0,0.9069915591654722
+B5+,DENSITY,cv,all,primary_fold,fold4,mean3,,545.0,0.8861833087129529
+B5+,DENSITY,cv,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8998817254132233
+B5+,DENSITY,cv,all,recall,all,NONE,1202.0,1365.0,0.8805860805860806
+B5+,DENSITY,cv,all,recall,all,LOSS,288.0,293.0,0.9829351535836177
+B5+,DENSITY,cv,all,recall,all,GROWTH,243.0,293.0,0.8293515358361775
+B5+,DENSITY,cv,all,pooled_primary,all,mean3,,,0.8976242566686253
+B5+,DENSITY,cv,all,none_called_changed,all,NONE,163.0,1365.0,0.11941391941391942
+B5+,DENSITY,cv,all,recall_by_change_bin,LOSS <=-50,LOSS,99.0,99.0,1.0
+B5+,DENSITY,cv,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,94.0,96.0,0.9791666666666666
+B5+,DENSITY,cv,all,recall_by_change_bin,LOSS >-30,LOSS,95.0,98.0,0.9693877551020408
+B5+,DENSITY,cv,all,recall_by_change_bin,NONE 0,NONE,1202.0,1365.0,0.8805860805860806
+B5+,DENSITY,cv,all,recall_by_change_bin,GROWTH <7.5,GROWTH,57.0,98.0,0.5816326530612245
+B5+,DENSITY,cv,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,91.0,98.0,0.9285714285714286
+B5+,DENSITY,cv,all,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,97.0,0.979381443298969
+B5+,DENSITY,cv,all,recall_by_area_class,<10,NONE,516.0,635.0,0.8125984251968504
+B5+,DENSITY,cv,all,recall_by_area_class,<10,LOSS,147.0,152.0,0.9671052631578947
+B5+,DENSITY,cv,all,recall_by_area_class,<10,GROWTH,113.0,139.0,0.8129496402877698
+B5+,DENSITY,cv,all,recall_by_area_class,<10,mean3,,926.0,0.8642177762141717
+B5+,DENSITY,cv,all,none_called_changed_by_area_class,<10,NONE,119.0,635.0,0.18740157480314962
+B5+,DENSITY,cv,all,recall_by_area_class,10-20,NONE,432.0,467.0,0.9250535331905781
+B5+,DENSITY,cv,all,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B5+,DENSITY,cv,all,recall_by_area_class,10-20,GROWTH,71.0,87.0,0.8160919540229885
+B5+,DENSITY,cv,all,recall_by_area_class,10-20,mean3,,627.0,0.9137151624045222
+B5+,DENSITY,cv,all,none_called_changed_by_area_class,10-20,NONE,35.0,467.0,0.07494646680942184
+B5+,DENSITY,cv,all,recall_by_area_class,20-50,NONE,239.0,248.0,0.9637096774193549
+B5+,DENSITY,cv,all,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B5+,DENSITY,cv,all,recall_by_area_class,20-50,GROWTH,54.0,62.0,0.8709677419354839
+B5+,DENSITY,cv,all,recall_by_area_class,20-50,mean3,,376.0,0.9448924731182796
+B5+,DENSITY,cv,all,none_called_changed_by_area_class,20-50,NONE,9.0,248.0,0.036290322580645164
+B5+,DENSITY,cv,all,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B5+,DENSITY,cv,all,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B5+,DENSITY,cv,all,recall_by_area_class,>=50,GROWTH,5.0,5.0,1.0
+B5+,DENSITY,cv,all,recall_by_area_class,>=50,mean3,,22.0,1.0
+B5+,DENSITY,cv,all,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B5+,DENSITY,cv,all,recall_by_returns_bin,<10,NONE,103.0,160.0,0.64375
+B5+,DENSITY,cv,all,recall_by_returns_bin,<10,LOSS,44.0,49.0,0.8979591836734694
+B5+,DENSITY,cv,all,recall_by_returns_bin,<10,GROWTH,22.0,30.0,0.7333333333333333
+B5+,DENSITY,cv,all,recall_by_returns_bin,<10,mean3,,239.0,0.7583475056689343
+B5+,DENSITY,cv,all,none_called_changed_by_returns_bin,<10,NONE,57.0,160.0,0.35625
+B5+,DENSITY,cv,all,recall_by_returns_bin,10-19,NONE,130.0,150.0,0.8666666666666667
+B5+,DENSITY,cv,all,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B5+,DENSITY,cv,all,recall_by_returns_bin,10-19,GROWTH,27.0,33.0,0.8181818181818182
+B5+,DENSITY,cv,all,recall_by_returns_bin,10-19,mean3,,212.0,0.894949494949495
+B5+,DENSITY,cv,all,none_called_changed_by_returns_bin,10-19,NONE,20.0,150.0,0.13333333333333333
+B5+,DENSITY,cv,all,recall_by_returns_bin,20-49,NONE,313.0,361.0,0.8670360110803325
+B5+,DENSITY,cv,all,recall_by_returns_bin,20-49,LOSS,80.0,80.0,1.0
+B5+,DENSITY,cv,all,recall_by_returns_bin,20-49,GROWTH,65.0,80.0,0.8125
+B5+,DENSITY,cv,all,recall_by_returns_bin,20-49,mean3,,521.0,0.8931786703601108
+B5+,DENSITY,cv,all,none_called_changed_by_returns_bin,20-49,NONE,48.0,361.0,0.1329639889196676
+B5+,DENSITY,cv,all,recall_by_returns_bin,50-99,NONE,348.0,379.0,0.9182058047493403
+B5+,DENSITY,cv,all,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B5+,DENSITY,cv,all,recall_by_returns_bin,50-99,GROWTH,62.0,70.0,0.8857142857142857
+B5+,DENSITY,cv,all,recall_by_returns_bin,50-99,mean3,,515.0,0.934640030154542
+B5+,DENSITY,cv,all,none_called_changed_by_returns_bin,50-99,NONE,31.0,379.0,0.08179419525065963
+B5+,DENSITY,cv,all,recall_by_returns_bin,>=100,NONE,308.0,315.0,0.9777777777777777
+B5+,DENSITY,cv,all,recall_by_returns_bin,>=100,LOSS,69.0,69.0,1.0
+B5+,DENSITY,cv,all,recall_by_returns_bin,>=100,GROWTH,67.0,80.0,0.8375
+B5+,DENSITY,cv,all,recall_by_returns_bin,>=100,mean3,,464.0,0.9384259259259259
+B5+,DENSITY,cv,all,none_called_changed_by_returns_bin,>=100,NONE,7.0,315.0,0.022222222222222223
+B5+,DENSITY,cv,all,confusion,true NONE,pred NONE,,1202.0,
+B5+,DENSITY,cv,all,confusion,true NONE,pred LOSS,,9.0,
+B5+,DENSITY,cv,all,confusion,true NONE,pred GROWTH,,154.0,
+B5+,DENSITY,cv,all,confusion,true LOSS,pred NONE,,4.0,
+B5+,DENSITY,cv,all,confusion,true LOSS,pred LOSS,,288.0,
+B5+,DENSITY,cv,all,confusion,true LOSS,pred GROWTH,,1.0,
+B5+,DENSITY,cv,all,confusion,true GROWTH,pred NONE,,49.0,
+B5+,DENSITY,cv,all,confusion,true GROWTH,pred LOSS,,1.0,
+B5+,DENSITY,cv,all,confusion,true GROWTH,pred GROWTH,,243.0,
+B5+,DENSITY,cv,covered,primary_fold,fold1,mean3,,523.0,0.8937056288595673
+B5+,DENSITY,cv,covered,primary_fold,fold2,mean3,,516.0,0.9121096875038462
+B5+,DENSITY,cv,covered,primary_fold,fold3,mean3,,359.0,0.9132459702227144
+B5+,DENSITY,cv,covered,primary_fold,fold4,mean3,,543.0,0.8897830090479623
+B5+,DENSITY,cv,covered,primary_cv_mean,mean_of_4_folds,mean3,,1941.0,0.9022110739085226
+B5+,DENSITY,cv,covered,recall,all,NONE,1194.0,1357.0,0.8798820928518791
+B5+,DENSITY,cv,covered,recall,all,LOSS,288.0,292.0,0.9863013698630136
+B5+,DENSITY,cv,covered,recall,all,GROWTH,243.0,292.0,0.8321917808219178
+B5+,DENSITY,cv,covered,pooled_primary,all,mean3,,,0.8994584145122703
+B5+,DENSITY,cv,covered,none_called_changed,all,NONE,163.0,1357.0,0.12011790714812086
+B5+,DENSITY,cv,covered,recall_by_change_bin,LOSS <=-50,LOSS,99.0,99.0,1.0
+B5+,DENSITY,cv,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,94.0,95.0,0.9894736842105263
+B5+,DENSITY,cv,covered,recall_by_change_bin,LOSS >-30,LOSS,95.0,98.0,0.9693877551020408
+B5+,DENSITY,cv,covered,recall_by_change_bin,NONE 0,NONE,1194.0,1357.0,0.8798820928518791
+B5+,DENSITY,cv,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,57.0,98.0,0.5816326530612245
+B5+,DENSITY,cv,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,91.0,98.0,0.9285714285714286
+B5+,DENSITY,cv,covered,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,96.0,0.9895833333333334
+B5+,DENSITY,cv,covered,recall_by_area_class,<10,NONE,508.0,627.0,0.810207336523126
+B5+,DENSITY,cv,covered,recall_by_area_class,<10,LOSS,147.0,151.0,0.9735099337748344
+B5+,DENSITY,cv,covered,recall_by_area_class,<10,GROWTH,113.0,138.0,0.8188405797101449
+B5+,DENSITY,cv,covered,recall_by_area_class,<10,mean3,,916.0,0.8675192833360351
+B5+,DENSITY,cv,covered,none_called_changed_by_area_class,<10,NONE,119.0,627.0,0.189792663476874
+B5+,DENSITY,cv,covered,recall_by_area_class,10-20,NONE,432.0,467.0,0.9250535331905781
+B5+,DENSITY,cv,covered,recall_by_area_class,10-20,LOSS,73.0,73.0,1.0
+B5+,DENSITY,cv,covered,recall_by_area_class,10-20,GROWTH,71.0,87.0,0.8160919540229885
+B5+,DENSITY,cv,covered,recall_by_area_class,10-20,mean3,,627.0,0.9137151624045222
+B5+,DENSITY,cv,covered,none_called_changed_by_area_class,10-20,NONE,35.0,467.0,0.07494646680942184
+B5+,DENSITY,cv,covered,recall_by_area_class,20-50,NONE,239.0,248.0,0.9637096774193549
+B5+,DENSITY,cv,covered,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B5+,DENSITY,cv,covered,recall_by_area_class,20-50,GROWTH,54.0,62.0,0.8709677419354839
+B5+,DENSITY,cv,covered,recall_by_area_class,20-50,mean3,,376.0,0.9448924731182796
+B5+,DENSITY,cv,covered,none_called_changed_by_area_class,20-50,NONE,9.0,248.0,0.036290322580645164
+B5+,DENSITY,cv,covered,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B5+,DENSITY,cv,covered,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B5+,DENSITY,cv,covered,recall_by_area_class,>=50,GROWTH,5.0,5.0,1.0
+B5+,DENSITY,cv,covered,recall_by_area_class,>=50,mean3,,22.0,1.0
+B5+,DENSITY,cv,covered,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B5+,DENSITY,cv,covered,recall_by_returns_bin,<10,NONE,95.0,152.0,0.625
+B5+,DENSITY,cv,covered,recall_by_returns_bin,<10,LOSS,44.0,48.0,0.9166666666666666
+B5+,DENSITY,cv,covered,recall_by_returns_bin,<10,GROWTH,22.0,29.0,0.7586206896551724
+B5+,DENSITY,cv,covered,recall_by_returns_bin,<10,mean3,,229.0,0.7667624521072796
+B5+,DENSITY,cv,covered,none_called_changed_by_returns_bin,<10,NONE,57.0,152.0,0.375
+B5+,DENSITY,cv,covered,recall_by_returns_bin,10-19,NONE,130.0,150.0,0.8666666666666667
+B5+,DENSITY,cv,covered,recall_by_returns_bin,10-19,LOSS,29.0,29.0,1.0
+B5+,DENSITY,cv,covered,recall_by_returns_bin,10-19,GROWTH,27.0,33.0,0.8181818181818182
+B5+,DENSITY,cv,covered,recall_by_returns_bin,10-19,mean3,,212.0,0.894949494949495
+B5+,DENSITY,cv,covered,none_called_changed_by_returns_bin,10-19,NONE,20.0,150.0,0.13333333333333333
+B5+,DENSITY,cv,covered,recall_by_returns_bin,20-49,NONE,313.0,361.0,0.8670360110803325
+B5+,DENSITY,cv,covered,recall_by_returns_bin,20-49,LOSS,80.0,80.0,1.0
+B5+,DENSITY,cv,covered,recall_by_returns_bin,20-49,GROWTH,65.0,80.0,0.8125
+B5+,DENSITY,cv,covered,recall_by_returns_bin,20-49,mean3,,521.0,0.8931786703601108
+B5+,DENSITY,cv,covered,none_called_changed_by_returns_bin,20-49,NONE,48.0,361.0,0.1329639889196676
+B5+,DENSITY,cv,covered,recall_by_returns_bin,50-99,NONE,348.0,379.0,0.9182058047493403
+B5+,DENSITY,cv,covered,recall_by_returns_bin,50-99,LOSS,66.0,66.0,1.0
+B5+,DENSITY,cv,covered,recall_by_returns_bin,50-99,GROWTH,62.0,70.0,0.8857142857142857
+B5+,DENSITY,cv,covered,recall_by_returns_bin,50-99,mean3,,515.0,0.934640030154542
+B5+,DENSITY,cv,covered,none_called_changed_by_returns_bin,50-99,NONE,31.0,379.0,0.08179419525065963
+B5+,DENSITY,cv,covered,recall_by_returns_bin,>=100,NONE,308.0,315.0,0.9777777777777777
+B5+,DENSITY,cv,covered,recall_by_returns_bin,>=100,LOSS,69.0,69.0,1.0
+B5+,DENSITY,cv,covered,recall_by_returns_bin,>=100,GROWTH,67.0,80.0,0.8375
+B5+,DENSITY,cv,covered,recall_by_returns_bin,>=100,mean3,,464.0,0.9384259259259259
+B5+,DENSITY,cv,covered,none_called_changed_by_returns_bin,>=100,NONE,7.0,315.0,0.022222222222222223
+B5+,DENSITY,cv,covered,confusion,true NONE,pred NONE,,1194.0,
+B5+,DENSITY,cv,covered,confusion,true NONE,pred LOSS,,9.0,
+B5+,DENSITY,cv,covered,confusion,true NONE,pred GROWTH,,154.0,
+B5+,DENSITY,cv,covered,confusion,true LOSS,pred NONE,,3.0,
+B5+,DENSITY,cv,covered,confusion,true LOSS,pred LOSS,,288.0,
+B5+,DENSITY,cv,covered,confusion,true LOSS,pred GROWTH,,1.0,
+B5+,DENSITY,cv,covered,confusion,true GROWTH,pred NONE,,48.0,
+B5+,DENSITY,cv,covered,confusion,true GROWTH,pred LOSS,,1.0,
+B5+,DENSITY,cv,covered,confusion,true GROWTH,pred GROWTH,,243.0,
+B5+,DENSITY,transfer,all,primary_fold,fold1,mean3,,525.0,0.8747560975609755
+B5+,DENSITY,transfer,all,primary_fold,fold2,mean3,,519.0,0.8682517492952626
+B5+,DENSITY,transfer,all,primary_fold,fold3,mean3,,362.0,0.8848064978499761
+B5+,DENSITY,transfer,all,primary_fold,fold4,mean3,,545.0,0.8640915079650258
+B5+,DENSITY,transfer,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.87297646316781
+B5+,DENSITY,transfer,all,recall,all,NONE,1196.0,1365.0,0.8761904761904762
+B5+,DENSITY,transfer,all,recall,all,LOSS,274.0,293.0,0.9351535836177475
+B5+,DENSITY,transfer,all,recall,all,GROWTH,235.0,293.0,0.8020477815699659
+B5+,DENSITY,transfer,all,pooled_primary,all,mean3,,,0.8711306137927299
+B5+,DENSITY,transfer,all,none_called_changed,all,NONE,169.0,1365.0,0.12380952380952381
+B5+,DENSITY,transfer,all,recall_by_change_bin,LOSS <=-50,LOSS,91.0,103.0,0.883495145631068
+B5+,DENSITY,transfer,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,90.0,90.0,1.0
+B5+,DENSITY,transfer,all,recall_by_change_bin,LOSS >-30,LOSS,93.0,100.0,0.93
+B5+,DENSITY,transfer,all,recall_by_change_bin,NONE 0,NONE,1196.0,1365.0,0.8761904761904762
+B5+,DENSITY,transfer,all,recall_by_change_bin,GROWTH <7.5,GROWTH,52.0,98.0,0.5306122448979592
+B5+,DENSITY,transfer,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,88.0,98.0,0.8979591836734694
+B5+,DENSITY,transfer,all,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,97.0,0.979381443298969
+B5+,DENSITY,transfer,all,recall_by_area_class,<10,NONE,519.0,635.0,0.8173228346456692
+B5+,DENSITY,transfer,all,recall_by_area_class,<10,LOSS,135.0,152.0,0.8881578947368421
+B5+,DENSITY,transfer,all,recall_by_area_class,<10,GROWTH,109.0,139.0,0.7841726618705036
+B5+,DENSITY,transfer,all,recall_by_area_class,<10,mean3,,926.0,0.829884463751005
+B5+,DENSITY,transfer,all,none_called_changed_by_area_class,<10,NONE,116.0,635.0,0.1826771653543307
+B5+,DENSITY,transfer,all,recall_by_area_class,10-20,NONE,425.0,467.0,0.9100642398286938
+B5+,DENSITY,transfer,all,recall_by_area_class,10-20,LOSS,72.0,73.0,0.9863013698630136
+B5+,DENSITY,transfer,all,recall_by_area_class,10-20,GROWTH,68.0,87.0,0.7816091954022989
+B5+,DENSITY,transfer,all,recall_by_area_class,10-20,mean3,,627.0,0.8926582683646688
+B5+,DENSITY,transfer,all,none_called_changed_by_area_class,10-20,NONE,42.0,467.0,0.08993576017130621
+B5+,DENSITY,transfer,all,recall_by_area_class,20-50,NONE,237.0,248.0,0.9556451612903226
+B5+,DENSITY,transfer,all,recall_by_area_class,20-50,LOSS,65.0,66.0,0.9848484848484849
+B5+,DENSITY,transfer,all,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B5+,DENSITY,transfer,all,recall_by_area_class,20-50,mean3,,376.0,0.9317774519387423
+B5+,DENSITY,transfer,all,none_called_changed_by_area_class,20-50,NONE,11.0,248.0,0.04435483870967742
+B5+,DENSITY,transfer,all,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B5+,DENSITY,transfer,all,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B5+,DENSITY,transfer,all,recall_by_area_class,>=50,GROWTH,5.0,5.0,1.0
+B5+,DENSITY,transfer,all,recall_by_area_class,>=50,mean3,,22.0,1.0
+B5+,DENSITY,transfer,all,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B5+,DENSITY,transfer,all,recall_by_returns_bin,<10,NONE,105.0,160.0,0.65625
+B5+,DENSITY,transfer,all,recall_by_returns_bin,<10,LOSS,40.0,49.0,0.8163265306122449
+B5+,DENSITY,transfer,all,recall_by_returns_bin,<10,GROWTH,22.0,30.0,0.7333333333333333
+B5+,DENSITY,transfer,all,recall_by_returns_bin,<10,mean3,,239.0,0.7353032879818594
+B5+,DENSITY,transfer,all,none_called_changed_by_returns_bin,<10,NONE,55.0,160.0,0.34375
+B5+,DENSITY,transfer,all,recall_by_returns_bin,10-19,NONE,130.0,150.0,0.8666666666666667
+B5+,DENSITY,transfer,all,recall_by_returns_bin,10-19,LOSS,27.0,29.0,0.9310344827586207
+B5+,DENSITY,transfer,all,recall_by_returns_bin,10-19,GROWTH,26.0,33.0,0.7878787878787878
+B5+,DENSITY,transfer,all,recall_by_returns_bin,10-19,mean3,,212.0,0.8618599791013585
+B5+,DENSITY,transfer,all,none_called_changed_by_returns_bin,10-19,NONE,20.0,150.0,0.13333333333333333
+B5+,DENSITY,transfer,all,recall_by_returns_bin,20-49,NONE,309.0,361.0,0.8559556786703602
+B5+,DENSITY,transfer,all,recall_by_returns_bin,20-49,LOSS,75.0,80.0,0.9375
+B5+,DENSITY,transfer,all,recall_by_returns_bin,20-49,GROWTH,66.0,80.0,0.825
+B5+,DENSITY,transfer,all,recall_by_returns_bin,20-49,mean3,,521.0,0.8728185595567867
+B5+,DENSITY,transfer,all,none_called_changed_by_returns_bin,20-49,NONE,52.0,361.0,0.1440443213296399
+B5+,DENSITY,transfer,all,recall_by_returns_bin,50-99,NONE,343.0,379.0,0.9050131926121372
+B5+,DENSITY,transfer,all,recall_by_returns_bin,50-99,LOSS,64.0,66.0,0.9696969696969697
+B5+,DENSITY,transfer,all,recall_by_returns_bin,50-99,GROWTH,58.0,70.0,0.8285714285714286
+B5+,DENSITY,transfer,all,recall_by_returns_bin,50-99,mean3,,515.0,0.9010938636268452
+B5+,DENSITY,transfer,all,none_called_changed_by_returns_bin,50-99,NONE,36.0,379.0,0.09498680738786279
+B5+,DENSITY,transfer,all,recall_by_returns_bin,>=100,NONE,309.0,315.0,0.9809523809523809
+B5+,DENSITY,transfer,all,recall_by_returns_bin,>=100,LOSS,68.0,69.0,0.9855072463768116
+B5+,DENSITY,transfer,all,recall_by_returns_bin,>=100,GROWTH,63.0,80.0,0.7875
+B5+,DENSITY,transfer,all,recall_by_returns_bin,>=100,mean3,,464.0,0.9179865424430642
+B5+,DENSITY,transfer,all,none_called_changed_by_returns_bin,>=100,NONE,6.0,315.0,0.01904761904761905
+B5+,DENSITY,transfer,all,confusion,true NONE,pred NONE,,1196.0,
+B5+,DENSITY,transfer,all,confusion,true NONE,pred LOSS,,7.0,
+B5+,DENSITY,transfer,all,confusion,true NONE,pred GROWTH,,162.0,
+B5+,DENSITY,transfer,all,confusion,true LOSS,pred NONE,,19.0,
+B5+,DENSITY,transfer,all,confusion,true LOSS,pred LOSS,,274.0,
+B5+,DENSITY,transfer,all,confusion,true LOSS,pred GROWTH,,0.0,
+B5+,DENSITY,transfer,all,confusion,true GROWTH,pred NONE,,56.0,
+B5+,DENSITY,transfer,all,confusion,true GROWTH,pred LOSS,,2.0,
+B5+,DENSITY,transfer,all,confusion,true GROWTH,pred GROWTH,,235.0,
+B5+,DENSITY,transfer,covered,primary_fold,fold1,mean3,,523.0,0.874528410857879
+B5+,DENSITY,transfer,covered,primary_fold,fold2,mean3,,516.0,0.8679274343205591
+B5+,DENSITY,transfer,covered,primary_fold,fold3,mean3,,359.0,0.8906792174234036
+B5+,DENSITY,transfer,covered,primary_fold,fold4,mean3,,543.0,0.8674932817283704
+B5+,DENSITY,transfer,covered,primary_cv_mean,mean_of_4_folds,mean3,,1941.0,0.875157086082553
+B5+,DENSITY,transfer,covered,recall,all,NONE,1188.0,1357.0,0.8754605747973471
+B5+,DENSITY,transfer,covered,recall,all,LOSS,274.0,292.0,0.9383561643835616
+B5+,DENSITY,transfer,covered,recall,all,GROWTH,235.0,292.0,0.8047945205479452
+B5+,DENSITY,transfer,covered,pooled_primary,all,mean3,,,0.872870419909618
+B5+,DENSITY,transfer,covered,none_called_changed,all,NONE,169.0,1357.0,0.12453942520265292
+B5+,DENSITY,transfer,covered,recall_by_change_bin,LOSS <=-50,LOSS,91.0,103.0,0.883495145631068
+B5+,DENSITY,transfer,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,90.0,90.0,1.0
+B5+,DENSITY,transfer,covered,recall_by_change_bin,LOSS >-30,LOSS,93.0,99.0,0.9393939393939394
+B5+,DENSITY,transfer,covered,recall_by_change_bin,NONE 0,NONE,1188.0,1357.0,0.8754605747973471
+B5+,DENSITY,transfer,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,52.0,98.0,0.5306122448979592
+B5+,DENSITY,transfer,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,88.0,98.0,0.8979591836734694
+B5+,DENSITY,transfer,covered,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,96.0,0.9895833333333334
+B5+,DENSITY,transfer,covered,recall_by_area_class,<10,NONE,511.0,627.0,0.8149920255183413
+B5+,DENSITY,transfer,covered,recall_by_area_class,<10,LOSS,135.0,151.0,0.8940397350993378
+B5+,DENSITY,transfer,covered,recall_by_area_class,<10,GROWTH,109.0,138.0,0.7898550724637681
+B5+,DENSITY,transfer,covered,recall_by_area_class,<10,mean3,,916.0,0.8329622776938157
+B5+,DENSITY,transfer,covered,none_called_changed_by_area_class,<10,NONE,116.0,627.0,0.1850079744816587
+B5+,DENSITY,transfer,covered,recall_by_area_class,10-20,NONE,425.0,467.0,0.9100642398286938
+B5+,DENSITY,transfer,covered,recall_by_area_class,10-20,LOSS,72.0,73.0,0.9863013698630136
+B5+,DENSITY,transfer,covered,recall_by_area_class,10-20,GROWTH,68.0,87.0,0.7816091954022989
+B5+,DENSITY,transfer,covered,recall_by_area_class,10-20,mean3,,627.0,0.8926582683646688
+B5+,DENSITY,transfer,covered,none_called_changed_by_area_class,10-20,NONE,42.0,467.0,0.08993576017130621
+B5+,DENSITY,transfer,covered,recall_by_area_class,20-50,NONE,237.0,248.0,0.9556451612903226
+B5+,DENSITY,transfer,covered,recall_by_area_class,20-50,LOSS,65.0,66.0,0.9848484848484849
+B5+,DENSITY,transfer,covered,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B5+,DENSITY,transfer,covered,recall_by_area_class,20-50,mean3,,376.0,0.9317774519387423
+B5+,DENSITY,transfer,covered,none_called_changed_by_area_class,20-50,NONE,11.0,248.0,0.04435483870967742
+B5+,DENSITY,transfer,covered,recall_by_area_class,>=50,NONE,15.0,15.0,1.0
+B5+,DENSITY,transfer,covered,recall_by_area_class,>=50,LOSS,2.0,2.0,1.0
+B5+,DENSITY,transfer,covered,recall_by_area_class,>=50,GROWTH,5.0,5.0,1.0
+B5+,DENSITY,transfer,covered,recall_by_area_class,>=50,mean3,,22.0,1.0
+B5+,DENSITY,transfer,covered,none_called_changed_by_area_class,>=50,NONE,0.0,15.0,0.0
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,<10,NONE,97.0,152.0,0.6381578947368421
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,<10,LOSS,40.0,48.0,0.8333333333333334
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,<10,GROWTH,22.0,29.0,0.7586206896551724
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,<10,mean3,,229.0,0.7433706392417827
+B5+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,<10,NONE,55.0,152.0,0.3618421052631579
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,NONE,130.0,150.0,0.8666666666666667
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,LOSS,27.0,29.0,0.9310344827586207
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,GROWTH,26.0,33.0,0.7878787878787878
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,10-19,mean3,,212.0,0.8618599791013585
+B5+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,10-19,NONE,20.0,150.0,0.13333333333333333
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,NONE,309.0,361.0,0.8559556786703602
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,LOSS,75.0,80.0,0.9375
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,GROWTH,66.0,80.0,0.825
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,20-49,mean3,,521.0,0.8728185595567867
+B5+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,20-49,NONE,52.0,361.0,0.1440443213296399
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,NONE,343.0,379.0,0.9050131926121372
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,LOSS,64.0,66.0,0.9696969696969697
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,GROWTH,58.0,70.0,0.8285714285714286
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,50-99,mean3,,515.0,0.9010938636268452
+B5+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,50-99,NONE,36.0,379.0,0.09498680738786279
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,NONE,309.0,315.0,0.9809523809523809
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,LOSS,68.0,69.0,0.9855072463768116
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,GROWTH,63.0,80.0,0.7875
+B5+,DENSITY,transfer,covered,recall_by_returns_bin,>=100,mean3,,464.0,0.9179865424430642
+B5+,DENSITY,transfer,covered,none_called_changed_by_returns_bin,>=100,NONE,6.0,315.0,0.01904761904761905
+B5+,DENSITY,transfer,covered,confusion,true NONE,pred NONE,,1188.0,
+B5+,DENSITY,transfer,covered,confusion,true NONE,pred LOSS,,7.0,
+B5+,DENSITY,transfer,covered,confusion,true NONE,pred GROWTH,,162.0,
+B5+,DENSITY,transfer,covered,confusion,true LOSS,pred NONE,,18.0,
+B5+,DENSITY,transfer,covered,confusion,true LOSS,pred LOSS,,274.0,
+B5+,DENSITY,transfer,covered,confusion,true LOSS,pred GROWTH,,0.0,
+B5+,DENSITY,transfer,covered,confusion,true GROWTH,pred NONE,,55.0,
+B5+,DENSITY,transfer,covered,confusion,true GROWTH,pred LOSS,,2.0,
+B5+,DENSITY,transfer,covered,confusion,true GROWTH,pred GROWTH,,235.0,
+B5+,DENSITY_LINE,cv,all,primary_fold,fold1,mean3,,525.0,0.83833686815129
+B5+,DENSITY_LINE,cv,all,primary_fold,fold2,mean3,,519.0,0.8153838953597212
+B5+,DENSITY_LINE,cv,all,primary_fold,fold3,mean3,,362.0,0.8809961777353083
+B5+,DENSITY_LINE,cv,all,primary_fold,fold4,mean3,,545.0,0.850409230646385
+B5+,DENSITY_LINE,cv,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8462815429731761
+B5+,DENSITY_LINE,cv,all,recall,all,NONE,1086.0,1365.0,0.7956043956043956
+B5+,DENSITY_LINE,cv,all,recall,all,LOSS,276.0,293.0,0.9419795221843004
+B5+,DENSITY_LINE,cv,all,recall,all,GROWTH,231.0,293.0,0.78839590443686
+B5+,DENSITY_LINE,cv,all,pooled_primary,all,mean3,,,0.8419932740751853
+B5+,DENSITY_LINE,cv,all,none_called_changed,all,NONE,279.0,1365.0,0.2043956043956044
+B5+,DENSITY_LINE,cv,all,recall_by_change_bin,LOSS <=-50,LOSS,96.0,99.0,0.9696969696969697
+B5+,DENSITY_LINE,cv,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,92.0,96.0,0.9583333333333334
+B5+,DENSITY_LINE,cv,all,recall_by_change_bin,LOSS >-30,LOSS,88.0,98.0,0.8979591836734694
+B5+,DENSITY_LINE,cv,all,recall_by_change_bin,NONE 0,NONE,1086.0,1365.0,0.7956043956043956
+B5+,DENSITY_LINE,cv,all,recall_by_change_bin,GROWTH <7.5,GROWTH,52.0,98.0,0.5306122448979592
+B5+,DENSITY_LINE,cv,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,85.0,98.0,0.8673469387755102
+B5+,DENSITY_LINE,cv,all,recall_by_change_bin,GROWTH >=15,GROWTH,94.0,97.0,0.9690721649484536
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,<10,NONE,452.0,635.0,0.7118110236220473
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,<10,LOSS,137.0,152.0,0.9013157894736842
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,<10,GROWTH,110.0,139.0,0.7913669064748201
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,<10,mean3,,926.0,0.8014979065235172
+B5+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,<10,NONE,183.0,635.0,0.28818897637795277
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,NONE,402.0,467.0,0.860813704496788
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,LOSS,72.0,73.0,0.9863013698630136
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,GROWTH,64.0,87.0,0.735632183908046
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,10-20,mean3,,627.0,0.8609157527559491
+B5+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,10-20,NONE,65.0,467.0,0.139186295503212
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,NONE,218.0,248.0,0.8790322580645161
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,20-50,mean3,,376.0,0.9112903225806451
+B5+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,20-50,NONE,30.0,248.0,0.12096774193548387
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,LOSS,1.0,2.0,0.5
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,GROWTH,4.0,5.0,0.8
+B5+,DENSITY_LINE,cv,all,recall_by_area_class,>=50,mean3,,22.0,0.7444444444444445
+B5+,DENSITY_LINE,cv,all,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,NONE,130.0,227.0,0.5726872246696035
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,LOSS,46.0,60.0,0.7666666666666667
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,GROWTH,28.0,37.0,0.7567567567567568
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,<10,mean3,,324.0,0.6987035493643422
+B5+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,<10,NONE,97.0,227.0,0.42731277533039647
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,NONE,133.0,193.0,0.689119170984456
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,LOSS,45.0,46.0,0.9782608695652174
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,GROWTH,34.0,47.0,0.723404255319149
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,10-19,mean3,,286.0,0.7969280986229408
+B5+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,10-19,NONE,60.0,193.0,0.31088082901554404
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,NONE,295.0,363.0,0.8126721763085399
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,LOSS,77.0,78.0,0.9871794871794872
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,GROWTH,63.0,81.0,0.7777777777777778
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,20-49,mean3,,522.0,0.8592098137552683
+B5+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,20-49,NONE,68.0,363.0,0.18732782369146006
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,NONE,286.0,322.0,0.8881987577639752
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,LOSS,47.0,48.0,0.9791666666666666
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,GROWTH,55.0,65.0,0.8461538461538461
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,50-99,mean3,,435.0,0.9045064235281627
+B5+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,50-99,NONE,36.0,322.0,0.11180124223602485
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,NONE,242.0,260.0,0.9307692307692308
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,LOSS,61.0,61.0,1.0
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,GROWTH,51.0,63.0,0.8095238095238095
+B5+,DENSITY_LINE,cv,all,recall_by_returns_bin,>=100,mean3,,384.0,0.9134310134310134
+B5+,DENSITY_LINE,cv,all,none_called_changed_by_returns_bin,>=100,NONE,18.0,260.0,0.06923076923076923
+B5+,DENSITY_LINE,cv,all,confusion,true NONE,pred NONE,,1086.0,
+B5+,DENSITY_LINE,cv,all,confusion,true NONE,pred LOSS,,16.0,
+B5+,DENSITY_LINE,cv,all,confusion,true NONE,pred GROWTH,,263.0,
+B5+,DENSITY_LINE,cv,all,confusion,true LOSS,pred NONE,,15.0,
+B5+,DENSITY_LINE,cv,all,confusion,true LOSS,pred LOSS,,276.0,
+B5+,DENSITY_LINE,cv,all,confusion,true LOSS,pred GROWTH,,2.0,
+B5+,DENSITY_LINE,cv,all,confusion,true GROWTH,pred NONE,,62.0,
+B5+,DENSITY_LINE,cv,all,confusion,true GROWTH,pred LOSS,,0.0,
+B5+,DENSITY_LINE,cv,all,confusion,true GROWTH,pred GROWTH,,231.0,
+B5+,DENSITY_LINE,cv,covered,primary_fold,fold1,mean3,,521.0,0.8376002858929686
+B5+,DENSITY_LINE,cv,covered,primary_fold,fold2,mean3,,503.0,0.8383877928202702
+B5+,DENSITY_LINE,cv,covered,primary_fold,fold3,mean3,,359.0,0.8860485542993127
+B5+,DENSITY_LINE,cv,covered,primary_fold,fold4,mean3,,542.0,0.8537041121818248
+B5+,DENSITY_LINE,cv,covered,primary_cv_mean,mean_of_4_folds,mean3,,1925.0,0.8539351862985941
+B5+,DENSITY_LINE,cv,covered,recall,all,NONE,1068.0,1347.0,0.7928730512249443
+B5+,DENSITY_LINE,cv,covered,recall,all,LOSS,276.0,287.0,0.9616724738675958
+B5+,DENSITY_LINE,cv,covered,recall,all,GROWTH,231.0,291.0,0.7938144329896907
+B5+,DENSITY_LINE,cv,covered,pooled_primary,all,mean3,,,0.8494533193607436
+B5+,DENSITY_LINE,cv,covered,none_called_changed,all,NONE,279.0,1347.0,0.2071269487750557
+B5+,DENSITY_LINE,cv,covered,recall_by_change_bin,LOSS <=-50,LOSS,96.0,98.0,0.9795918367346939
+B5+,DENSITY_LINE,cv,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,92.0,94.0,0.9787234042553191
+B5+,DENSITY_LINE,cv,covered,recall_by_change_bin,LOSS >-30,LOSS,88.0,95.0,0.9263157894736842
+B5+,DENSITY_LINE,cv,covered,recall_by_change_bin,NONE 0,NONE,1068.0,1347.0,0.7928730512249443
+B5+,DENSITY_LINE,cv,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,52.0,98.0,0.5306122448979592
+B5+,DENSITY_LINE,cv,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,85.0,97.0,0.8762886597938144
+B5+,DENSITY_LINE,cv,covered,recall_by_change_bin,GROWTH >=15,GROWTH,94.0,96.0,0.9791666666666666
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,NONE,434.0,617.0,0.7034035656401945
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,LOSS,137.0,146.0,0.9383561643835616
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,GROWTH,110.0,137.0,0.8029197080291971
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,<10,mean3,,900.0,0.8148931460176511
+B5+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,<10,NONE,183.0,617.0,0.2965964343598055
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,NONE,402.0,467.0,0.860813704496788
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,LOSS,72.0,73.0,0.9863013698630136
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,GROWTH,64.0,87.0,0.735632183908046
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,10-20,mean3,,627.0,0.8609157527559491
+B5+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,10-20,NONE,65.0,467.0,0.139186295503212
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,NONE,218.0,248.0,0.8790322580645161
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,LOSS,66.0,66.0,1.0
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,20-50,mean3,,376.0,0.9112903225806451
+B5+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,20-50,NONE,30.0,248.0,0.12096774193548387
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,NONE,14.0,15.0,0.9333333333333333
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,LOSS,1.0,2.0,0.5
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,GROWTH,4.0,5.0,0.8
+B5+,DENSITY_LINE,cv,covered,recall_by_area_class,>=50,mean3,,22.0,0.7444444444444445
+B5+,DENSITY_LINE,cv,covered,none_called_changed_by_area_class,>=50,NONE,1.0,15.0,0.06666666666666667
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,NONE,112.0,209.0,0.5358851674641149
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,LOSS,46.0,54.0,0.8518518518518519
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,GROWTH,28.0,35.0,0.8
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,<10,mean3,,298.0,0.7292456731053223
+B5+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,<10,NONE,97.0,209.0,0.46411483253588515
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,NONE,133.0,193.0,0.689119170984456
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,LOSS,45.0,46.0,0.9782608695652174
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,GROWTH,34.0,47.0,0.723404255319149
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,10-19,mean3,,286.0,0.7969280986229408
+B5+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,10-19,NONE,60.0,193.0,0.31088082901554404
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,NONE,295.0,363.0,0.8126721763085399
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,LOSS,77.0,78.0,0.9871794871794872
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,GROWTH,63.0,81.0,0.7777777777777778
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,20-49,mean3,,522.0,0.8592098137552683
+B5+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,20-49,NONE,68.0,363.0,0.18732782369146006
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,NONE,286.0,322.0,0.8881987577639752
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,LOSS,47.0,48.0,0.9791666666666666
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,GROWTH,55.0,65.0,0.8461538461538461
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,50-99,mean3,,435.0,0.9045064235281627
+B5+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,50-99,NONE,36.0,322.0,0.11180124223602485
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,NONE,242.0,260.0,0.9307692307692308
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,LOSS,61.0,61.0,1.0
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,GROWTH,51.0,63.0,0.8095238095238095
+B5+,DENSITY_LINE,cv,covered,recall_by_returns_bin,>=100,mean3,,384.0,0.9134310134310134
+B5+,DENSITY_LINE,cv,covered,none_called_changed_by_returns_bin,>=100,NONE,18.0,260.0,0.06923076923076923
+B5+,DENSITY_LINE,cv,covered,confusion,true NONE,pred NONE,,1068.0,
+B5+,DENSITY_LINE,cv,covered,confusion,true NONE,pred LOSS,,16.0,
+B5+,DENSITY_LINE,cv,covered,confusion,true NONE,pred GROWTH,,263.0,
+B5+,DENSITY_LINE,cv,covered,confusion,true LOSS,pred NONE,,9.0,
+B5+,DENSITY_LINE,cv,covered,confusion,true LOSS,pred LOSS,,276.0,
+B5+,DENSITY_LINE,cv,covered,confusion,true LOSS,pred GROWTH,,2.0,
+B5+,DENSITY_LINE,cv,covered,confusion,true GROWTH,pred NONE,,60.0,
+B5+,DENSITY_LINE,cv,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B5+,DENSITY_LINE,cv,covered,confusion,true GROWTH,pred GROWTH,,231.0,
+B5+,DENSITY_LINE,transfer,all,primary_fold,fold1,mean3,,525.0,0.82892158595499
+B5+,DENSITY_LINE,transfer,all,primary_fold,fold2,mean3,,519.0,0.7977735995463634
+B5+,DENSITY_LINE,transfer,all,primary_fold,fold3,mean3,,362.0,0.8592809364548494
+B5+,DENSITY_LINE,transfer,all,primary_fold,fold4,mean3,,545.0,0.8447272461106454
+B5+,DENSITY_LINE,transfer,all,primary_cv_mean,mean_of_4_folds,mean3,,1951.0,0.8326758420167121
+B5+,DENSITY_LINE,transfer,all,recall,all,NONE,1095.0,1365.0,0.8021978021978022
+B5+,DENSITY_LINE,transfer,all,recall,all,LOSS,267.0,293.0,0.9112627986348123
+B5+,DENSITY_LINE,transfer,all,recall,all,GROWTH,227.0,293.0,0.7747440273037542
+B5+,DENSITY_LINE,transfer,all,pooled_primary,all,mean3,,,0.829401542712123
+B5+,DENSITY_LINE,transfer,all,none_called_changed,all,NONE,270.0,1365.0,0.1978021978021978
+B5+,DENSITY_LINE,transfer,all,recall_by_change_bin,LOSS <=-50,LOSS,92.0,103.0,0.8932038834951457
+B5+,DENSITY_LINE,transfer,all,recall_by_change_bin,"LOSS (-50,-30]",LOSS,87.0,90.0,0.9666666666666667
+B5+,DENSITY_LINE,transfer,all,recall_by_change_bin,LOSS >-30,LOSS,88.0,100.0,0.88
+B5+,DENSITY_LINE,transfer,all,recall_by_change_bin,NONE 0,NONE,1095.0,1365.0,0.8021978021978022
+B5+,DENSITY_LINE,transfer,all,recall_by_change_bin,GROWTH <7.5,GROWTH,47.0,98.0,0.47959183673469385
+B5+,DENSITY_LINE,transfer,all,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,85.0,98.0,0.8673469387755102
+B5+,DENSITY_LINE,transfer,all,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,97.0,0.979381443298969
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,NONE,459.0,635.0,0.7228346456692913
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,LOSS,131.0,152.0,0.8618421052631579
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,GROWTH,111.0,139.0,0.7985611510791367
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,<10,mean3,,926.0,0.7944126340038619
+B5+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,<10,NONE,176.0,635.0,0.27716535433070866
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,NONE,404.0,467.0,0.8650963597430407
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,LOSS,71.0,73.0,0.9726027397260274
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,GROWTH,59.0,87.0,0.6781609195402298
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,10-20,mean3,,627.0,0.8386200063364327
+B5+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,10-20,NONE,63.0,467.0,0.1349036402569593
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,NONE,219.0,248.0,0.8830645161290323
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,LOSS,64.0,66.0,0.9696969696969697
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,20-50,mean3,,376.0,0.9025333985011404
+B5+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,20-50,NONE,29.0,248.0,0.11693548387096774
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,NONE,13.0,15.0,0.8666666666666667
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,LOSS,1.0,2.0,0.5
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,GROWTH,4.0,5.0,0.8
+B5+,DENSITY_LINE,transfer,all,recall_by_area_class,>=50,mean3,,22.0,0.7222222222222223
+B5+,DENSITY_LINE,transfer,all,none_called_changed_by_area_class,>=50,NONE,2.0,15.0,0.13333333333333333
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,NONE,136.0,227.0,0.5991189427312775
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,LOSS,41.0,60.0,0.6833333333333333
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,GROWTH,27.0,37.0,0.7297297297297297
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,<10,mean3,,324.0,0.6707273352647802
+B5+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,<10,NONE,91.0,227.0,0.4008810572687225
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,NONE,133.0,193.0,0.689119170984456
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,LOSS,45.0,46.0,0.9782608695652174
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,GROWTH,36.0,47.0,0.7659574468085106
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,10-19,mean3,,286.0,0.8111124957860613
+B5+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,10-19,NONE,60.0,193.0,0.31088082901554404
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,NONE,293.0,363.0,0.8071625344352618
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,LOSS,77.0,78.0,0.9871794871794872
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,GROWTH,62.0,81.0,0.7654320987654321
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,20-49,mean3,,522.0,0.853258040126727
+B5+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,20-49,NONE,70.0,363.0,0.1928374655647383
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,NONE,291.0,322.0,0.9037267080745341
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,LOSS,44.0,48.0,0.9166666666666666
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,GROWTH,53.0,65.0,0.8153846153846154
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,50-99,mean3,,435.0,0.878592663375272
+B5+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,50-99,NONE,31.0,322.0,0.09627329192546584
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,NONE,242.0,260.0,0.9307692307692308
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,LOSS,60.0,61.0,0.9836065573770492
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,GROWTH,49.0,63.0,0.7777777777777778
+B5+,DENSITY_LINE,transfer,all,recall_by_returns_bin,>=100,mean3,,384.0,0.8973845219746859
+B5+,DENSITY_LINE,transfer,all,none_called_changed_by_returns_bin,>=100,NONE,18.0,260.0,0.06923076923076923
+B5+,DENSITY_LINE,transfer,all,confusion,true NONE,pred NONE,,1095.0,
+B5+,DENSITY_LINE,transfer,all,confusion,true NONE,pred LOSS,,16.0,
+B5+,DENSITY_LINE,transfer,all,confusion,true NONE,pred GROWTH,,254.0,
+B5+,DENSITY_LINE,transfer,all,confusion,true LOSS,pred NONE,,26.0,
+B5+,DENSITY_LINE,transfer,all,confusion,true LOSS,pred LOSS,,267.0,
+B5+,DENSITY_LINE,transfer,all,confusion,true LOSS,pred GROWTH,,0.0,
+B5+,DENSITY_LINE,transfer,all,confusion,true GROWTH,pred NONE,,66.0,
+B5+,DENSITY_LINE,transfer,all,confusion,true GROWTH,pred LOSS,,0.0,
+B5+,DENSITY_LINE,transfer,all,confusion,true GROWTH,pred GROWTH,,227.0,
+B5+,DENSITY_LINE,transfer,covered,primary_fold,fold1,mean3,,521.0,0.8281750498823669
+B5+,DENSITY_LINE,transfer,covered,primary_fold,fold2,mean3,,503.0,0.8199938697038945
+B5+,DENSITY_LINE,transfer,covered,primary_fold,fold3,mean3,,359.0,0.8640969860383408
+B5+,DENSITY_LINE,transfer,covered,primary_fold,fold4,mean3,,542.0,0.8478861933843685
+B5+,DENSITY_LINE,transfer,covered,primary_cv_mean,mean_of_4_folds,mean3,,1925.0,0.8400380247522427
+B5+,DENSITY_LINE,transfer,covered,recall,all,NONE,1077.0,1347.0,0.799554565701559
+B5+,DENSITY_LINE,transfer,covered,recall,all,LOSS,267.0,287.0,0.9303135888501742
+B5+,DENSITY_LINE,transfer,covered,recall,all,GROWTH,227.0,291.0,0.7800687285223368
+B5+,DENSITY_LINE,transfer,covered,pooled_primary,all,mean3,,,0.8366456276913566
+B5+,DENSITY_LINE,transfer,covered,none_called_changed,all,NONE,270.0,1347.0,0.20044543429844097
+B5+,DENSITY_LINE,transfer,covered,recall_by_change_bin,LOSS <=-50,LOSS,92.0,101.0,0.9108910891089109
+B5+,DENSITY_LINE,transfer,covered,recall_by_change_bin,"LOSS (-50,-30]",LOSS,87.0,89.0,0.9775280898876404
+B5+,DENSITY_LINE,transfer,covered,recall_by_change_bin,LOSS >-30,LOSS,88.0,97.0,0.9072164948453608
+B5+,DENSITY_LINE,transfer,covered,recall_by_change_bin,NONE 0,NONE,1077.0,1347.0,0.799554565701559
+B5+,DENSITY_LINE,transfer,covered,recall_by_change_bin,GROWTH <7.5,GROWTH,47.0,98.0,0.47959183673469385
+B5+,DENSITY_LINE,transfer,covered,recall_by_change_bin,"GROWTH [7.5,15)",GROWTH,85.0,97.0,0.8762886597938144
+B5+,DENSITY_LINE,transfer,covered,recall_by_change_bin,GROWTH >=15,GROWTH,95.0,96.0,0.9895833333333334
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,NONE,441.0,617.0,0.7147487844408428
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,LOSS,131.0,146.0,0.8972602739726028
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,GROWTH,111.0,137.0,0.8102189781021898
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,<10,mean3,,900.0,0.8074093455052118
+B5+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,<10,NONE,176.0,617.0,0.2852512155591572
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,NONE,404.0,467.0,0.8650963597430407
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,LOSS,71.0,73.0,0.9726027397260274
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,GROWTH,59.0,87.0,0.6781609195402298
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,10-20,mean3,,627.0,0.8386200063364327
+B5+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,10-20,NONE,63.0,467.0,0.1349036402569593
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,NONE,219.0,248.0,0.8830645161290323
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,LOSS,64.0,66.0,0.9696969696969697
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,GROWTH,53.0,62.0,0.8548387096774194
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,20-50,mean3,,376.0,0.9025333985011404
+B5+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,20-50,NONE,29.0,248.0,0.11693548387096774
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,NONE,13.0,15.0,0.8666666666666667
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,LOSS,1.0,2.0,0.5
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,GROWTH,4.0,5.0,0.8
+B5+,DENSITY_LINE,transfer,covered,recall_by_area_class,>=50,mean3,,22.0,0.7222222222222223
+B5+,DENSITY_LINE,transfer,covered,none_called_changed_by_area_class,>=50,NONE,2.0,15.0,0.13333333333333333
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,NONE,118.0,209.0,0.5645933014354066
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,LOSS,41.0,54.0,0.7592592592592593
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,GROWTH,27.0,35.0,0.7714285714285715
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,<10,mean3,,298.0,0.698427044041079
+B5+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,<10,NONE,91.0,209.0,0.4354066985645933
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,NONE,133.0,193.0,0.689119170984456
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,LOSS,45.0,46.0,0.9782608695652174
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,GROWTH,36.0,47.0,0.7659574468085106
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,10-19,mean3,,286.0,0.8111124957860613
+B5+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,10-19,NONE,60.0,193.0,0.31088082901554404
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,NONE,293.0,363.0,0.8071625344352618
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,LOSS,77.0,78.0,0.9871794871794872
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,GROWTH,62.0,81.0,0.7654320987654321
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,20-49,mean3,,522.0,0.853258040126727
+B5+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,20-49,NONE,70.0,363.0,0.1928374655647383
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,NONE,291.0,322.0,0.9037267080745341
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,LOSS,44.0,48.0,0.9166666666666666
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,GROWTH,53.0,65.0,0.8153846153846154
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,50-99,mean3,,435.0,0.878592663375272
+B5+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,50-99,NONE,31.0,322.0,0.09627329192546584
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,NONE,242.0,260.0,0.9307692307692308
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,LOSS,60.0,61.0,0.9836065573770492
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,GROWTH,49.0,63.0,0.7777777777777778
+B5+,DENSITY_LINE,transfer,covered,recall_by_returns_bin,>=100,mean3,,384.0,0.8973845219746859
+B5+,DENSITY_LINE,transfer,covered,none_called_changed_by_returns_bin,>=100,NONE,18.0,260.0,0.06923076923076923
+B5+,DENSITY_LINE,transfer,covered,confusion,true NONE,pred NONE,,1077.0,
+B5+,DENSITY_LINE,transfer,covered,confusion,true NONE,pred LOSS,,16.0,
+B5+,DENSITY_LINE,transfer,covered,confusion,true NONE,pred GROWTH,,254.0,
+B5+,DENSITY_LINE,transfer,covered,confusion,true LOSS,pred NONE,,20.0,
+B5+,DENSITY_LINE,transfer,covered,confusion,true LOSS,pred LOSS,,267.0,
+B5+,DENSITY_LINE,transfer,covered,confusion,true LOSS,pred GROWTH,,0.0,
+B5+,DENSITY_LINE,transfer,covered,confusion,true GROWTH,pred NONE,,64.0,
+B5+,DENSITY_LINE,transfer,covered,confusion,true GROWTH,pred LOSS,,0.0,
+B5+,DENSITY_LINE,transfer,covered,confusion,true GROWTH,pred GROWTH,,227.0,

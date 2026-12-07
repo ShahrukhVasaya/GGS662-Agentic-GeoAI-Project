@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Can AI Agents Find a Better Comparison for Tree-Crown Height Change from Sparse and Dense LiDAR? A Controlled Benchmark"
+type: software
+authors:
+  - family-names: Vasaya
+    given-names: Shahrukh
+    affiliation: "George Mason University"
+license: MIT
+keywords:
+  - LiDAR
+  - tree crown change
+  - benchmark
+  - agentic AI
+  - GeoAI
+# repository-code, version, date-released and doi: not recorded yet (to be added when the repository is published)

@@ -1,0 +1,37 @@
+figure,panel,item,shown,value,source,row
+RQ1_panel_r2,(a),B0,0.333,0.3333333333333333,results/locked_v4_table.csv,method=B0; variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(a),B1,0.618,0.6178671585609093,results/locked_v4_table.csv,method=B1; variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(a),B2,0.858,0.8582642231920138,results/locked_v4_table.csv,method=B2; variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(a),B2+,0.888,0.887552926120884,results/locked_v4_table.csv,method=B2+; variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(a),B3,0.474,0.47442299905520313,results/locked_v4_table.csv,method=B3; variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(a),B4,0.339,0.3386459411226586,results/locked_v4_table.csv,method=B4; variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(a),method_frozen (PRIMARY),0.939,0.9391518323560435,results/locked_v4_table.csv,method=method_frozen (PRIMARY); variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(a),method_secondary_frozen (SECONDARY),0.940,0.93963547837215,results/locked_v4_table.csv,method=method_secondary_frozen (SECONDARY); variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(b),B0,0.333,0.3333333333333333,results/locked_v4_table.csv,method=B0; variant=DENSITY_LINE; subset=covered; metric=primary
+RQ1_panel_r2,(b),B1,0.610,0.6099833049423348,results/locked_v4_table.csv,method=B1; variant=DENSITY_LINE; subset=covered; metric=primary
+RQ1_panel_r2,(b),B2,0.844,0.843650553459612,results/locked_v4_table.csv,method=B2; variant=DENSITY_LINE; subset=covered; metric=primary
+RQ1_panel_r2,(b),B2+,0.889,0.8888482935726062,results/locked_v4_table.csv,method=B2+; variant=DENSITY_LINE; subset=covered; metric=primary
+RQ1_panel_r2,(b),B3,0.486,0.4856810310948431,results/locked_v4_table.csv,method=B3; variant=DENSITY_LINE; subset=covered; metric=primary
+RQ1_panel_r2,(b),B4,0.340,0.3401315288247558,results/locked_v4_table.csv,method=B4; variant=DENSITY_LINE; subset=covered; metric=primary
+RQ1_panel_r2,(b),method_frozen (PRIMARY),0.925,0.9249325021021405,results/locked_v4_table.csv,method=method_frozen (PRIMARY); variant=DENSITY_LINE; subset=covered; metric=primary
+RQ1_panel_r2,(b),method_secondary_frozen (SECONDARY),0.943,0.9427841053622438,results/locked_v4_table.csv,method=method_secondary_frozen (SECONDARY); variant=DENSITY_LINE; subset=covered; metric=primary
+RQ1_panel_r2,(a),crowns,1594,1594,results/locked_v4_table.csv,method=B2+; variant=DENSITY_LINE; metric=coverage; field=n
+RQ1_panel_r2,(b),covered crowns,853,853,results/locked_v4_table.csv,method=B2+; variant=DENSITY_LINE; metric=coverage; field=hits
+RQ1_panel_r2,(c),tuned baseline development,0.890,0.8898577034980154,results/dev_final_table.csv,method=B2+; variant=DENSITY; subset=all; metric=primary_cv_mean
+RQ1_panel_r2,(c),tuned baseline locked,0.888,0.887552926120884,results/locked_v4_table.csv,method=B2+; variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(c),agent method 1 development,0.952,0.9522512654698119,results/dev_final_table.csv,method=method_frozen (PRIMARY); variant=DENSITY; subset=all; metric=primary_cv_mean
+RQ1_panel_r2,(c),agent method 1 locked,0.939,0.9391518323560435,results/locked_v4_table.csv,method=method_frozen (PRIMARY); variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(c),agent method 2 development,0.948,0.9483487305900765,results/dev_final_table.csv,method=method_secondary_frozen (SECONDARY); variant=DENSITY; subset=all; metric=primary_cv_mean
+RQ1_panel_r2,(c),agent method 2 locked,0.940,0.93963547837215,results/locked_v4_table.csv,method=method_secondary_frozen (SECONDARY); variant=DENSITY; subset=all; metric=primary
+RQ1_panel_r2,(d),LOCKED DENSITY all PRIMARY - B2+ estimate,+0.052,0.0515989062351595,results/figs_final/stats_table.csv,case=LOCKED DENSITY all; comparison=PRIMARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY all PRIMARY - B2+ ci95_low,+0.032,0.031589687425373644,results/figs_final/stats_table.csv,case=LOCKED DENSITY all; comparison=PRIMARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY all PRIMARY - B2+ ci95_high,+0.070,0.06956410215369985,results/figs_final/stats_table.csv,case=LOCKED DENSITY all; comparison=PRIMARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY all SECONDARY - B2+ estimate,+0.052,0.05208255225126601,results/figs_final/stats_table.csv,case=LOCKED DENSITY all; comparison=SECONDARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY all SECONDARY - B2+ ci95_low,+0.031,0.030760666292223883,results/figs_final/stats_table.csv,case=LOCKED DENSITY all; comparison=SECONDARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY all SECONDARY - B2+ ci95_high,+0.072,0.07228073039721834,results/figs_final/stats_table.csv,case=LOCKED DENSITY all; comparison=SECONDARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY_LINE covered PRIMARY - B2+ estimate,+0.036,0.03608420852953431,results/figs_final/stats_table.csv,case=LOCKED DENSITY_LINE covered; comparison=PRIMARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY_LINE covered PRIMARY - B2+ ci95_low,+0.009,0.009497967249328151,results/figs_final/stats_table.csv,case=LOCKED DENSITY_LINE covered; comparison=PRIMARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY_LINE covered PRIMARY - B2+ ci95_high,+0.062,0.06231652180439962,results/figs_final/stats_table.csv,case=LOCKED DENSITY_LINE covered; comparison=PRIMARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY_LINE covered SECONDARY - B2+ estimate,+0.054,0.05393581178963758,results/figs_final/stats_table.csv,case=LOCKED DENSITY_LINE covered; comparison=SECONDARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY_LINE covered SECONDARY - B2+ ci95_low,+0.032,0.03169775744136055,results/figs_final/stats_table.csv,case=LOCKED DENSITY_LINE covered; comparison=SECONDARY - B2+
+RQ1_panel_r2,(d),LOCKED DENSITY_LINE covered SECONDARY - B2+ ci95_high,+0.076,0.07560912096307888,results/figs_final/stats_table.csv,case=LOCKED DENSITY_LINE covered; comparison=SECONDARY - B2+

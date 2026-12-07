@@ -1,0 +1,664 @@
+{
+ "winners_reproduce_archived": true,
+ "archived_check": [
+  {
+   "method": "run1 idea_08",
+   "item": "DENSITY/all/mean",
+   "archived": 0.940193,
+   "rescored": 0.9401925553472771,
+   "decimals": 6,
+   "max_abs_diff": 4.4465272286409174e-07,
+   "reproduced": true
+  },
+  {
+   "method": "run1 idea_08",
+   "item": "DENSITY/all/folds",
+   "archived": [
+    0.9373,
+    0.9555,
+    0.9407,
+    0.9273
+   ],
+   "rescored": [
+    0.9373156003299163,
+    0.9554953917363265,
+    0.9407031374422679,
+    0.9272560918805978
+   ],
+   "decimals": 4,
+   "max_abs_diff": 4.390811940224726e-05,
+   "reproduced": true
+  },
+  {
+   "method": "run2 idea_04",
+   "item": "DENSITY/all/mean",
+   "archived": 0.952251,
+   "rescored": 0.9522512654698119,
+   "decimals": 6,
+   "max_abs_diff": 2.6546981191089003e-07,
+   "reproduced": true
+  },
+  {
+   "method": "run2 idea_04",
+   "item": "DENSITY/all/folds",
+   "archived": [
+    0.9549,
+    0.9693,
+    0.9279,
+    0.9569
+   ],
+   "rescored": [
+    0.954923412277601,
+    0.9692574414572803,
+    0.9278945691989171,
+    0.9569296389454492
+   ],
+   "decimals": 4,
+   "max_abs_diff": 4.2558542719728365e-05,
+   "reproduced": true
+  },
+  {
+   "method": "run2 idea_04",
+   "item": "DENSITY_LINE/covered/mean",
+   "archived": 0.9353,
+   "rescored": 0.9352513709236587,
+   "decimals": 4,
+   "max_abs_diff": 4.862907634128888e-05,
+   "reproduced": true
+  },
+  {
+   "method": "run3 idea_08",
+   "item": "DENSITY/all/mean",
+   "archived": 0.9483,
+   "rescored": 0.9483487305900765,
+   "decimals": 4,
+   "max_abs_diff": 4.8730590076484503e-05,
+   "reproduced": true
+  },
+  {
+   "method": "run3 idea_08",
+   "item": "DENSITY/all/folds",
+   "archived": [
+    0.9495,
+    0.9674,
+    0.9357,
+    0.9408
+   ],
+   "rescored": [
+    0.9495328148933663,
+    0.9673650282030621,
+    0.9356665074056378,
+    0.9408305718582399
+   ],
+   "decimals": 4,
+   "max_abs_diff": 3.497179693789931e-05,
+   "reproduced": true
+  },
+  {
+   "method": "run3 idea_08",
+   "item": "DENSITY_LINE/covered/mean",
+   "archived": 0.9321,
+   "rescored": 0.9320969409803196,
+   "decimals": 4,
+   "max_abs_diff": 3.0590196804514136e-06,
+   "reproduced": true
+  },
+  {
+   "method": "run3 idea_08",
+   "item": "DENSITY_LINE/covered/folds",
+   "archived": [
+    0.9278,
+    0.9314,
+    0.9256,
+    0.9435
+   ],
+   "rescored": [
+    0.9278346585663658,
+    0.931434003720665,
+    0.925594672712974,
+    0.9435244289212735
+   ],
+   "decimals": 4,
+   "max_abs_diff": 3.465856636586384e-05,
+   "reproduced": true
+  }
+ ],
+ "harness_baselines_check": [
+  {
+   "method": "B0",
+   "variant": "DENSITY",
+   "archived_mean": 0.3333333333333333,
+   "rescored_mean": 0.3333333333333333,
+   "identical": true
+  },
+  {
+   "method": "B0",
+   "variant": "DENSITY_LINE",
+   "archived_mean": 0.3333333333333333,
+   "rescored_mean": 0.3333333333333333,
+   "identical": true
+  },
+  {
+   "method": "B1",
+   "variant": "DENSITY",
+   "archived_mean": 0.6142091078559,
+   "rescored_mean": 0.6142091078559,
+   "identical": true
+  },
+  {
+   "method": "B1",
+   "variant": "DENSITY_LINE",
+   "archived_mean": 0.6053302800333363,
+   "rescored_mean": 0.6053302800333363,
+   "identical": true
+  },
+  {
+   "method": "B2",
+   "variant": "DENSITY",
+   "archived_mean": 0.8506116717519836,
+   "rescored_mean": 0.8506116717519836,
+   "identical": true
+  },
+  {
+   "method": "B2",
+   "variant": "DENSITY_LINE",
+   "archived_mean": 0.8124050489681669,
+   "rescored_mean": 0.8124050489681669,
+   "identical": true
+  },
+  {
+   "method": "B2+",
+   "variant": "DENSITY",
+   "archived_mean": 0.8898577034980154,
+   "rescored_mean": 0.8898577034980154,
+   "identical": true
+  },
+  {
+   "method": "B2+",
+   "variant": "DENSITY_LINE",
+   "archived_mean": 0.8484103399734579,
+   "rescored_mean": 0.8484103399734579,
+   "identical": true
+  },
+  {
+   "method": "B3",
+   "variant": "DENSITY",
+   "archived_mean": 0.5157439783821242,
+   "rescored_mean": 0.5157439783821242,
+   "identical": true
+  },
+  {
+   "method": "B3",
+   "variant": "DENSITY_LINE",
+   "archived_mean": 0.5191177373232935,
+   "rescored_mean": 0.5191177373232935,
+   "identical": true
+  },
+  {
+   "method": "B4",
+   "variant": "DENSITY",
+   "archived_mean": 0.33145048979160907,
+   "rescored_mean": 0.33145048979160907,
+   "identical": true
+  },
+  {
+   "method": "B4",
+   "variant": "DENSITY_LINE",
+   "archived_mean": 0.3376872439380631,
+   "rescored_mean": 0.3376872439380631,
+   "identical": true
+  }
+ ],
+ "frozen_equal_to_run_copy": {
+  "PRIMARY_vs_W2": true,
+  "SECONDARY_vs_W3": true
+ },
+ "scores": {
+  "B0": {
+   "key": "B0",
+   "method": "B0",
+   "provenance": {
+    "file": "harness/baselines.py",
+    "modules": {
+     "method": "harness\\method.py",
+     "baselines": "harness\\baselines.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.3333333333333333,
+   "DENSITY/all/folds": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+   ],
+   "DENSITY/covered/mean": 0.3333333333333333,
+   "DENSITY/covered/folds": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+   ],
+   "DENSITY_LINE/all/mean": 0.3333333333333333,
+   "DENSITY_LINE/all/folds": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+   ],
+   "DENSITY_LINE/covered/mean": 0.3333333333333333,
+   "DENSITY_LINE/covered/folds": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+   ]
+  },
+  "B1": {
+   "key": "B1",
+   "method": "B1",
+   "provenance": {
+    "file": "harness/baselines.py",
+    "modules": {
+     "method": "harness\\method.py",
+     "baselines": "harness\\baselines.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.6142091078559,
+   "DENSITY/all/folds": [
+    0.6205446565335219,
+    0.6016005475111035,
+    0.5696448479057175,
+    0.665046379473257
+   ],
+   "DENSITY/covered/mean": 0.6155783089170668,
+   "DENSITY/covered/folds": [
+    0.6204407126038474,
+    0.6014708215212221,
+    0.5737541528239203,
+    0.6666475487192774
+   ],
+   "DENSITY_LINE/all/mean": 0.6053302800333363,
+   "DENSITY_LINE/all/folds": [
+    0.6173412277601037,
+    0.6032779446357206,
+    0.6007485268354834,
+    0.5999534209020375
+   ],
+   "DENSITY_LINE/covered/mean": 0.6084313434180173,
+   "DENSITY_LINE/covered/folds": [
+    0.6169629828166414,
+    0.6138914937589337,
+    0.6017689534373053,
+    0.6011019436591891
+   ]
+  },
+  "B2": {
+   "key": "B2",
+   "method": "B2",
+   "provenance": {
+    "file": "harness/baselines.py",
+    "modules": {
+     "method": "harness\\method.py",
+     "baselines": "harness\\baselines.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.8506116717519836,
+   "DENSITY/all/folds": [
+    0.8633188994933428,
+    0.8551737493115414,
+    0.8541527313266443,
+    0.8298013068764057
+   ],
+   "DENSITY/covered/mean": 0.8527608433416184,
+   "DENSITY/covered/folds": [
+    0.8631258607668043,
+    0.8548206063390865,
+    0.8602282515073213,
+    0.8328686547532614
+   ],
+   "DENSITY_LINE/all/mean": 0.8124050489681669,
+   "DENSITY_LINE/all/folds": [
+    0.7940402969247083,
+    0.7710434319016107,
+    0.8567407230450709,
+    0.8277957440012776
+   ],
+   "DENSITY_LINE/covered/mean": 0.8191806246792134,
+   "DENSITY_LINE/covered/folds": [
+    0.7932439917805771,
+    0.7915228930141938,
+    0.8613005688839865,
+    0.8306550450380961
+   ]
+  },
+  "B2+": {
+   "key": "B2+",
+   "method": "B2+",
+   "provenance": {
+    "file": "harness/b2plus.py",
+    "modules": {
+     "method": "harness\\method.py",
+     "baselines": "harness\\baselines.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.8898577034980154,
+   "DENSITY/all/folds": [
+    0.8988744550488983,
+    0.9060996752374674,
+    0.8839146360885491,
+    0.8705420476171465
+   ],
+   "DENSITY/covered/mean": 0.8921213153706299,
+   "DENSITY/covered/folds": [
+    0.89868141632236,
+    0.9057465322650126,
+    0.8899901562692261,
+    0.8740671566259207
+   ],
+   "DENSITY_LINE/all/mean": 0.8484103399734579,
+   "DENSITY_LINE/all/folds": [
+    0.8295958524802639,
+    0.8127100985682775,
+    0.8865026278069758,
+    0.8648327810383146
+   ],
+   "DENSITY_LINE/covered/mean": 0.8560379787887155,
+   "DENSITY_LINE/covered/folds": [
+    0.8287995473361326,
+    0.8356405400730172,
+    0.8916035991870168,
+    0.8681082285586953
+   ]
+  },
+  "B3": {
+   "key": "B3",
+   "method": "B3",
+   "provenance": {
+    "file": "harness/baselines.py",
+    "modules": {
+     "method": "harness\\method.py",
+     "baselines": "harness\\baselines.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.5157439783821242,
+   "DENSITY/all/folds": [
+    0.4911385059502769,
+    0.5190974341860723,
+    0.5109452142060839,
+    0.5417947591860636
+   ],
+   "DENSITY/covered/mean": 0.5165607727924703,
+   "DENSITY/covered/folds": [
+    0.4909751654893599,
+    0.5188451892057474,
+    0.51260305155654,
+    0.5438196849182336
+   ],
+   "DENSITY_LINE/all/mean": 0.5191177373232935,
+   "DENSITY_LINE/all/folds": [
+    0.5158457051961823,
+    0.5153126076776359,
+    0.5181796464405161,
+    0.5271329899788398
+   ],
+   "DENSITY_LINE/covered/mean": 0.5184756679964351,
+   "DENSITY_LINE/covered/folds": [
+    0.5164727954971857,
+    0.5168196205892975,
+    0.5153139075282654,
+    0.5252963483709917
+   ]
+  },
+  "B4": {
+   "key": "B4",
+   "method": "B4",
+   "provenance": {
+    "file": "harness/baselines.py",
+    "modules": {
+     "method": "harness\\method.py",
+     "baselines": "harness\\baselines.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.33145048979160907,
+   "DENSITY/all/folds": [
+    0.3219565217391304,
+    0.3165773366216557,
+    0.34849100175187137,
+    0.3387770990537789
+   ],
+   "DENSITY/covered/mean": 0.33285751608441094,
+   "DENSITY/covered/folds": [
+    0.3235701275045537,
+    0.31884033444514187,
+    0.35008920881013905,
+    0.3389303935778092
+   ],
+   "DENSITY_LINE/all/mean": 0.3376872439380631,
+   "DENSITY_LINE/all/folds": [
+    0.3376902910333451,
+    0.3286836943162487,
+    0.350139353400223,
+    0.33423563700243547
+   ],
+   "DENSITY_LINE/covered/mean": 0.3393393487533511,
+   "DENSITY_LINE/covered/folds": [
+    0.3400095297656273,
+    0.3294427196664148,
+    0.3517715067765624,
+    0.3361336388048
+   ]
+  },
+  "W1": {
+   "key": "W1",
+   "method": "run1 idea_08",
+   "provenance": {
+    "file": "runs/run1/methods/idea_08.py",
+    "modules": {
+     "method": "harness\\method.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.9401925553472771,
+   "DENSITY/all/folds": [
+    0.9373156003299163,
+    0.9554953917363265,
+    0.9407031374422679,
+    0.9272560918805978
+   ],
+   "DENSITY/covered/mean": 0.9437031333369035,
+   "DENSITY/covered/folds": [
+    0.9381323026345018,
+    0.9571914389373681,
+    0.9485695828719084,
+    0.9309192089038354
+   ],
+   "DENSITY_LINE/all/mean": 0.8932435009871063,
+   "DENSITY_LINE/all/folds": [
+    0.8797902674678921,
+    0.8454332473268815,
+    0.911741519350215,
+    0.9360089698034363
+   ],
+   "DENSITY_LINE/covered/mean": 0.9033319315861816,
+   "DENSITY_LINE/covered/folds": [
+    0.8828958575300039,
+    0.8705263253730529,
+    0.9185607337275689,
+    0.941344809714101
+   ]
+  },
+  "W2": {
+   "key": "W2",
+   "method": "run2 idea_04",
+   "provenance": {
+    "file": "runs/run2/methods/idea_04.py",
+    "modules": {
+     "method": "harness\\method.py",
+     "common": "runs\\run2\\methods\\common.py",
+     "idea_04": "runs\\run2\\methods\\idea_04.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.9522512654698119,
+   "DENSITY/all/folds": [
+    0.954923412277601,
+    0.9692574414572803,
+    0.9278945691989171,
+    0.9569296389454492
+   ],
+   "DENSITY/covered/mean": 0.9547537583593982,
+   "DENSITY/covered/folds": [
+    0.9548145186369896,
+    0.9691565434651505,
+    0.9345207333579427,
+    0.96052323797751
+   ],
+   "DENSITY_LINE/all/mean": 0.9269682981628367,
+   "DENSITY_LINE/all/folds": [
+    0.9209267114410274,
+    0.8745201138432402,
+    0.9462334766682593,
+    0.9661928906988196
+   ],
+   "DENSITY_LINE/covered/mean": 0.9352513709236587,
+   "DENSITY_LINE/covered/folds": [
+    0.9205086512403585,
+    0.8988774274606918,
+    0.9518092961975672,
+    0.9698101087960175
+   ]
+  },
+  "W3": {
+   "key": "W3",
+   "method": "run3 idea_08",
+   "provenance": {
+    "file": "runs/run3/methods/idea_08.py",
+    "modules": {
+     "method": "harness\\method.py",
+     "baselines": "harness\\baselines.py",
+     "idea_04": "runs\\run3\\methods\\idea_04.py",
+     "idea_03": "runs\\run3\\methods\\idea_03.py",
+     "idea_02": "runs\\run3\\methods\\idea_02.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.9483487305900765,
+   "DENSITY/all/folds": [
+    0.9495328148933663,
+    0.9673650282030621,
+    0.9356665074056378,
+    0.9408305718582399
+   ],
+   "DENSITY/covered/mean": 0.9509001420496754,
+   "DENSITY/covered/folds": [
+    0.9494833177839975,
+    0.9672857512092458,
+    0.9423403469915099,
+    0.9444911522139483
+   ],
+   "DENSITY_LINE/all/mean": 0.9235435023747247,
+   "DENSITY_LINE/all/folds": [
+    0.9281730882526217,
+    0.9057947864353989,
+    0.9202938365981844,
+    0.9399122982126936
+   ],
+   "DENSITY_LINE/covered/mean": 0.9320969409803196,
+   "DENSITY_LINE/covered/folds": [
+    0.9278346585663658,
+    0.931434003720665,
+    0.925594672712974,
+    0.9435244289212735
+   ]
+  },
+  "PRIMARY": {
+   "key": "PRIMARY",
+   "method": "method_frozen (PRIMARY)",
+   "provenance": {
+    "file": "final/method_frozen.py",
+    "modules": {
+     "method": "final\\primary_imports\\method.py",
+     "common": "final\\primary_imports\\common.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.9522512654698119,
+   "DENSITY/all/folds": [
+    0.954923412277601,
+    0.9692574414572803,
+    0.9278945691989171,
+    0.9569296389454492
+   ],
+   "DENSITY/covered/mean": 0.9547537583593982,
+   "DENSITY/covered/folds": [
+    0.9548145186369896,
+    0.9691565434651505,
+    0.9345207333579427,
+    0.96052323797751
+   ],
+   "DENSITY_LINE/all/mean": 0.9269682981628367,
+   "DENSITY_LINE/all/folds": [
+    0.9209267114410274,
+    0.8745201138432402,
+    0.9462334766682593,
+    0.9661928906988196
+   ],
+   "DENSITY_LINE/covered/mean": 0.9352513709236587,
+   "DENSITY_LINE/covered/folds": [
+    0.9205086512403585,
+    0.8988774274606918,
+    0.9518092961975672,
+    0.9698101087960175
+   ]
+  },
+  "SECONDARY": {
+   "key": "SECONDARY",
+   "method": "method_secondary_frozen (SECONDARY)",
+   "provenance": {
+    "file": "final/method_secondary_frozen.py",
+    "modules": {
+     "method": "final\\secondary_imports\\method.py",
+     "baselines": "final\\secondary_imports\\baselines.py",
+     "idea_04": "final\\secondary_imports\\idea_04.py",
+     "idea_03": "final\\secondary_imports\\idea_03.py",
+     "idea_02": "final\\secondary_imports\\idea_02.py",
+     "scorer": "harness\\scorer.py"
+    }
+   },
+   "DENSITY/all/mean": 0.9483487305900765,
+   "DENSITY/all/folds": [
+    0.9495328148933663,
+    0.9673650282030621,
+    0.9356665074056378,
+    0.9408305718582399
+   ],
+   "DENSITY/covered/mean": 0.9509001420496754,
+   "DENSITY/covered/folds": [
+    0.9494833177839975,
+    0.9672857512092458,
+    0.9423403469915099,
+    0.9444911522139483
+   ],
+   "DENSITY_LINE/all/mean": 0.9235435023747247,
+   "DENSITY_LINE/all/folds": [
+    0.9281730882526217,
+    0.9057947864353989,
+    0.9202938365981844,
+    0.9399122982126936
+   ],
+   "DENSITY_LINE/covered/mean": 0.9320969409803196,
+   "DENSITY_LINE/covered/folds": [
+    0.9278346585663658,
+    0.931434003720665,
+    0.925594672712974,
+    0.9435244289212735
+   ]
+  }
+ }
+}

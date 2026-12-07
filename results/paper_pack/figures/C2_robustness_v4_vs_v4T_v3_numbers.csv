@@ -1,0 +1,15 @@
+figure,panel,item,shown,value,source,row
+C2_robustness_v4_vs_v4T_v3,left,tuned baseline scaling,0.890,0.8898577034980154,results/dev_final_table.csv,method=B2+; variant=DENSITY; subset=all; metric=primary_cv_mean
+C2_robustness_v4_vs_v4T_v3,left,tuned baseline top removal,0.889,0.888700296090608,results/robustness_v4T_table.csv,method=B2+; variant=DENSITY; subset=all; metric=primary_cv_mean; test=transfer
+C2_robustness_v4_vs_v4T_v3,right,tuned baseline scaling,0.980,0.9795221843003413,results/dev_final_table.csv,method=B2+; variant=DENSITY; subset=all; metric=recall; group=all; class=LOSS
+C2_robustness_v4_vs_v4T_v3,right,tuned baseline top removal,0.976,0.9761092150170648,results/robustness_v4T_table.csv,method=B2+; variant=DENSITY; subset=all; metric=recall; group=all; class=LOSS; test=transfer
+C2_robustness_v4_vs_v4T_v3,left,agent method 1 scaling,0.952,0.9522512654698119,results/dev_final_table.csv,method=method_frozen (PRIMARY); variant=DENSITY; subset=all; metric=primary_cv_mean
+C2_robustness_v4_vs_v4T_v3,left,agent method 1 top removal,0.817,0.8173289823657106,results/robustness_v4T_table.csv,method=method_frozen (PRIMARY); variant=DENSITY; subset=all; metric=primary_cv_mean; test=transfer
+C2_robustness_v4_vs_v4T_v3,right,agent method 1 scaling,0.980,0.9795221843003413,results/dev_final_table.csv,method=method_frozen (PRIMARY); variant=DENSITY; subset=all; metric=recall; group=all; class=LOSS
+C2_robustness_v4_vs_v4T_v3,right,agent method 1 top removal,0.577,0.5767918088737202,results/robustness_v4T_table.csv,method=method_frozen (PRIMARY); variant=DENSITY; subset=all; metric=recall; group=all; class=LOSS; test=transfer
+C2_robustness_v4_vs_v4T_v3,left,agent method 2 scaling,0.948,0.9483487305900765,results/dev_final_table.csv,method=method_secondary_frozen (SECONDARY); variant=DENSITY; subset=all; metric=primary_cv_mean
+C2_robustness_v4_vs_v4T_v3,left,agent method 2 top removal,0.924,0.9244135454048914,results/robustness_v4T_table.csv,method=method_secondary_frozen (SECONDARY); variant=DENSITY; subset=all; metric=primary_cv_mean; test=transfer
+C2_robustness_v4_vs_v4T_v3,right,agent method 2 scaling,0.976,0.9761092150170648,results/dev_final_table.csv,method=method_secondary_frozen (SECONDARY); variant=DENSITY; subset=all; metric=recall; group=all; class=LOSS
+C2_robustness_v4_vs_v4T_v3,right,agent method 2 top removal,0.908,0.9078498293515358,results/robustness_v4T_table.csv,method=method_secondary_frozen (SECONDARY); variant=DENSITY; subset=all; metric=recall; group=all; class=LOSS; test=transfer
+C2_robustness_v4_vs_v4T_v3,note,pooled difference PRIMARY - B2+,-0.067,-0.06724174574003927,results/figs_final/stats_table.csv,case=v4T Test 1 DENSITY; comparison=PRIMARY - B2+
+C2_robustness_v4_vs_v4T_v3,note,pooled difference SECONDARY - B2+,+0.038,0.038416948997153755,results/figs_final/stats_table.csv,case=v4T Test 1 DENSITY; comparison=SECONDARY - B2+

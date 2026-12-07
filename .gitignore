@@ -1,0 +1,22 @@
+# Local outputs of the reproduction steps (steps 03-05 write per-crown predictions here)
+reproduce/outputs/
+
+# Data: never published (data/README.md)
+benchmark*/
+key*/
+config.ini
+*.las
+*.laz
+*.tif
+*.tiff
+*.gpkg
+*.npz
+
+# Locked-run go file: must never exist in the repository
+HUMAN_GO.txt
+
+# Caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/

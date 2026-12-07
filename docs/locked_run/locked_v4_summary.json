@@ -1,0 +1,227 @@
+{
+ "started": "started 2026-12-03 19:24:04 -0500 by final/run_locked_once_v2.py",
+ "finished": "2026-12-03 19:31:50 -0500",
+ "script": "final/run_locked_once_v2.py",
+ "dev_window": "W328100_7280750",
+ "locked_window": "W327600_7280500",
+ "version": "v4",
+ "fit_on": "DEV W328100_7280750, all folds, same variant",
+ "package_versions": {
+  "python": "3.13.18",
+  "executable": "<USER_HOME>\\miniconda3\\envs\\planA\\python.exe",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "3.1.2",
+  "scikit-learn": "1.9.1",
+  "laspy": "2.7.0",
+  "lazrs": "0.9.0",
+  "geopandas": "1.2.1",
+  "rasterio": "1.5.2",
+  "pyogrio": "0.13.0",
+  "shapely": "2.2.0",
+  "pyproj": "3.8.0",
+  "joblib": "1.6.0",
+  "threadpoolctl": "3.8.0"
+ },
+ "checks": {
+  "freeze": {
+   "method_frozen.py": "b42a23339e5b1e153a3cf9f03b560861d86304ceab0e109f9f2f533ec2aaa6ff",
+   "primary_imports/common.py": "0f92d05b5a423614a473d95163d1b489321f1f320eb7fd0a484e2651ce644dbe",
+   "primary_imports/method.py": "e39cc6fdcfe9e82da10287e3c0cec0e24882ccfec4df15a9293ff59d1b8bbaf7",
+   "method_secondary_frozen.py": "9eea8323221033901c19e1fc677f7d7dae360cce9774ea3a0ada26c9ee49b944",
+   "secondary_imports/idea_04.py": "98516ccb5008d520d7fb8e3ffb07d34e4588f860f96075170ab52f0ee56c3776",
+   "secondary_imports/idea_03.py": "cade105e5a86f1632cac4791efc61d77e54c36cd3fe7e1c819d3491e9928fb5c",
+   "secondary_imports/idea_02.py": "6a53bb8d1f39af3bef015b906b5242b0cbe97c547384b2dfffb6bb72b6035aeb",
+   "secondary_imports/method.py": "e39cc6fdcfe9e82da10287e3c0cec0e24882ccfec4df15a9293ff59d1b8bbaf7",
+   "secondary_imports/baselines.py": "31149031fe2e6bf186d2bdf20ae2ebf4bb3632349e9cea035aa6b27a156b72ef"
+  },
+  "freeze_harness": {
+   "harness/loader.py": "7e9e15ae6ef1bede502566a39286b06fc1b55701f290b4057829a7267de2bca0",
+   "harness/scorer.py": "61ee06c913b3e13d1023c1383d3b8e12caba6fe436ada8af0380396626e5c65a",
+   "harness/locked_lib_v2.py": "b13c9c4f2c5d16bc1501c6ae249e5f082da1f4809fb04220c2bc00d3ca5f0770",
+   "harness/b2plus.py": "4881e53f363a729f7039c458a0a86caa69c6e07d91efe4680eb9a07b2cae7957",
+   "harness/baselines.py": "31149031fe2e6bf186d2bdf20ae2ebf4bb3632349e9cea035aa6b27a156b72ef",
+   "harness/method.py": "e39cc6fdcfe9e82da10287e3c0cec0e24882ccfec4df15a9293ff59d1b8bbaf7",
+   "final/run_locked_once_v2.py": "d5010089cd2b3a3f39a2ee3b0ff3ab385937d20e757364b67f44f2e49cc7428b",
+   "scripts/planA_config.py": "ce9acbdf71f650e7543e429cc414be7be7ff7156dfb527bef01a0b6e057f8321",
+   "scripts/crown_p95.py": "fd0de8480e5057ffad9a2a33c4e8c5a942a9a341ba206960c4b114d4161f3899",
+   "scripts/nuisance_v3.py": "ab0825f80ef91ea37bde6a2969a70f5a32607bccdbfb1f83e2325de9560f16ef",
+   "scripts/noise_v4.py": "171bbdbd9e2b67521a5d530dd300077e0aa0fc31f1830502a3d4149f2e4c619f",
+   "config_v2.ini": "5fd036ca8f7f59023cd04bd8fdf3db0177f3c08e360f40ab2dc21cc9f108737d",
+   "final/FREEZE.md": "f9269f92bc4b01c8dc235884ca387e85fb1323e9349ebf2effb18b5286ee40bf"
+  },
+  "identical": [
+   "harness/method.py == final/primary_imports/method.py",
+   "harness/method.py == final/secondary_imports/method.py",
+   "harness/baselines.py == final/secondary_imports/baselines.py"
+  ],
+  "modules": {
+   "__main__": "final/run_locked_once_v2.py",
+   "planA_config": "scripts/planA_config.py",
+   "__mp_main__": "final/run_locked_once_v2.py",
+   "crown_p95": "scripts/crown_p95.py",
+   "nuisance_v3": "scripts/nuisance_v3.py",
+   "noise_v4": "scripts/noise_v4.py",
+   "loader": "harness/loader.py",
+   "method": "harness/method.py",
+   "scorer": "harness/scorer.py",
+   "locked_lib_v2": "harness/locked_lib_v2.py",
+   "baselines": "harness/baselines.py",
+   "b2plus": "harness/b2plus.py",
+   "method_frozen": "final/method_frozen.py",
+   "common": "final/primary_imports/common.py",
+   "method_secondary_frozen": "final/method_secondary_frozen.py",
+   "idea_02": "final/secondary_imports/idea_02.py",
+   "idea_03": "final/secondary_imports/idea_03.py",
+   "idea_04": "final/secondary_imports/idea_04.py"
+  }
+ },
+ "scores": {
+  "B0/DENSITY": {
+   "role": "BASELINE",
+   "primary_all": 0.3333333333333333,
+   "primary_covered": 0.3333333333333333,
+   "params": {}
+  },
+  "B1/DENSITY": {
+   "role": "BASELINE",
+   "primary_all": 0.6178671585609093,
+   "primary_covered": 0.6181384157921418,
+   "params": {
+    "loss_thr": -40.0,
+    "growth_thr": 10.0
+   }
+  },
+  "B2/DENSITY": {
+   "role": "BASELINE",
+   "primary_all": 0.8582642231920138,
+   "primary_covered": 0.8591320962472168,
+   "params": {
+    "loss_thr": -9.0,
+    "growth_thr": 6.0,
+    "train_score": 0.8491817624923428
+   }
+  },
+  "B2+/DENSITY": {
+   "role": "BASELINE",
+   "primary_all": 0.887552926120884,
+   "primary_covered": 0.888543860953099,
+   "params": {
+    "loss_thr": -9.0,
+    "growth_thr": 6.0,
+    "train_score": 0.8889997374639013
+   }
+  },
+  "B3/DENSITY": {
+   "role": "BASELINE",
+   "primary_all": 0.47442299905520313,
+   "primary_covered": 0.47324300198337904,
+   "params": {}
+  },
+  "B4/DENSITY": {
+   "role": "BASELINE",
+   "primary_all": 0.3386459411226586,
+   "primary_covered": 0.34070346532765955,
+   "params": {}
+  },
+  "method_frozen (PRIMARY)/DENSITY": {
+   "role": "PRIMARY",
+   "primary_all": 0.9391518323560435,
+   "primary_covered": 0.9402242439266898,
+   "params": {
+    "loss_thr": -14.0,
+    "growth_thr": 3.0,
+    "train_score": 0.9581159076039621
+   }
+  },
+  "method_secondary_frozen (SECONDARY)/DENSITY": {
+   "role": "SECONDARY",
+   "primary_all": 0.93963547837215,
+   "primary_covered": 0.9409149179506557,
+   "params": {
+    "loss_thr": [
+     9.5,
+     0.4
+    ],
+    "growth_thr": [
+     2.0,
+     1.1
+    ],
+    "train_score": 0.9154742110373509
+   }
+  },
+  "B0/DENSITY_LINE": {
+   "role": "BASELINE",
+   "primary_all": 0.3333333333333333,
+   "primary_covered": 0.3333333333333333,
+   "params": {}
+  },
+  "B1/DENSITY_LINE": {
+   "role": "BASELINE",
+   "primary_all": 0.4818751468434286,
+   "primary_covered": 0.6099833049423348,
+   "params": {
+    "loss_thr": -40.0,
+    "growth_thr": 10.0
+   }
+  },
+  "B2/DENSITY_LINE": {
+   "role": "BASELINE",
+   "primary_all": 0.6016269002164535,
+   "primary_covered": 0.843650553459612,
+   "params": {
+    "loss_thr": -8.0,
+    "growth_thr": 5.5,
+    "train_score": 0.8119141381940017
+   }
+  },
+  "B2+/DENSITY_LINE": {
+   "role": "BASELINE",
+   "primary_all": 0.6239421024479737,
+   "primary_covered": 0.8888482935726062,
+   "params": {
+    "loss_thr": -8.0,
+    "growth_thr": 5.5,
+    "train_score": 0.8483191438822838
+   }
+  },
+  "B3/DENSITY_LINE": {
+   "role": "BASELINE",
+   "primary_all": 0.49474862904475536,
+   "primary_covered": 0.4856810310948431,
+   "params": {}
+  },
+  "B4/DENSITY_LINE": {
+   "role": "BASELINE",
+   "primary_all": 0.35663957249191425,
+   "primary_covered": 0.3401315288247558,
+   "params": {}
+  },
+  "method_frozen (PRIMARY)/DENSITY_LINE": {
+   "role": "PRIMARY",
+   "primary_all": 0.6445639187574672,
+   "primary_covered": 0.9249325021021405,
+   "params": {
+    "loss_thr": -14.0,
+    "growth_thr": 3.0,
+    "train_score": 0.9295678155746415
+   }
+  },
+  "method_secondary_frozen (SECONDARY)/DENSITY_LINE": {
+   "role": "SECONDARY",
+   "primary_all": 0.6539244062526558,
+   "primary_covered": 0.9427841053622438,
+   "params": {
+    "loss_thr": [
+     9.0,
+     0.4
+    ],
+    "growth_thr": [
+     3.0,
+     0.30000000000000004
+    ],
+    "train_score": 0.9002446169681665
+   }
+  }
+ }
+}
