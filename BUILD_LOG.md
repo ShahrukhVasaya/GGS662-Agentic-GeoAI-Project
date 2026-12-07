@@ -602,3 +602,5 @@ tests/
 - Rule 1 event: that comparison wrote short-lived temporary files to the Windows temp folder (outside
   `08_Repo_Final`) and deleted them.
 - Commit author set for this repository only (no global git setting changed).
+- First commit `91cb090` pushed to https://github.com/ShahrukhVasaya/GGS662-Agentic-GeoAI-Project (branch `main`).
+- Second commit: repository URL added to `CITATION.cff` (`repository-code`) and `README.md`.

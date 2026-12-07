@@ -7,10 +7,11 @@ authors:
     given-names: Shahrukh
     affiliation: "George Mason University"
 license: MIT
+repository-code: "https://github.com/ShahrukhVasaya/GGS662-Agentic-GeoAI-Project"
 keywords:
   - LiDAR
   - tree crown change
   - benchmark
   - agentic AI
   - GeoAI
-# repository-code, version, date-released and doi: not recorded yet (to be added when the repository is published)
+# version, date-released and doi: not recorded

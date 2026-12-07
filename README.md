@@ -1,6 +1,7 @@
 # Can AI Agents Find a Better Comparison for Tree-Crown Height Change from Sparse and Dense LiDAR? A Controlled Benchmark
 
 GGS 662 project code (George Mason University).
+Repository: https://github.com/ShahrukhVasaya/GGS662-Agentic-GeoAI-Project
 
 ## Summary
 
@@ -164,4 +165,4 @@ Wessels agreed to publication of the code, configuration, aggregate tables and f
 
 ## How to cite
 
-See `CITATION.cff`.
+See `CITATION.cff`. Repository: https://github.com/ShahrukhVasaya/GGS662-Agentic-GeoAI-Project
